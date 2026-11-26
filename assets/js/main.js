@@ -735,7 +735,37 @@ function bindPhotoModal() {
     });
 }
 
+function initBackToTop() {
+    const button = document.createElement("button");
+    button.className = "back-to-top";
+    button.type = "button";
+    button.setAttribute("aria-label", "Volver arriba");
+    button.hidden = true;
+    button.innerHTML = `
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 19V5m-7 7 7-7 7 7" />
+        </svg>
+        <span>Volver arriba</span>
+    `;
+    document.body.append(button);
+
+    const updateVisibility = () => {
+        button.hidden = window.scrollY < 400;
+    };
+
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+    button.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+        });
+    });
+    updateVisibility();
+}
+
 document.addEventListener("DOMContentLoaded", async () => {
+    initBackToTop();
+
     try {
         await loadComponents();
     } catch (error) {

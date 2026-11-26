@@ -635,6 +635,54 @@ a {
     border-radius: 0;
 }
 
+.back-to-top {
+    position: fixed;
+    z-index: 20;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(1rem, env(safe-area-inset-bottom));
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    padding: .65rem .9rem;
+    border: 1px solid #d7d5cf;
+    border-radius: 999px;
+    background: rgba(255, 250, 247, .96);
+    box-shadow: 0 .2rem .8rem rgba(34, 34, 34, .12);
+    color: var(--ink);
+    cursor: pointer;
+    font-family: var(--serif), Georgia, serif;
+    font-size: .7rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    transition: background-color .2s ease, box-shadow .2s ease;
+}
+
+.back-to-top:hover {
+    background: #fff;
+    box-shadow: 0 .3rem 1rem rgba(34, 34, 34, .18);
+}
+
+.back-to-top:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.back-to-top[hidden] {
+    display: none;
+}
+
+.back-to-top svg {
+    width: 1rem;
+    height: 1rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.75;
+}
+
 .mobile-navigation .offcanvas-title {
     font-size: .9rem;
     letter-spacing: .12em;
