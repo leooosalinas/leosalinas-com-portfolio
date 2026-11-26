@@ -445,10 +445,16 @@ async function loadComponents() {
     document.querySelector(".site-footer")?.removeAttribute("id");
 }
 
+const projectsPerPage = 4;
+
 function renderProjects() {
     const grid = document.querySelector("#project-grid");
+    if (!grid) return;
 
-    grid.innerHTML = projects.map(project => {
+    const loadMoreButton = document.querySelector("#load-more-projects");
+    let visibleProjectCount = 0;
+
+    const renderProject = project => {
         const newTabAttributes = project.newTab ? 'target="_blank" rel="noopener noreferrer"' : "";
         const media = project.media.type === "youtube" ? `
             <div class="project-video youtube-player" data-video-id="${project.media.videoId}" data-lazy-poster="${project.media.poster}" aria-label="Reproducir o pausar video: ${project.media.alt}" aria-pressed="false" aria-busy="true" tabindex="0" role="button">
@@ -471,9 +477,31 @@ function renderProjects() {
                 <p class="project-description"><a href="${project.href}" ${newTabAttributes}>${project.description}</a></p>
             </article>
         `;
-    }).join("");
+    };
 
-    bindProjectVideos(grid);
+    const appendNextBatch = scrollToBatch => {
+        const batchStart = visibleProjectCount;
+        const nextProjects = projects.slice(batchStart, batchStart + projectsPerPage);
+        if (!nextProjects.length) return;
+
+        grid.insertAdjacentHTML("beforeend", nextProjects.map(renderProject).join(""));
+        visibleProjectCount += nextProjects.length;
+
+        [...grid.children]
+            .slice(batchStart, visibleProjectCount)
+            .forEach(bindProjectVideos);
+
+        if (loadMoreButton) {
+            loadMoreButton.hidden = visibleProjectCount >= projects.length;
+        }
+
+        if (scrollToBatch) {
+            grid.children[batchStart].scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    };
+
+    appendNextBatch(false);
+    loadMoreButton?.addEventListener("click", () => appendNextBatch(true));
 }
 
 function loadYouTubeIframeApi() {

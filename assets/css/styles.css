@@ -210,6 +210,10 @@
             grid-column: 1 / -1;
         }
 
+        .project-card {
+            scroll-margin-top: 1.5rem;
+        }
+
         .project-media {
             display: block;
             width: 100%;
@@ -343,6 +347,14 @@
             letter-spacing: .08em;
             text-decoration: none;
             transition: background .2s ease, color .2s ease;
+        }
+
+        .more-projects-wrap .text-link {
+            transform: scale(1.2);
+        }
+
+        .more-projects-wrap .text-link[hidden] {
+            display: none;
         }
 
         .text-link:hover {
