@@ -349,8 +349,11 @@ const photos = [
         title: "Igna",
         description: "Igna. Nos conocimos durante mi época produciendo eventos, particularmente nos conocimos produciendo 'FestiGame'. Retrato en El Raval.",
         location: "El Raval, Barcelona",
-        image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval.jpg",
+        image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval-leonardo-salinas.webp",
         alt: "Igna López",
+        date: "Junio, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/2.8 1/500 50mm ISO400",
         frame: "#1a1a1a",
         frameSize: 1
     },
@@ -358,8 +361,11 @@ const photos = [
         title: "Rafael",
         description: "Rafa, dueño del Atòmïc Bar en Gràcia. Observando la calle durante un día de Festa Major.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/rafa-atomic-bar.jpeg",
+        image: "https://leosalinas.com/img/photos/rafa-atomic-bar-leonardo-salinas.webp",
         alt: "Rafael de Atòmïc Bar",
+        date: "Agosto, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/4 1/80 55mm ISO800",
         frame: "#ba8d5b",
         frameSize: 3
     },
@@ -367,8 +373,11 @@ const photos = [
         title: "Paola, Entre Latas",
         description: "Paola debe ser de las personas que más acostumbro a ver sonreír en el barrio.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/paola-entre-latas.jpeg",
+        image: "https://leosalinas.com/img/photos/paola-entre-latas-leonardo-salinas.webp",
         alt: "Paola de Entre Latas",
+        date: "Agosto, 2025",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
         frame: "#241c18",
         frameSize: 5
     },
@@ -376,8 +385,11 @@ const photos = [
         title: "Timón",
         description: "Timón, el perro más noble del barrio de Gràcia en Atòmïc Bar.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/timon-atomic-bar.jpg",
+        image: "https://leosalinas.com/img/photos/timon-atomic-bar-leonardo-salinas.webp",
         alt: "Timón en Atòmïc Bar",
+        date: "Abril, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
         frame: "#fff",
         frameSize: 2
     },
@@ -385,8 +397,11 @@ const photos = [
         title: "La Pemy",
         description: "Pablo y Pemy disfrutando de una tarde de descanso en el sofá.",
         location: "Ñuñoa, Santiago de Chile",
-        image: "https://leosalinas.com/img/photos/pablo-pemy.jpg",
+        image: "https://leosalinas.com/img/photos/pablo-pemy-leonardo-salinas.webp",
         alt: "Pablo y Pemy",
+        date: "Agosto, 2016",
+        camera: "Huawei P8",
+        settings: "ƒ/2 1/587 2.38mm ISO64",
         frame: "#d8b888",
         frameSize: 4,
         ratio: "3 / 2"
@@ -395,17 +410,23 @@ const photos = [
         title: "Care' Hiena en Hornopirén",
         description: "Paseo por el sur de Chile junto a Care' Hiena y el Volcán Hornopirén de fondo.",
         location: "Hornopirén, Chile",
-        image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren.jpg",
+        image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp",
         alt: "Care Hiena en Chile",
+        date: "Enero, 2020",
+        camera: "Google Pixel 3a XL",
+        settings: "ƒ/1.8 1/838 4.44mm ISO65",
         frame: "#1a1a1a",
         frameSize: 1
     },
     {
-        title: "Yelli & Simy",
+        title: "Yelli",
         description: "Retrato cotidiano de Yelli y Simy en la pastelería del barrio.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/yelli-simy-pastisseria.jpeg",
+        image: "https://leosalinas.com/img/photos/yelli-symi-pastisseria-leonardo-salinas.webp",
         alt: "Yelli y Simy Pastisseria",
+        date: "Junio, 2025",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
         frame: "#5c2419",
         frameSize: 3
     },
@@ -413,8 +434,11 @@ const photos = [
         title: "Citroën en El Clot",
         description: "Un vehículo clásico aparcado pacientemente entre las calles del barrio de El Clot.",
         location: "El Clot, Barcelona",
-        image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot.jpg",
+        image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot-leonardo-salinas.webp",
         alt: "Citroën aparcado en El Clot",
+        date: "Abril, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/2 1/1000 50mm ISO200",
         frame: "#6e543c",
         frameSize: 5
     }
@@ -502,6 +526,12 @@ function renderProjects() {
 
     appendNextBatch(false);
     loadMoreButton?.addEventListener("click", () => appendNextBatch(true));
+    grid.addEventListener("click", event => {
+        const link = event.target.closest(".project-card h3 a, .project-description a");
+        if (link && grid.contains(link) && link.getAttribute("href") === "#") {
+            event.preventDefault();
+        }
+    });
 }
 
 function loadYouTubeIframeApi() {
@@ -731,8 +761,29 @@ function bindPhotoModal() {
         document.querySelector("#modal-title").textContent = photo.title;
         document.querySelector("#modal-description").textContent = photo.description;
         document.querySelector("#modal-location").textContent = photo.location;
+        document.querySelector("#modal-photo-metadata").textContent = [
+            `${photo.date || "—"}`,
+            `${photo.camera || "—"}`,
+            `${photo.settings || "—"}`
+        ].join(" · ");
         photoModal.show();
     });
+}
+
+function initAboutCarousel() {
+    const slides = [...document.querySelectorAll(".about-image-slide")];
+    if (slides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let activeIndex = slides.findIndex(slide => slide.classList.contains("is-active"));
+    if (activeIndex < 0) activeIndex = 0;
+
+    window.setInterval(() => {
+        slides[activeIndex].classList.remove("is-active");
+        slides[activeIndex].setAttribute("aria-hidden", "true");
+        activeIndex = (activeIndex + 1) % slides.length;
+        slides[activeIndex].classList.add("is-active");
+        slides[activeIndex].removeAttribute("aria-hidden");
+    }, 2500);
 }
 
 function initBackToTop() {
@@ -765,6 +816,7 @@ function initBackToTop() {
 
 document.addEventListener("DOMContentLoaded", async () => {
     initBackToTop();
+    initAboutCarousel();
 
     try {
         await loadComponents();
