@@ -88,8 +88,8 @@ const projects = [
         }
     },
     {
-        title: "Dirigiendo actividades y contenidos para un evento masivo de videojuegos y cultura gaming",
-        description: "Lideré la dirección de contenidos y programación integral de <mark>FestiGame</mark>, el mayor festival gamer de Sudamérica (+40.000 asistentes), coordinando actividades y equipos humanos detrás de ellos. Articulé activaciones inéditas con gigantes globales como PlayStation, Nintendo, Xbox, Twitch, Ubisoft, Warner Bros y Epic Games, entre otros.",
+        title: "Dirigiendo actividades y contenidos para un evento masivo de videojuegos y cultura gaming en Chile y Colombia",
+        description: "Lideré la dirección de contenidos y programación integral de <mark>FestiGame</mark>, el mayor festival gamer de Sudamérica (+40.000 asistentes en Santiago de Chile y +25.000 asistentes en Bogotá, Colombia), coordinando actividades y equipos humanos detrás de ellos. Articulé activaciones inéditas con gigantes globales como PlayStation, Nintendo, Xbox, Twitch, EA, Ubisoft, 2K, Konami, Warner Bros y Epic Games, entre otros.",
         href: "#",
         newTab: false,
         date: "2013-2019",
@@ -109,7 +109,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2023",
-        location: "Paraguay (Remoto)",
+        location: "Paraguay",
         tags: ["Live Casino", "iGaming", "Comunicación Corporativa", "Contenidos"],
         layout: "half",
         media: {
@@ -125,7 +125,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2024-2025",
-        location: "Sants, Barcelona, España",
+        location: "Barcelona, España",
         tags: ["Pastisseria", "Redes Sociales", "Fotos", "Vídeos"],
         layout: "half",
         media: {
@@ -141,7 +141,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2020-2021",
-        location: "Palamós, Girona, España",
+        location: "Girona, España",
         tags: ["Rostisseria", "Branding", "Web", "Contenidos"],
         layout: "half",
         media: {
@@ -152,28 +152,28 @@ const projects = [
         }
     },
     {
-        title: "Implementando una carta digital multilingüe con acceso QR para un bar en Gràcia",
-        description: "Desarrollé, apoyado en herramientas de inteligencia artificial, la carta online en tres idiomas y el sistema de acceso mediante código QR para <mark>Atòmïc Bar</mark>, un bar íntimo en el barrio de Gràcia, Barcelona. Una solución ágil diseñada para optimizar la experiencia de sus clientes locales e internacionales.",
+        title: "Creando contenido audiovisual y la carta digital multilingüe con QR para un bar en Gràcia",
+        description: "Produje fotografías y reels para potenciar la presencia digital en redes sociales y el perfil de google de <mark>Atòmïc Bar</mark>, un bar íntimo ubicado en el barrio de Gràcia, Barcelona. Adicionalmente, desarrollé su carta online en tres idiomas con sistema de acceso mediante código QR.",
         href: "#",
         newTab: false,
         date: "2024",
-        location: "Gràcia, Barcelona, España",
-        tags: ["Bar", "QR Menu", "Web", "AI"],
+        location: "Barcelona, España",
+        tags: ["Bar", "Contenido Audiovisual", "Redes Sociales", "QR Menu", "Web"],
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/atomic-bar-menu-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/atomic-bar-menu-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: "https://leosalinas.com/img/portfolio/atomic-bar-leonardo-salinas.mp4",
+            poster: "https://leosalinas.com/img/portfolio/atomic-bar-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
             alt: "QR Menu Atòmïc Bar, en el barrio de Gràcia, en Barcelona."
         }
     },
     {
-        title: "Liderando el lanzamiento de marca y estrategia visual para un salón de belleza",
+        title: "Liderando el lanzamiento de marca y estrategia visual para un salón de belleza en El Prat",
         description: "Estuve a cargo del branding y lanzamiento de marca de <mark>Nailash Experience</mark> (ahora 'La Femme Beauty'), un centro de estética ubicado en El Prat de Llobregat, Barcelona. Produje sesiones de fotografía, vídeos y contenido estratégico para construir su comunidad y presencia en redes sociales.",
         href: "#",
         newTab: false,
         date: "2021",
-        location: "El Prat de Llobregat, Barcelona, España",
+        location: "Barcelona, España",
         tags: ["Salón de Belleza", "Branding", "Contenido", "Redes Sociales"],
         layout: "half",
         media: {
@@ -189,7 +189,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2020",
-        location: "Palamós, Girona, España",
+        location: "Girona, España",
         tags: ["Coworking", "Contenido", "Redes Sociales"],
         layout: "half",
         media: {
@@ -221,7 +221,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2018",
-        location: "Santiago de Chile",
+        location: "Chile",
         tags: ["Gaming", "Cosplay", "Influencers", "Evento TV en vivo"],
         layout: "half",
         media: {
@@ -237,7 +237,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2017-2018",
-        location: "Santiago de Chile",
+        location: "Chile",
         tags: ["Gaming", "EA FIFA", "Representación de talento"],
         layout: "half",
         media: {
@@ -264,8 +264,8 @@ const projects = [
         }
     },
     {
-        title: "Co-liderando las comunicaciones para ciclo de innovación social y música en Chile",
-        description: "Me desempeñé como co-encargado de comunicaciones para el ciclo <mark>'fiiS emergente'</mark>, parte de la programación oficial de fiiS 2016 en Santiago de Chile. Coordiné la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
+        title: "Apoyando las comunicaciones para ciclo de innovación social y música en Chile",
+        description: "Me desempeñé como apoyo en comunicaciones para el ciclo <mark>'fiiS emergente'</mark>, parte de la programación oficial de fiiS 2016 en Santiago de Chile. Coordiné la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
         href: "#",
         newTab: false,
         date: "2016",
@@ -311,8 +311,8 @@ const projects = [
         }
     },
     {
-        title: "Co-produciendo y dirigiendo la prensa de un desfile de moda en Viña del Mar",
-        description: "Estuve a cargo de la co-producción y gestión de prensa para <mark>Pasarela Enjoy Viña del Mar</mark> by Grupo Pasarela, evento de moda celebrado en los jardines del Casino de Viña del Mar como antesala al reconocido festival de la ciudad. Coordiné la cobertura de medios y el despliegue mediático del desfile.",
+        title: "Apoyo en producción y dirección de prensa de un desfile de moda en Viña del Mar",
+        description: "Participé en la producción y gestión de prensa para <mark>Pasarela Enjoy Viña del Mar</mark> by Grupo Pasarela, evento de moda celebrado en los jardines del Casino de Viña del Mar como antesala al reconocido festival de la ciudad. Coordiné la cobertura de medios y el despliegue mediático del desfile.",
         href: "#",
         newTab: false,
         date: "2015-2017",
@@ -332,7 +332,7 @@ const projects = [
         href: "#",
         newTab: false,
         date: "2010-2012",
-        location: "Santiago, Chile",
+        location: "Chile",
         tags: ["Gaming", "Medio de Comunicación", "Dirección"],
         layout: "half",
         media: {
@@ -390,7 +390,7 @@ const photos = [
         date: "Abril, 2024",
         camera: "Nikon D3200",
         settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#fff",
+        frame: "#ba8d5b",
         frameSize: 2
     },
     {
@@ -441,6 +441,200 @@ const photos = [
         settings: "ƒ/2 1/1000 50mm ISO200",
         frame: "#6e543c",
         frameSize: 5
+    },
+    {
+        title: "Igna 02",
+        description: "Igna. Nos conocimos durante mi época produciendo eventos, particularmente nos conocimos produciendo 'FestiGame'. Retrato en El Raval.",
+        location: "El Raval, Barcelona",
+        image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval-leonardo-salinas.webp",
+        alt: "Igna López",
+        date: "Junio, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/2.8 1/500 50mm ISO400",
+        frame: "#ba8d5b",
+        frameSize: 3
+    },
+    {
+        title: "Rafael 02",
+        description: "Rafa, dueño del Atòmïc Bar en Gràcia. Observando la calle durante un día de Festa Major.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/rafa-atomic-bar-leonardo-salinas.webp",
+        alt: "Rafael de Atòmïc Bar",
+        date: "Agosto, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/4 1/80 55mm ISO800",
+        frame: "#241c18",
+        frameSize: 5
+    },
+    {
+        title: "Paola, Entre Latas 02",
+        description: "Paola debe ser de las personas que más acostumbro a ver sonreír en el barrio.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/paola-entre-latas-leonardo-salinas.webp",
+        alt: "Paola de Entre Latas",
+        date: "Agosto, 2025",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
+        frame: "#ba8d5b",
+        frameSize: 2
+    },
+    {
+        title: "Timón 02",
+        description: "Timón, el perro más noble del barrio de Gràcia en Atòmïc Bar.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/timon-atomic-bar-leonardo-salinas.webp",
+        alt: "Timón en Atòmïc Bar",
+        date: "Abril, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
+        frame: "#d8b888",
+        frameSize: 4
+    },
+    {
+        title: "La Pemy 02",
+        description: "Pablo y Pemy disfrutando de una tarde de descanso en el sofá.",
+        location: "Ñuñoa, Santiago de Chile",
+        image: "https://leosalinas.com/img/photos/pablo-pemy-leonardo-salinas.webp",
+        alt: "Pablo y Pemy",
+        date: "Agosto, 2016",
+        camera: "Huawei P8",
+        settings: "ƒ/2 1/587 2.38mm ISO64",
+        frame: "#1a1a1a",
+        frameSize: 1,
+        ratio: "3 / 2"
+    },
+    {
+        title: "Care' Hiena en Hornopirén 02",
+        description: "Paseo por el sur de Chile junto a Care' Hiena y el Volcán Hornopirén de fondo.",
+        location: "Hornopirén, Chile",
+        image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp",
+        alt: "Care Hiena en Chile",
+        date: "Enero, 2020",
+        camera: "Google Pixel 3a XL",
+        settings: "ƒ/1.8 1/838 4.44mm ISO65",
+        frame: "#5c2419",
+        frameSize: 3
+    },
+    {
+        title: "Yelli 02",
+        description: "Retrato cotidiano de Yelli y Simy en la pastelería del barrio.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/yelli-symi-pastisseria-leonardo-salinas.webp",
+        alt: "Yelli y Simy Pastisseria",
+        date: "Junio, 2025",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
+        frame: "#6e543c",
+        frameSize: 5
+    },
+    {
+        title: "Citroën en El Clot 02",
+        description: "Un vehículo clásico aparcado pacientemente entre las calles del barrio de El Clot.",
+        location: "El Clot, Barcelona",
+        image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot-leonardo-salinas.webp",
+        alt: "Citroën aparcado en El Clot",
+        date: "Abril, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/2 1/1000 50mm ISO200",
+        frame: "#1a1a1a",
+        frameSize: 1
+    },
+    {
+        title: "Igna 03",
+        description: "Igna. Nos conocimos durante mi época produciendo eventos, particularmente nos conocimos produciendo 'FestiGame'. Retrato en El Raval.",
+        location: "El Raval, Barcelona",
+        image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval-leonardo-salinas.webp",
+        alt: "Igna López",
+        date: "Junio, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/2.8 1/500 50mm ISO400",
+        frame: "#241c18",
+        frameSize: 5
+    },
+    {
+        title: "Rafael 03",
+        description: "Rafa, dueño del Atòmïc Bar en Gràcia. Observando la calle durante un día de Festa Major.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/rafa-atomic-bar-leonardo-salinas.webp",
+        alt: "Rafael de Atòmïc Bar",
+        date: "Agosto, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/4 1/80 55mm ISO800",
+        frame: "#ba8d5b",
+        frameSize: 2
+    },
+    {
+        title: "Paola, Entre Latas 03",
+        description: "Paola debe ser de las personas que más acostumbro a ver sonreír en el barrio.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/paola-entre-latas-leonardo-salinas.webp",
+        alt: "Paola de Entre Latas",
+        date: "Agosto, 2025",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
+        frame: "#d8b888",
+        frameSize: 4
+    },
+    {
+        title: "Timón 03",
+        description: "Timón, el perro más noble del barrio de Gràcia en Atòmïc Bar.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/timon-atomic-bar-leonardo-salinas.webp",
+        alt: "Timón en Atòmïc Bar",
+        date: "Abril, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
+        frame: "#1a1a1a",
+        frameSize: 1
+    },
+    {
+        title: "La Pemy 03",
+        description: "Pablo y Pemy disfrutando de una tarde de descanso en el sofá.",
+        location: "Ñuñoa, Santiago de Chile",
+        image: "https://leosalinas.com/img/photos/pablo-pemy-leonardo-salinas.webp",
+        alt: "Pablo y Pemy",
+        date: "Agosto, 2016",
+        camera: "Huawei P8",
+        settings: "ƒ/2 1/587 2.38mm ISO64",
+        frame: "#5c2419",
+        frameSize: 3,
+        ratio: "3 / 2"
+    },
+    {
+        title: "Care' Hiena en Hornopirén 03",
+        description: "Paseo por el sur de Chile junto a Care' Hiena y el Volcán Hornopirén de fondo.",
+        location: "Hornopirén, Chile",
+        image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp",
+        alt: "Care Hiena en Chile",
+        date: "Enero, 2020",
+        camera: "Google Pixel 3a XL",
+        settings: "ƒ/1.8 1/838 4.44mm ISO65",
+        frame: "#6e543c",
+        frameSize: 5
+    },
+    {
+        title: "Yelli 03",
+        description: "Retrato cotidiano de Yelli y Simy en la pastelería del barrio.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/yelli-symi-pastisseria-leonardo-salinas.webp",
+        alt: "Yelli y Simy Pastisseria",
+        date: "Junio, 2025",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/100 35mm ISO400",
+        frame: "#1a1a1a",
+        frameSize: 1
+    },
+    {
+        title: "Citroën en El Clot 03",
+        description: "Un vehículo clásico aparcado pacientemente entre las calles del barrio de El Clot.",
+        location: "El Clot, Barcelona",
+        image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot-leonardo-salinas.webp",
+        alt: "Citroën aparcado en El Clot",
+        date: "Abril, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/2 1/1000 50mm ISO200",
+        frame: "#ba8d5b",
+        frameSize: 3
     }
 ];
 
@@ -465,8 +659,6 @@ async function loadComponents() {
         }
         element.outerHTML = await response.text();
     }));
-
-    document.querySelector(".site-footer")?.removeAttribute("id");
 }
 
 const projectsPerPage = 4;
@@ -732,7 +924,10 @@ function bindProjectVideos(container) {
 }
 
 function renderPhotos() {
-    const randomizedPhotos = shuffleItems(photos);
+    const photoGrid = document.querySelector("#photo-grid");
+    const isPhotosPage = Boolean(photoGrid);
+    const photosToRender = isPhotosPage ? photos : photos.slice(0, 8);
+    const randomizedPhotos = shuffleItems(photosToRender);
     const renderGroup = group => group.map(photo => `
         <button class="photo-card" type="button" data-photo-index="${photos.indexOf(photo)}" aria-label="Ver fotografía: ${photo.alt}">
             <span class="photo-frame photo-frame-${photo.frameSize}" style="--frame-color: ${photo.frame}">
@@ -743,15 +938,27 @@ function renderPhotos() {
         </button>
     `).join("");
 
-    document.querySelector("#photo-grid-first").innerHTML = renderGroup(randomizedPhotos.slice(0, 4));
-    document.querySelector("#photo-grid-second").innerHTML = renderGroup(randomizedPhotos.slice(4));
+    if (photoGrid) {
+        photoGrid.innerHTML = renderGroup(randomizedPhotos);
+        return;
+    }
+
+    const firstGrid = document.querySelector("#photo-grid-first");
+    const secondGrid = document.querySelector("#photo-grid-second");
+    if (!firstGrid || !secondGrid) return;
+
+    firstGrid.innerHTML = renderGroup(randomizedPhotos.slice(0, 4));
+    secondGrid.innerHTML = renderGroup(randomizedPhotos.slice(4));
 }
 
 function bindPhotoModal() {
     const modalElement = document.querySelector("#photo-modal");
+    const gallery = document.querySelector("#galeria");
+    if (!modalElement || !gallery) return;
+
     const photoModal = bootstrap.Modal.getOrCreateInstance(modalElement);
 
-    document.querySelector("#galeria").addEventListener("click", event => {
+    gallery.addEventListener("click", event => {
         const card = event.target.closest("[data-photo-index]");
         if (!card) return;
 
