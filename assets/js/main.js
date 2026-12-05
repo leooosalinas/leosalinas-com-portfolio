@@ -32,12 +32,6 @@ const projects = [
             poster: "https://leosalinas.com/img/portfolio/ring-royale-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
             alt: "Teaser Ring Royale"
         }
-        /*media: {
-            type: "youtube",
-            videoId: "4QqMuQL2T3k",
-            poster: "https://leosalinas.com/img/portfolio/ring-royale-teaser-corona-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
-            alt: "Teaser de Ring Royale"
-        }*/
     },
     {
         title: "Liderando la comunicación, contenido y storytelling para una organización profesional de Artes Marciales Mixtas",
@@ -101,6 +95,22 @@ const projects = [
             src: "https://leosalinas.com/img/portfolio/festigame-leonardo-salinas.mp4",
             poster: "https://leosalinas.com/img/portfolio/festigame-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
             alt: "Reel FestiGame Chile"
+        }
+    },
+    {
+        title: "Realizando sesiones de fotografía comercial, deportiva y de retrato para marcas y profesionales",
+        description: "Selección de proyectos fotográficos realizados para <mark>locales comerciales, competiciones deportivas y retratos para clientes particulares</mark>. Un recorrido visual enfocado en capturar la acción del deporte en vivo, la identidad de espacios gastronómicos y la naturalidad en sesiones de retrato profesional.",
+        href: "#",
+        newTab: false,
+        date: "2023-Presente",
+        location: "Freelance",
+        tags: ["Fotografía Profesional", "Contenido Visual", "Retrato"],
+        layout: "half",
+        media: {
+            type: "video",
+            src: "https://leosalinas.com/img/portfolio/sesion-fotos-leonardo-salinas.mp4",
+            poster: "https://leosalinas.com/img/portfolio/sesion-fotos-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            alt: "Reel Sesiones de Fotos x Leo(nardo) Salinas"
         }
     },
     {
@@ -341,16 +351,32 @@ const projects = [
             poster: "https://leosalinas.com/img/portfolio/glitch-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
             alt: "Glitch.cl, portal de noticias y columnas de videojuegos en español."
         }
+    },
+    {
+        title: "Creando sitios web, identidad visual y piezas multimedia para diversas industrias",
+        description: "Selección de encargos freelance y proyectos desarrollados junto a agencias para marcas reconocidas como <mark>Entel, LG (Proyecto Sonrisas), Inmobiliaria Imagina, Gimnasios Energy y FestiGame</mark>, entre otros. El alcance abarcó desde el diseño web y branding hasta presentaciones corporativas y activos digitales.",
+        href: "#",
+        newTab: false,
+        date: "1998-2014",
+        location: "Chile",
+        tags: ["Desarrollo Web", "Branding", "Multimedia", "Soluciones Digitales"],
+        layout: "half",
+        media: {
+            type: "video",
+            src: "https://leosalinas.com/img/portfolio/proyectos-multimedia-leonardo-salinas.mp4",
+            poster: "https://leosalinas.com/img/portfolio/proyectos-multimedia-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            alt: "Colección de proyectos multimedia realizados por Leo(nardo) Salinas"
+        }
     }
 ];
 
 const photos = [
     {
         title: "Igna",
-        description: "Igna. Nos conocimos durante mi época produciendo eventos, particularmente nos conocimos produciendo 'FestiGame'. Retrato en El Raval.",
+        description: "Nos conocimos durante mi época trabajando en 'FestiGame' y desde entonces se forjó una amistad que ha perdurado por más de una década. \n\nCompartimos historias, compartimos miedos y a veces compartimos un piti caminando por los pasajes ocultos de El Raval.",
         location: "El Raval, Barcelona",
         image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval-leonardo-salinas.webp",
-        alt: "Igna López",
+        alt: "Igna recorriendo las calles de El Raval, en Barcelona",
         date: "Junio, 2022",
         camera: "Nikon D3200",
         settings: "ƒ/2.8 1/500 50mm ISO400",
@@ -358,11 +384,11 @@ const photos = [
         frameSize: 1
     },
     {
-        title: "Rafael",
-        description: "Rafa, dueño del Atòmïc Bar en Gràcia. Observando la calle durante un día de Festa Major.",
-        location: "Gràcia, Barcelona",
+        title: "Rafa",
+        description: "Probablemente el hombre más fotografiado por mi cámara desde que recuperé la costumbre de fotografiarlo todo. \n\nRafa y su bar Atòmïc se transformó en un punto de encuentro para todos los vecinos del barrio de Gràcia. \n\nFoto capturada durante la Festa Major de Gràcia, mientras Rafa observaba el paso de la gente a través de la ventana del bar. \n\nTe queremos, Rafa.",
+        location: "Atòmïc Bar - Gràcia, Barcelona",
         image: "https://leosalinas.com/img/photos/rafa-atomic-bar-leonardo-salinas.webp",
-        alt: "Rafael de Atòmïc Bar",
+        alt: "Rafael de Atòmïc Bar, en Gràcia, Barcelona",
         date: "Agosto, 2024",
         camera: "Nikon D3200",
         settings: "ƒ/4 1/80 55mm ISO800",
@@ -370,11 +396,11 @@ const photos = [
         frameSize: 3
     },
     {
-        title: "Paola, Entre Latas",
-        description: "Paola debe ser de las personas que más acostumbro a ver sonreír en el barrio.",
-        location: "Gràcia, Barcelona",
+        title: "Entre Latas (de Paola)",
+        description: "Paola debe ser de las personas que más he visto sonreír en toda mi vida. Le puede estar cayendo la de dios encima y ella siempre te abrazará a lo lejos con una sonrisa donde sea que la encuentres en el barrio. \n\nElla siempre tuvo palabras de aliento para mi cuando estuve pasando un mal momento cargado de problemas administrativos para conservar mi residencia legal en España. \n\nGracias por tu humanidad, Pao. No me sorprende que la gente te tenga tanto cariño. Te lo mereces.",
+        location: "Entre Latas - Gràcia, Barcelona",
         image: "https://leosalinas.com/img/photos/paola-entre-latas-leonardo-salinas.webp",
-        alt: "Paola de Entre Latas",
+        alt: "Paola de Entre Latas, en Gràcia, Barcelona",
         date: "Agosto, 2025",
         camera: "Nikon D3200",
         settings: "ƒ/1.8 1/100 35mm ISO400",
@@ -383,10 +409,10 @@ const photos = [
     },
     {
         title: "Timón",
-        description: "Timón, el perro más noble del barrio de Gràcia en Atòmïc Bar.",
-        location: "Gràcia, Barcelona",
+        description: "A juzgar por los comentarios de la gente del barrio (y los míos también), Timón es el perro más adorable que te puedes encontrar. \n\nSu mirada te cautivaba, te transmite nobleza, ternura y te dan ganas de abrazarlo cada vez que te lo encuentras. \n\nTimoncito dejó su alma plasmada en el bar donde solíamos vernos. Ahora descansa en paz en el –espero que exista– cielo de los perritos. \n\nTe extraño, Timi.",
+        location: "Atòmïc Bar - Gràcia, Barcelona",
         image: "https://leosalinas.com/img/photos/timon-atomic-bar-leonardo-salinas.webp",
-        alt: "Timón en Atòmïc Bar",
+        alt: "Timón en Atòmïc Bar, en Gràcia, Barcelona",
         date: "Abril, 2024",
         camera: "Nikon D3200",
         settings: "ƒ/1.8 1/100 35mm ISO400",
@@ -394,11 +420,11 @@ const photos = [
         frameSize: 2
     },
     {
-        title: "La Pemy",
-        description: "Pablo y Pemy disfrutando de una tarde de descanso en el sofá.",
+        title: "Pablo & Pemy",
+        description: "Mi ex roommate y amigo, Pablo, capturado junto a Pemy, uno de sus grandes amores. \n\nFoto capturada en nuestro hogar por allá por el 2016.",
         location: "Ñuñoa, Santiago de Chile",
         image: "https://leosalinas.com/img/photos/pablo-pemy-leonardo-salinas.webp",
-        alt: "Pablo y Pemy",
+        alt: "Pablo & Pemy",
         date: "Agosto, 2016",
         camera: "Huawei P8",
         settings: "ƒ/2 1/587 2.38mm ISO64",
@@ -407,11 +433,11 @@ const photos = [
         ratio: "3 / 2"
     },
     {
-        title: "Care' Hiena en Hornopirén",
-        description: "Paseo por el sur de Chile junto a Care' Hiena y el Volcán Hornopirén de fondo.",
+        title: "Care' Hiena conoce Hornopirén",
+        description: "Otro perrito que quedó grabado en mi corazón. Junto a Benja, mi gran amigo de la adolescencia –y su dueño, además–, viajamos por tierra más de 1.000 kms. desde Santiago hasta Hornopirén, su nuevo hogar. \n\nFoto capturada con mi móvil con el Volcán Hornopirén de fondo.",
         location: "Hornopirén, Chile",
         image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp",
-        alt: "Care Hiena en Chile",
+        alt: "Care Hiena con el Volcán Hornopirén de fondo, en Chile",
         date: "Enero, 2020",
         camera: "Google Pixel 3a XL",
         settings: "ƒ/1.8 1/838 4.44mm ISO65",
@@ -420,8 +446,8 @@ const photos = [
     },
     {
         title: "Yelli",
-        description: "Retrato cotidiano de Yelli y Simy en la pastelería del barrio.",
-        location: "Gràcia, Barcelona",
+        description: "Conocí a Yelli durante mi época trabajando con Symi Pastisseria, en el barrio de Sants, en Barcelona. \n\nLlegó solo, desde Mali, con 17 años, buscándose la vida. Este tipo es un duro, y de facha le sobra.",
+        location: "Symi Pastisseria - Gràcia, Barcelona",
         image: "https://leosalinas.com/img/photos/yelli-symi-pastisseria-leonardo-salinas.webp",
         alt: "Yelli y Simy Pastisseria",
         date: "Junio, 2025",
@@ -431,11 +457,11 @@ const photos = [
         frameSize: 3
     },
     {
-        title: "Citroën en El Clot",
-        description: "Un vehículo clásico aparcado pacientemente entre las calles del barrio de El Clot.",
+        title: "Citroën aparcado",
+        description: "Me encontré este hermoso coche antiguo, marca Citroën, aparcado a media calle de distancia de mi antiguo hogar en El Clot, en Barcelona.",
         location: "El Clot, Barcelona",
         image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot-leonardo-salinas.webp",
-        alt: "Citroën aparcado en El Clot",
+        alt: "Citroën aparcado en El Clot, en Barcelona.",
         date: "Abril, 2022",
         camera: "Nikon D3200",
         settings: "ƒ/2 1/1000 50mm ISO200",
@@ -929,7 +955,7 @@ function renderPhotos() {
     const photosToRender = isPhotosPage ? photos : photos.slice(0, 8);
     const randomizedPhotos = shuffleItems(photosToRender);
     const renderGroup = group => group.map(photo => `
-        <button class="photo-card" type="button" data-photo-index="${photos.indexOf(photo)}" aria-label="Ver fotografía: ${photo.alt}">
+        <button class="photo-card" type="button" data-photo-index="${photos.indexOf(photo)}" aria-label="Ver fotografía: ${photo.alt}" aria-pressed="false">
             <span class="photo-frame photo-frame-${photo.frameSize}" style="--frame-color: ${photo.frame}">
                 <span class="photo-image" style="--photo-ratio: ${photo.ratio || "4 / 5"}">
                     <img src="${photo.image}" alt="${photo.alt}" loading="lazy" decoding="async" width="800" height="1200">
@@ -962,6 +988,19 @@ function bindPhotoModal() {
         const card = event.target.closest("[data-photo-index]");
         if (!card) return;
 
+        if (window.matchMedia("(hover: none)").matches && !card.classList.contains("is-touch-active")) {
+            gallery.querySelectorAll(".photo-card.is-touch-active").forEach(activeCard => {
+                activeCard.classList.remove("is-touch-active");
+                activeCard.setAttribute("aria-pressed", "false");
+            });
+            card.classList.add("is-touch-active");
+            card.setAttribute("aria-pressed", "true");
+            event.preventDefault();
+            return;
+        }
+
+        card.classList.remove("is-touch-active");
+        card.setAttribute("aria-pressed", "false");
         const photo = photos[Number(card.dataset.photoIndex)];
         document.querySelector("#modal-image").src = photo.image;
         document.querySelector("#modal-image").alt = photo.alt;

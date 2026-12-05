@@ -878,6 +878,16 @@ a {
     filter: grayscale(0);
 }
 
+@media (hover: none) {
+    .photo-card:hover .photo-frame img {
+        filter: grayscale(1);
+    }
+
+    .photo-card.is-touch-active .photo-frame img {
+        filter: grayscale(0);
+    }
+}
+
 .photo-modal-content {
     position: relative;
     display: grid;
@@ -947,6 +957,10 @@ a {
 .modal-caption small {
     color: #aaa;
     line-height: 1.4;
+}
+
+#modal-description {
+    white-space: pre-line;
 }
 
 .site-footer {
