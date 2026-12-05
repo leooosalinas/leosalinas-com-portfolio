@@ -465,6 +465,7 @@
             font-weight: 400;
             letter-spacing: -.04em;
             line-height: 1.2;
+            color: black;
         }
 
         .contact-email {
@@ -813,12 +814,15 @@ a {
 
 .photo-card {
     display: block;
+    position: relative;
     width: 100%;
+    overflow: visible;
     padding: 0;
     border: 0;
     background: transparent;
     text-align: left;
     cursor: pointer;
+    transition: opacity .25s ease;
 }
 
 .photo-frame {
@@ -861,8 +865,12 @@ a {
     aspect-ratio: var(--photo-ratio, 4 / 5);
 }
 
-.photo-card:hover .photo-frame {
-    transform: scale(1.01);
+.photo-card.is-touch-active {
+    z-index: 1;
+}
+
+.photo-card.is-touch-active .photo-frame {
+    transform: scale(1.04);
 }
 
 .photo-frame img {
@@ -878,6 +886,20 @@ a {
     filter: grayscale(0);
 }
 
+@media (hover: hover) {
+    #galeria:has(.photo-card:hover) .photo-card:not(:hover) {
+        opacity: .75;
+    }
+
+    .photo-card:hover {
+        z-index: 1;
+    }
+
+    .photo-card:hover .photo-frame {
+        transform: scale(1.04);
+    }
+}
+
 @media (hover: none) {
     .photo-card:hover .photo-frame img {
         filter: grayscale(1);
@@ -885,6 +907,10 @@ a {
 
     .photo-card.is-touch-active .photo-frame img {
         filter: grayscale(0);
+    }
+
+    #galeria:has(.photo-card.is-touch-active) .photo-card:not(.is-touch-active) {
+        opacity: .8;
     }
 }
 

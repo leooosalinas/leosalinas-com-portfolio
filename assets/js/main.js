@@ -983,22 +983,29 @@ function bindPhotoModal() {
     if (!modalElement || !gallery) return;
 
     const photoModal = bootstrap.Modal.getOrCreateInstance(modalElement);
+    let touchResetTimer;
 
     gallery.addEventListener("click", event => {
         const card = event.target.closest("[data-photo-index]");
         if (!card) return;
 
         if (window.matchMedia("(hover: none)").matches && !card.classList.contains("is-touch-active")) {
+            window.clearTimeout(touchResetTimer);
             gallery.querySelectorAll(".photo-card.is-touch-active").forEach(activeCard => {
                 activeCard.classList.remove("is-touch-active");
                 activeCard.setAttribute("aria-pressed", "false");
             });
             card.classList.add("is-touch-active");
             card.setAttribute("aria-pressed", "true");
+            touchResetTimer = window.setTimeout(() => {
+                card.classList.remove("is-touch-active");
+                card.setAttribute("aria-pressed", "false");
+            }, 5000);
             event.preventDefault();
             return;
         }
 
+        window.clearTimeout(touchResetTimer);
         card.classList.remove("is-touch-active");
         card.setAttribute("aria-pressed", "false");
         const photo = photos[Number(card.dataset.photoIndex)];
