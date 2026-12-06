@@ -477,7 +477,7 @@ const photos = [
         date: "",
         camera: "",
         settings: "",
-        frame: "var(--photo-frame-white)",
+        frame: "var(--photo-frame-pale-gray)",
         frameSize: 3
     },
     {
@@ -598,7 +598,7 @@ const photos = [
         date: "",
         camera: "",
         settings: "",
-        frame: "var(--photo-frame-white)",
+        frame: "var(--photo-frame-pale-gray)",
         frameSize: 4
     },
     {
@@ -674,7 +674,7 @@ const photos = [
         frame: "var(--photo-frame-honey)",
         frameSize: 3
     }
-    // Colores disponibles: "var(--photo-frame-charcoal)", "var(--photo-frame-espresso)", "var(--photo-frame-mahogany)", "var(--photo-frame-walnut)", "var(--photo-frame-caramel)", "var(--photo-frame-light-wood)", "var(--photo-frame-oxblood)", "var(--photo-frame-cedar)", "var(--photo-frame-oak)", "var(--photo-frame-honey)", "var(--photo-frame-sand)", "var(--photo-frame-chocolate)", "var(--photo-frame-ink)", "var(--photo-frame-graphite)", "var(--photo-frame-gray)", "var(--photo-frame-warm-gray)", "var(--photo-frame-silver)", "var(--photo-frame-cool-gray)", "var(--photo-frame-light-gray)", "var(--photo-frame-white)"
+    // Colores disponibles: "var(--photo-frame-charcoal)", "var(--photo-frame-espresso)", "var(--photo-frame-mahogany)", "var(--photo-frame-walnut)", "var(--photo-frame-caramel)", "var(--photo-frame-light-wood)", "var(--photo-frame-oxblood)", "var(--photo-frame-cedar)", "var(--photo-frame-oak)", "var(--photo-frame-honey)", "var(--photo-frame-sand)", "var(--photo-frame-chocolate)", "var(--photo-frame-ink)", "var(--photo-frame-graphite)", "var(--photo-frame-gray)", "var(--photo-frame-warm-gray)", "var(--photo-frame-silver)", "var(--photo-frame-cool-gray)", "var(--photo-frame-light-gray)", "var(--photo-frame-pale-gray)"
 ];
 
 let youtubeApiPromise;
@@ -972,6 +972,7 @@ function renderPhotos() {
             <span class="photo-frame photo-frame-${photo.frameSize}" style="--frame-color: ${photo.frame}">
                 <span class="photo-image" style="--photo-ratio: ${photo.ratio || "4 / 5"}">
                     <img src="${photo.image}" alt="${photo.alt}" loading="lazy" decoding="async" width="800" height="1200">
+                    <span class="photo-hover-overlay" aria-hidden="true">VER FOTO</span>
                 </span>
             </span>
         </button>

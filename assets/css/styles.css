@@ -24,7 +24,7 @@
             --photo-frame-silver: #a7aaad;
             --photo-frame-cool-gray: #c6c8ca;
             --photo-frame-light-gray: #d3d5d6;
-            --photo-frame-white: #fff;
+            --photo-frame-pale-gray: #e8e8e8;
         }
 
         body {
@@ -881,6 +881,7 @@ a {
 }
 
 .photo-image {
+    position: relative;
     display: block;
     overflow: hidden;
     aspect-ratio: var(--photo-ratio, 4 / 5);
@@ -901,6 +902,28 @@ a {
     object-fit: cover;
     filter: grayscale(1);
     transition: filter .4s ease;
+}
+
+.photo-hover-overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(255, 255, 255, .6);
+    color: #222;
+    font-family: var(--serif), Georgia, serif;
+    font-size: clamp(.8rem, 2vw, 1rem);
+    font-weight: 500;
+    letter-spacing: .1em;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s ease;
+}
+
+.photo-card:hover .photo-hover-overlay,
+.photo-card:focus-visible .photo-hover-overlay,
+.photo-card.is-touch-active .photo-hover-overlay {
+    opacity: 1;
 }
 
 .photo-card:hover .photo-frame img {
