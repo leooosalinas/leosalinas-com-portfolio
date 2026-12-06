@@ -5,6 +5,26 @@
             --muted: #77736f;
             --accent: #fa503d;
             --serif: "Source Serif 4";
+            --photo-frame-charcoal: #1a1a1a;
+            --photo-frame-espresso: #241c18;
+            --photo-frame-mahogany: #5c2419;
+            --photo-frame-walnut: #6e543c;
+            --photo-frame-caramel: #ba8d5b;
+            --photo-frame-light-wood: #d8b888;
+            --photo-frame-oxblood: #7b3f32;
+            --photo-frame-cedar: #8c6448;
+            --photo-frame-oak: #a87950;
+            --photo-frame-honey: #c69655;
+            --photo-frame-sand: #e0c49a;
+            --photo-frame-chocolate: #3a241b;
+            --photo-frame-ink: #343a40;
+            --photo-frame-graphite: #50545a;
+            --photo-frame-gray: #777b80;
+            --photo-frame-warm-gray: #8a8178;
+            --photo-frame-silver: #a7aaad;
+            --photo-frame-cool-gray: #c6c8ca;
+            --photo-frame-light-gray: #d3d5d6;
+            --photo-frame-white: #fff;
         }
 
         body {
@@ -831,6 +851,7 @@ a {
     padding: var(--frame-padding);
     border: var(--frame-width) solid var(--frame-color);
     background: #fff;
+    box-shadow: 0 2px 8px rgba(34, 28, 24, .12);
     transition: transform .5s cubic-bezier(.16, 1, .3, 1);
 }
 
@@ -1234,6 +1255,21 @@ a {
 
 .photos-page .photo-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: clamp(1.75rem, 4vw, 3rem);
+}
+
+.photos-page .photo-card {
+    transition: opacity .25s ease, transform .25s ease;
+}
+
+.photos-page .photo-card:nth-child(8n + 2),
+.photos-page .photo-card:nth-child(8n + 5) {
+    transform: translateY(12px);
+}
+
+.photos-page .photo-card:nth-child(8n + 3),
+.photos-page .photo-card:nth-child(8n + 7) {
+    transform: translateY(-8px);
 }
 
 @media (min-width: 768px) {

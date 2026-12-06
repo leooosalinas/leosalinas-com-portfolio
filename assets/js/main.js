@@ -380,7 +380,7 @@ const photos = [
         date: "Junio, 2022",
         camera: "Nikon D3200",
         settings: "ƒ/2.8 1/500 50mm ISO400",
-        frame: "#1a1a1a",
+        frame: "var(--photo-frame-charcoal)",
         frameSize: 1
     },
     {
@@ -392,7 +392,7 @@ const photos = [
         date: "Agosto, 2024",
         camera: "Nikon D3200",
         settings: "ƒ/4 1/80 55mm ISO800",
-        frame: "#ba8d5b",
+        frame: "var(--photo-frame-oak)",
         frameSize: 3
     },
     {
@@ -404,7 +404,7 @@ const photos = [
         date: "Agosto, 2025",
         camera: "Nikon D3200",
         settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#241c18",
+        frame: "var(--photo-frame-espresso)",
         frameSize: 5
     },
     {
@@ -416,7 +416,7 @@ const photos = [
         date: "Abril, 2024",
         camera: "Nikon D3200",
         settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#ba8d5b",
+        frame: "var(--photo-frame-cool-gray)",
         frameSize: 2
     },
     {
@@ -428,7 +428,7 @@ const photos = [
         date: "Agosto, 2016",
         camera: "Huawei P8",
         settings: "ƒ/2 1/587 2.38mm ISO64",
-        frame: "#d8b888",
+        frame: "var(--photo-frame-light-wood)",
         frameSize: 4,
         ratio: "3 / 2"
     },
@@ -441,7 +441,7 @@ const photos = [
         date: "Enero, 2020",
         camera: "Google Pixel 3a XL",
         settings: "ƒ/1.8 1/838 4.44mm ISO65",
-        frame: "#1a1a1a",
+        frame: "var(--photo-frame-ink)",
         frameSize: 1
     },
     {
@@ -453,7 +453,7 @@ const photos = [
         date: "Junio, 2025",
         camera: "Nikon D3200",
         settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#5c2419",
+        frame: "var(--photo-frame-mahogany)",
         frameSize: 3
     },
     {
@@ -465,203 +465,216 @@ const photos = [
         date: "Abril, 2022",
         camera: "Nikon D3200",
         settings: "ƒ/2 1/1000 50mm ISO200",
-        frame: "#6e543c",
+        frame: "var(--photo-frame-walnut)",
         frameSize: 5
     },
     {
-        title: "Igna 02",
-        description: "Igna. Nos conocimos durante mi época produciendo eventos, particularmente nos conocimos produciendo 'FestiGame'. Retrato en El Raval.",
-        location: "El Raval, Barcelona",
-        image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval-leonardo-salinas.webp",
-        alt: "Igna López",
-        date: "Junio, 2022",
-        camera: "Nikon D3200",
-        settings: "ƒ/2.8 1/500 50mm ISO400",
-        frame: "#ba8d5b",
+        title: "Héctor Salinas en el bar",
+        description: "Fotografía de Héctor Salinas tomando algo en un bar. Descripción pendiente de edición.",
+        location: "",
+        image: "https://leosalinas.com/img/photos/hector-salinas-bar-drink-leonardo-salinas.webp",
+        alt: "Héctor Salinas tomando algo en un bar",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-white)",
         frameSize: 3
     },
     {
-        title: "Rafael 02",
-        description: "Rafa, dueño del Atòmïc Bar en Gràcia. Observando la calle durante un día de Festa Major.",
+        title: "Tardeo en Atomic Bar",
+        description: "Una tarde en Atomic Bar. Descripción pendiente de edición.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/rafa-atomic-bar-leonardo-salinas.webp",
-        alt: "Rafael de Atòmïc Bar",
-        date: "Agosto, 2024",
-        camera: "Nikon D3200",
-        settings: "ƒ/4 1/80 55mm ISO800",
-        frame: "#241c18",
+        image: "https://leosalinas.com/img/photos/atomic-bar-tardeo-leonardo-salinas.webp",
+        alt: "Tardeo en Atomic Bar, en Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-graphite)",
         frameSize: 5
     },
     {
-        title: "Paola, Entre Latas 02",
-        description: "Paola debe ser de las personas que más acostumbro a ver sonreír en el barrio.",
+        title: "Festa Major de Gràcia",
+        description: "Una persona durante la Festa Major de Gràcia. Descripción pendiente de edición.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/paola-entre-latas-leonardo-salinas.webp",
-        alt: "Paola de Entre Latas",
-        date: "Agosto, 2025",
-        camera: "Nikon D3200",
-        settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#ba8d5b",
+        image: "https://leosalinas.com/img/photos/drunk-person-festa-major-gracia-leonardo-salinas.webp",
+        alt: "Persona durante la Festa Major de Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-honey)",
         frameSize: 2
     },
     {
-        title: "Timón 02",
-        description: "Timón, el perro más noble del barrio de Gràcia en Atòmïc Bar.",
-        location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/timon-atomic-bar-leonardo-salinas.webp",
-        alt: "Timón en Atòmïc Bar",
-        date: "Abril, 2024",
-        camera: "Nikon D3200",
-        settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#d8b888",
-        frameSize: 4
-    },
-    {
-        title: "La Pemy 02",
-        description: "Pablo y Pemy disfrutando de una tarde de descanso en el sofá.",
-        location: "Ñuñoa, Santiago de Chile",
-        image: "https://leosalinas.com/img/photos/pablo-pemy-leonardo-salinas.webp",
-        alt: "Pablo y Pemy",
-        date: "Agosto, 2016",
-        camera: "Huawei P8",
-        settings: "ƒ/2 1/587 2.38mm ISO64",
-        frame: "#1a1a1a",
-        frameSize: 1,
+        title: "Paola Vicente en Atomic Bar",
+        description: "Paola Vicente en Atomic Bar. Descripción pendiente de edición.",
+        location: "Atomic Bar, Gràcia",
+        image: "https://leosalinas.com/img/photos/paola-vicente-atomic-bar-leonardo-salinas.webp",
+        alt: "Paola Vicente en Atomic Bar, en Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-cedar)",
+        frameSize: 4,
         ratio: "3 / 2"
     },
     {
-        title: "Care' Hiena en Hornopirén 02",
-        description: "Paseo por el sur de Chile junto a Care' Hiena y el Volcán Hornopirén de fondo.",
-        location: "Hornopirén, Chile",
-        image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp",
-        alt: "Care Hiena en Chile",
-        date: "Enero, 2020",
-        camera: "Google Pixel 3a XL",
-        settings: "ƒ/1.8 1/838 4.44mm ISO65",
-        frame: "#5c2419",
+        title: "Sixto en Atomic Bar",
+        description: "Sixto en Atomic Bar, en Gràcia. Descripción pendiente de edición.",
+        location: "Atomic Bar, Gràcia",
+        image: "https://leosalinas.com/img/photos/sixto-middle-finger-atomic-bar-gracia-leonardo-salinas.webp",
+        alt: "Sixto en Atomic Bar, en Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-chocolate)",
+        frameSize: 1,
+    },
+    {
+        title: "Elyneis con capucha",
+        description: "Retrato de Elyneis con una sudadera con capucha. Descripción pendiente de edición.",
+        location: "",
+        image: "https://leosalinas.com/img/photos/elyneis-hoodie-leonardo-salinas.webp",
+        alt: "Elyneis con una sudadera con capucha",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-oxblood)",
         frameSize: 3
     },
     {
-        title: "Yelli 02",
-        description: "Retrato cotidiano de Yelli y Simy en la pastelería del barrio.",
+        title: "Linda Parenzan en Symi Pastisseria",
+        description: "Linda Parenzan en Symi Pastisseria, en Gràcia. Descripción pendiente de edición.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/yelli-symi-pastisseria-leonardo-salinas.webp",
-        alt: "Yelli y Simy Pastisseria",
-        date: "Junio, 2025",
-        camera: "Nikon D3200",
-        settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#6e543c",
+        image: "https://leosalinas.com/img/photos/linda-parenzan-symi-pastisseria-bar-atomic-gracia-leonardo-salinas.webp",
+        alt: "Linda Parenzan en Symi Pastisseria, en Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-cedar)",
         frameSize: 5
     },
     {
-        title: "Citroën en El Clot 02",
-        description: "Un vehículo clásico aparcado pacientemente entre las calles del barrio de El Clot.",
-        location: "El Clot, Barcelona",
-        image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot-leonardo-salinas.webp",
-        alt: "Citroën aparcado en El Clot",
-        date: "Abril, 2022",
-        camera: "Nikon D3200",
-        settings: "ƒ/2 1/1000 50mm ISO200",
-        frame: "#1a1a1a",
+        title: "Matías y el vinilo en Gràcia",
+        description: "Matías en un bar con vinilos, en Gràcia. Descripción pendiente de edición.",
+        location: "Gràcia, Barcelona",
+        image: "https://leosalinas.com/img/photos/matias-bar-vinil-gracia-leonardo-salinas.webp",
+        alt: "Matías en un bar con vinilos, en Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-gray)",
         frameSize: 1
     },
     {
-        title: "Igna 03",
-        description: "Igna. Nos conocimos durante mi época produciendo eventos, particularmente nos conocimos produciendo 'FestiGame'. Retrato en El Raval.",
-        location: "El Raval, Barcelona",
-        image: "https://leosalinas.com/img/photos/igna-lopez-barrio-raval-leonardo-salinas.webp",
-        alt: "Igna López",
-        date: "Junio, 2022",
-        camera: "Nikon D3200",
-        settings: "ƒ/2.8 1/500 50mm ISO400",
-        frame: "#241c18",
+        title: "Alessandro en silueta",
+        description: "Silueta de Alessandro con sombrero. Descripción pendiente de edición.",
+        location: "",
+        image: "https://leosalinas.com/img/photos/alessandro-silueta-sombrero-leonardo-salinas.webp",
+        alt: "Silueta de Alessandro con sombrero",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-caramel)",
         frameSize: 5
     },
     {
-        title: "Rafael 03",
-        description: "Rafa, dueño del Atòmïc Bar en Gràcia. Observando la calle durante un día de Festa Major.",
-        location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/rafa-atomic-bar-leonardo-salinas.webp",
-        alt: "Rafael de Atòmïc Bar",
-        date: "Agosto, 2024",
-        camera: "Nikon D3200",
-        settings: "ƒ/4 1/80 55mm ISO800",
-        frame: "#ba8d5b",
+        title: "Isabel en un café de Barcelona",
+        description: "Isabel en un café de Barcelona. Descripción pendiente de edición.",
+        location: "Barcelona",
+        image: "https://leosalinas.com/img/photos/isabel-cafe-barcelona-leonardo-salinas.webp",
+        alt: "Isabel en un café de Barcelona",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-silver)",
         frameSize: 2
     },
     {
-        title: "Paola, Entre Latas 03",
-        description: "Paola debe ser de las personas que más acostumbro a ver sonreír en el barrio.",
-        location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/paola-entre-latas-leonardo-salinas.webp",
-        alt: "Paola de Entre Latas",
-        date: "Agosto, 2025",
-        camera: "Nikon D3200",
-        settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#d8b888",
+        title: "Hombre con móvil y reflejo",
+        description: "Un hombre con su móvil y su reflejo. Descripción pendiente de edición.",
+        location: "",
+        image: "https://leosalinas.com/img/photos/hombre-movil-reflejo-leonardo-salinas.webp",
+        alt: "Hombre con móvil y su reflejo",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-white)",
         frameSize: 4
     },
     {
-        title: "Timón 03",
-        description: "Timón, el perro más noble del barrio de Gràcia en Atòmïc Bar.",
+        title: "Nat en Atomic Bar",
+        description: "Nat en Atomic Bar, en Gràcia. Descripción pendiente de edición.",
         location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/timon-atomic-bar-leonardo-salinas.webp",
-        alt: "Timón en Atòmïc Bar",
-        date: "Abril, 2024",
-        camera: "Nikon D3200",
-        settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#1a1a1a",
+        image: "https://leosalinas.com/img/photos/nat-atomic-bar-gracia-leonardo-salinas.webp",
+        alt: "Nat en Atomic Bar, en Gràcia",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-light-gray)",
         frameSize: 1
     },
     {
-        title: "La Pemy 03",
-        description: "Pablo y Pemy disfrutando de una tarde de descanso en el sofá.",
-        location: "Ñuñoa, Santiago de Chile",
-        image: "https://leosalinas.com/img/photos/pablo-pemy-leonardo-salinas.webp",
-        alt: "Pablo y Pemy",
-        date: "Agosto, 2016",
-        camera: "Huawei P8",
-        settings: "ƒ/2 1/587 2.38mm ISO64",
-        frame: "#5c2419",
+        title: "Matilde, Pablo y Claudia en Barceloneta",
+        description: "Matilde, Pablo y Claudia en Barceloneta. Descripción pendiente de edición.",
+        location: "Barceloneta, Barcelona",
+        image: "https://leosalinas.com/img/photos/matilde-pablo-claudia-barceloneta-leonardo-salinas.webp",
+        alt: "Matilde, Pablo y Claudia en Barceloneta",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-chocolate)",
         frameSize: 3,
         ratio: "3 / 2"
     },
     {
-        title: "Care' Hiena en Hornopirén 03",
-        description: "Paseo por el sur de Chile junto a Care' Hiena y el Volcán Hornopirén de fondo.",
-        location: "Hornopirén, Chile",
-        image: "https://leosalinas.com/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp",
-        alt: "Care Hiena en Chile",
-        date: "Enero, 2020",
-        camera: "Google Pixel 3a XL",
-        settings: "ƒ/1.8 1/838 4.44mm ISO65",
-        frame: "#6e543c",
+        title: "Rocío en el Gótico",
+        description: "Rocío en el barrio Gótico de Barcelona. Descripción pendiente de edición.",
+        location: "Barcelona",
+        image: "https://leosalinas.com/img/photos/rocio-gotico-barcelona-leonardo-salinas.webp",
+        alt: "Rocío en el barrio Gótico de Barcelona",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-warm-gray)",
         frameSize: 5
     },
     {
-        title: "Yelli 03",
-        description: "Retrato cotidiano de Yelli y Simy en la pastelería del barrio.",
-        location: "Gràcia, Barcelona",
-        image: "https://leosalinas.com/img/photos/yelli-symi-pastisseria-leonardo-salinas.webp",
-        alt: "Yelli y Simy Pastisseria",
-        date: "Junio, 2025",
-        camera: "Nikon D3200",
-        settings: "ƒ/1.8 1/100 35mm ISO400",
-        frame: "#1a1a1a",
+        title: "Exhibición de Fórmula 1 en Barcelona",
+        description: "Un niño en una exhibición de Fórmula 1 en Barcelona. Descripción pendiente de edición.",
+        location: "Barcelona",
+        image: "https://leosalinas.com/img/photos/formula-1-exhibicion-barcelona-nino-alegria-leonardo-salinas.webp",
+        alt: "Niño en una exhibición de Fórmula 1 en Barcelona",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-espresso)",
         frameSize: 1
     },
     {
-        title: "Citroën en El Clot 03",
-        description: "Un vehículo clásico aparcado pacientemente entre las calles del barrio de El Clot.",
-        location: "El Clot, Barcelona",
-        image: "https://leosalinas.com/img/photos/citroen-parked-barcelona-el-clot-leonardo-salinas.webp",
-        alt: "Citroën aparcado en El Clot",
-        date: "Abril, 2022",
-        camera: "Nikon D3200",
-        settings: "ƒ/2 1/1000 50mm ISO200",
-        frame: "#ba8d5b",
+        title: "Niña en el Carnaval de Palamós",
+        description: "Una niña en el Carnaval de Palamós. Descripción pendiente de edición.",
+        location: "Palamós",
+        image: "https://leosalinas.com/img/photos/carnaval-palamos-nena-leonardo-salinas.webp",
+        alt: "Niña en el Carnaval de Palamós",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-sand)",
+        frameSize: 3
+    },
+    {
+        title: "Valentina con abrigo de invierno",
+        description: "Valentina con su abrigo de invierno. Descripción pendiente de edición.",
+        location: "",
+        image: "https://leosalinas.com/img/photos/valentina-abrigo-winter-leonardo-salinas.webp",
+        alt: "Valentina con abrigo de invierno",
+        date: "",
+        camera: "",
+        settings: "",
+        frame: "var(--photo-frame-honey)",
         frameSize: 3
     }
+    // Colores disponibles: "var(--photo-frame-charcoal)", "var(--photo-frame-espresso)", "var(--photo-frame-mahogany)", "var(--photo-frame-walnut)", "var(--photo-frame-caramel)", "var(--photo-frame-light-wood)", "var(--photo-frame-oxblood)", "var(--photo-frame-cedar)", "var(--photo-frame-oak)", "var(--photo-frame-honey)", "var(--photo-frame-sand)", "var(--photo-frame-chocolate)", "var(--photo-frame-ink)", "var(--photo-frame-graphite)", "var(--photo-frame-gray)", "var(--photo-frame-warm-gray)", "var(--photo-frame-silver)", "var(--photo-frame-cool-gray)", "var(--photo-frame-light-gray)", "var(--photo-frame-white)"
 ];
 
 let youtubeApiPromise;
@@ -952,8 +965,8 @@ function bindProjectVideos(container) {
 function renderPhotos() {
     const photoGrid = document.querySelector("#photo-grid");
     const isPhotosPage = Boolean(photoGrid);
-    const photosToRender = isPhotosPage ? photos : photos.slice(0, 8);
-    const randomizedPhotos = shuffleItems(photosToRender);
+    const randomizedPhotos = shuffleItems(photos);
+    const photosToRender = isPhotosPage ? randomizedPhotos : randomizedPhotos.slice(0, 8);
     const renderGroup = group => group.map(photo => `
         <button class="photo-card" type="button" data-photo-index="${photos.indexOf(photo)}" aria-label="Ver fotografía: ${photo.alt}" aria-pressed="false">
             <span class="photo-frame photo-frame-${photo.frameSize}" style="--frame-color: ${photo.frame}">
@@ -965,7 +978,7 @@ function renderPhotos() {
     `).join("");
 
     if (photoGrid) {
-        photoGrid.innerHTML = renderGroup(randomizedPhotos);
+        photoGrid.innerHTML = renderGroup(photosToRender);
         return;
     }
 
@@ -973,8 +986,8 @@ function renderPhotos() {
     const secondGrid = document.querySelector("#photo-grid-second");
     if (!firstGrid || !secondGrid) return;
 
-    firstGrid.innerHTML = renderGroup(randomizedPhotos.slice(0, 4));
-    secondGrid.innerHTML = renderGroup(randomizedPhotos.slice(4));
+    firstGrid.innerHTML = renderGroup(photosToRender.slice(0, 4));
+    secondGrid.innerHTML = renderGroup(photosToRender.slice(4));
 }
 
 function bindPhotoModal() {
@@ -1000,7 +1013,7 @@ function bindPhotoModal() {
             touchResetTimer = window.setTimeout(() => {
                 card.classList.remove("is-touch-active");
                 card.setAttribute("aria-pressed", "false");
-            }, 5000);
+            }, 3000);
             event.preventDefault();
             return;
         }
