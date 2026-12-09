@@ -13,6 +13,18 @@ async function loadComponents() {
     }));
 }
 
+function normalizeInternalLinks() {
+    const currentPath = window.location.pathname.replace(/index\.html$/, "");
+    const sectionPath = currentPath.match(/^(.*\/)(?:about|portfolio|photos)\/?$/);
+    const basePath = sectionPath?.[1] ?? (currentPath.endsWith("/") ? currentPath : `${currentPath}/`);
+
+    document.querySelectorAll('a[href^="/"]').forEach(link => {
+        const href = link.getAttribute("href");
+        if (href.startsWith("//")) return;
+        link.setAttribute("href", `${basePath}${href.slice(1)}`);
+    });
+}
+
 function initBackToTop() {
     const button = document.createElement("button");
     button.className = "back-to-top";
@@ -52,6 +64,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         return;
     }
 
+    normalizeInternalLinks();
     initProjects();
     initPhotos();
 });

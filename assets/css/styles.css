@@ -743,7 +743,8 @@ a {
 }
 
 @media (hover: hover) {
-    #galeria:has(.photo-card:hover) .photo-card:not(:hover) {
+    #photos:has(.photo-card:hover) .photo-card:not(:hover),
+    .photos-page:has(.photo-card:hover) .photo-card:not(:hover) {
         opacity: .75;
     }
 
@@ -765,7 +766,8 @@ a {
         filter: grayscale(0);
     }
 
-    #galeria:has(.photo-card.is-touch-active) .photo-card:not(.is-touch-active) {
+    #photos:has(.photo-card.is-touch-active) .photo-card:not(.is-touch-active),
+    .photos-page:has(.photo-card.is-touch-active) .photo-card:not(.is-touch-active) {
         opacity: .8;
     }
 }
@@ -1012,18 +1014,18 @@ a {
 }
 
 .portfolio-section {
-    background: #fffaf7;
+    background: #fff;
 }
 
 .gallery-section {
-    background: #fff;
+    background: #fffaf7;
 }
 
 .site-footer {
     display: block;
     width: 100%;
     max-width: none;
-    background: #fff;
+    background: #fffaf7;
     color: var(--muted);
     font-size: .8rem;
     letter-spacing: .08em;
