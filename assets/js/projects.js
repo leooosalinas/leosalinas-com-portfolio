@@ -378,9 +378,23 @@ function renderProjects() {
     if (!grid) return;
 
     const isDedicatedPortfolio = Boolean(grid.closest(".portfolio-page"));
-    const projectsPerPage = isDedicatedPortfolio ? 6 : 4;
-    const loadMoreButton = isDedicatedPortfolio ? document.querySelector("#load-more-projects") : null;
+    const projectsPerPage = 4;
     let visibleProjectCount = 0;
+    let loadObserver;
+
+    const loadOnScroll = () => {
+        if (!isDedicatedPortfolio || loadObserver) return;
+
+        if (visibleProjectCount >= projects.length) {
+            window.removeEventListener("scroll", loadOnScroll);
+            return;
+        }
+
+        const lastProject = grid.lastElementChild;
+        if (lastProject && lastProject.getBoundingClientRect().top <= window.innerHeight + 200) {
+            appendNextBatch();
+        }
+    };
 
     const renderProject = project => {
         const newTabAttributes = project.newTab ? 'target="_blank" rel="noopener noreferrer"' : "";
@@ -407,7 +421,15 @@ function renderProjects() {
         `;
     };
 
-    const appendNextBatch = scrollToBatch => {
+    const appendNextBatch = () => {
+        if (visibleProjectCount >= projects.length) {
+            loadObserver?.disconnect();
+            return;
+        }
+
+        const previousLastProject = grid.lastElementChild;
+        if (previousLastProject) loadObserver?.unobserve(previousLastProject);
+
         const batchStart = visibleProjectCount;
         const nextProjects = projects.slice(batchStart, batchStart + projectsPerPage);
         if (!nextProjects.length) return;
@@ -419,17 +441,28 @@ function renderProjects() {
             .slice(batchStart, visibleProjectCount)
             .forEach(bindProjectVideos);
 
-        if (loadMoreButton) {
-            loadMoreButton.hidden = visibleProjectCount >= projects.length;
-        }
-
-        if (scrollToBatch) {
-            grid.children[batchStart].scrollIntoView({ behavior: "smooth", block: "start" });
+        if (isDedicatedPortfolio && visibleProjectCount < projects.length) {
+            if (loadObserver) {
+                loadObserver.observe(grid.lastElementChild);
+            } else {
+                window.requestAnimationFrame(loadOnScroll);
+            }
+        } else {
+            loadObserver?.disconnect();
+            window.removeEventListener("scroll", loadOnScroll);
         }
     };
 
-    appendNextBatch(false);
-    loadMoreButton?.addEventListener("click", () => appendNextBatch(true));
+    if (isDedicatedPortfolio && "IntersectionObserver" in window) {
+        loadObserver = new IntersectionObserver(entries => {
+            if (entries.some(entry => entry.isIntersecting)) appendNextBatch();
+        }, { rootMargin: "200px 0px" });
+    } else if (isDedicatedPortfolio) {
+        window.addEventListener("scroll", loadOnScroll, { passive: true });
+    }
+
+    appendNextBatch();
+    loadOnScroll();
     grid.addEventListener("click", event => {
         const returnLink = event.target.closest(".project-description-return");
         if (returnLink && grid.contains(returnLink)) {

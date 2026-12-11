@@ -15,7 +15,7 @@ async function loadComponents() {
 
 function normalizeInternalLinks() {
     const currentPath = window.location.pathname.replace(/index\.html$/, "");
-    const sectionPath = currentPath.match(/^(.*\/)(?:about|portfolio|photos)\/?$/);
+    const sectionPath = currentPath.match(/^(.*\/)(?:about|portfolio|photos|legal)\/?$/);
     const basePath = sectionPath?.[1] ?? (currentPath.endsWith("/") ? currentPath : `${currentPath}/`);
 
     document.querySelectorAll('a[href^="/"]').forEach(link => {

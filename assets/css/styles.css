@@ -384,10 +384,6 @@ body {
             transform: scale(1.2);
         }
 
-        .more-projects-wrap .text-link[hidden] {
-            display: none;
-        }
-
         .text-link:hover {
             background: var(--ink);
             color: #fff;
@@ -977,7 +973,8 @@ a {
 }
 
 .about-description h3,
-.about-highlights h3 {
+.about-highlights h3,
+.legal-content h2 {
     margin: 0 0 .75rem;
     font-size: clamp(1.1rem, 2.5vw, 1.4rem);
     font-weight: 600;
