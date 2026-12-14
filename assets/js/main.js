@@ -1,5 +1,5 @@
-import { initProjects } from "./projects.js";
-import { initPhotos } from "./photos.js";
+import { initProjects } from "./projects.js?v=20261214-assets-dir";
+import { initPhotos } from "./photos.js?v=20261214-assets-dir";
 import { initAboutCarousel } from "./about.js";
 
 async function loadComponents() {
@@ -17,6 +17,11 @@ function normalizeInternalLinks() {
     const currentPath = window.location.pathname.replace(/index\.html$/, "");
     const sectionPath = currentPath.match(/^(.*\/)(?:about|portfolio|photos|legal)\/?$/);
     const basePath = sectionPath?.[1] ?? (currentPath.endsWith("/") ? currentPath : `${currentPath}/`);
+
+    document.querySelectorAll("[data-site-asset]").forEach(element => {
+        element.setAttribute("src", `${basePath}${element.dataset.siteAsset}`);
+        element.removeAttribute("data-site-asset");
+    });
 
     document.querySelectorAll('a[href^="/"]').forEach(link => {
         const href = link.getAttribute("href");

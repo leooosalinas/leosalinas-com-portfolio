@@ -1,5 +1,7 @@
 // Edita estos cuatro proyectos: media, metadatos, etiquetas, título y tamaño visual.
 // Usa layout: "wide" para una columna o layout: "half" para compartir la fila.
+import { siteAsset } from "./site-assets.js?v=20261214-assets-dir";
+
 const projects = [
     {
         title: "Co-fundador de una plataforma de noticias y contenido de esports en Latinoamérica",
@@ -12,8 +14,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/juegaesports-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/juegaesports-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/juegaesports-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/juegaesports-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Juegaesports.com, noticias y contenido de esports en Latam"
         }
     },
@@ -28,14 +30,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/ring-royale-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/ring-royale-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/ring-royale-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/ring-royale-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Teaser Ring Royale"
         }
     },
     {
         title: "Liderando la comunicación, contenido y storytelling para una organización profesional de Artes Marciales Mixtas",
-        description: "Dirigí la estrategia de comunicación digital, narrativa y difusión de eventos en vivo para <mark>LUX Fight League</mark>, la organización de MMA más importante de Latinoamérica. Supervisé la producción audiovisual previa y durante sus eventos en vivo, alcanzando millones de visualizaciones en redes sociales.",
+        description: "A través de la agencia Mashin, dirigí la estrategia de comunicación digital, narrativa y difusión de eventos en vivo para <mark>LUX Fight League</mark>, la organización de MMA más importante de Latinoamérica. Supervisé la producción audiovisual previa y durante sus eventos en vivo, alcanzando millones de visualizaciones en redes sociales.",
         href: "#",
         newTab: false,
         date: "2021-2023",
@@ -44,8 +46,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/reel-lux-fight-league-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/reel-lux-fight-league-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/reel-lux-fight-league-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/reel-lux-fight-league-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel LUX Fight League, liga profesional de Artes Marciales Mixtas (MMA)"
         }
     },
@@ -60,8 +62,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/kaos-latin-gamers-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/kaos-latin-gamers-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/kaos-latin-gamers-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/kaos-latin-gamers-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Kaos Latin Gamers KLG"
         }
     },
@@ -76,14 +78,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/land-vegas-vr-gaming-metaverse-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/land-vegas-vr-gaming-metaverse-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/land-vegas-vr-gaming-metaverse-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/land-vegas-vr-gaming-metaverse-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Land Vegas, VR Gaming Metaverse"
         }
     },
     {
         title: "Dirigiendo actividades y contenidos para un evento masivo de videojuegos y cultura gaming en Chile y Colombia",
-        description: "Lideré la dirección de contenidos y programación integral de <mark>FestiGame</mark>, el mayor festival gamer de Sudamérica (+40.000 asistentes en Santiago de Chile y +25.000 asistentes en Bogotá, Colombia), coordinando actividades y equipos humanos detrás de ellos. Articulé activaciones inéditas con gigantes globales como PlayStation, Nintendo, Xbox, Twitch, EA, Ubisoft, 2K, Konami, Warner Bros y Epic Games, entre otros.",
+        description: "Lideré, durante años, la dirección de contenidos y programación integral de <mark>FestiGame</mark>, el mayor festival gamer de Sudamérica (+40.000 asistentes en Santiago de Chile y +25.000 asistentes en Bogotá, Colombia), coordinando actividades y equipos humanos detrás de ellos. Articulé activaciones inéditas con gigantes globales como PlayStation, Nintendo, Xbox, Twitch, EA, Ubisoft, 2K, Konami, Warner Bros y Epic Games, entre otros.",
         href: "#",
         newTab: false,
         date: "2013-2019",
@@ -92,8 +94,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/festigame-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/festigame-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/festigame-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/festigame-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel FestiGame Chile"
         }
     },
@@ -108,9 +110,25 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/sesion-fotos-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/sesion-fotos-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/sesion-fotos-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/sesion-fotos-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Sesiones de Fotos x Leo(nardo) Salinas"
+        }
+    },
+    {
+        title: "Produciendo reels y piezas audiovisuales para comercios locales y música en vivo en Barcelona",
+        description: "Creación de contenido audiovisual en formato corto para potenciar la identidad digital de negocios de barrio en Barcelona, tales como <mark>Atòmïc Bar, Entre Latas, Llibreria Sonora y Broken Heart Tattoo</mark>, sumando registros audiovisuales de las visitas de <mark>Acid Coco y Jazztick</mark> a la escena local.",
+        href: "#",
+        newTab: false,
+        date: "2023-Presente",
+        location: "Freelance",
+        tags: ["Producción Audiovisual", "Contenido Digital", "Comercio Local", "Música en Vivo"],
+        layout: "half",
+        media: {
+            type: "video",
+            src: siteAsset("assets/img/portfolio/videos-locales-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/videos-locales-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
+            alt: "Reel de Vídeos x Leo(nardo) Salinas"
         }
     },
     {
@@ -124,8 +142,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/sprint-gaming-live-roulette-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/sprint-gaming-live-roulette-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/sprint-gaming-live-roulette-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/sprint-gaming-live-roulette-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Sprint Gaming"
         }
     },
@@ -140,8 +158,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/symi-pastisseria-videos-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/symi-pastisseria-videos-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/symi-pastisseria-videos-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/symi-pastisseria-videos-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Symi Pastisseria"
         }
     },
@@ -156,8 +174,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/rostisseria-tonys-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/rostisseria-tonys-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/rostisseria-tonys-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/rostisseria-tonys-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel Rostisseria Tony's, Pollastre a l'Ast i molt plat més. Palamós, Girona."
         }
     },
@@ -172,8 +190,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/atomic-bar-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/atomic-bar-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/atomic-bar-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/atomic-bar-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "QR Menu Atòmïc Bar, en el barrio de Gràcia, en Barcelona."
         }
     },
@@ -188,8 +206,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/nailash-experience-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/nailash-experience-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/nailash-experience-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/nailash-experience-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Nailash Experience (ahora La Femme Beauty), un salón de belleza ubicado en El Prat de Llobregat, Barcelona, España."
         }
     },
@@ -204,8 +222,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/coworking-epicentre-palamos-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/coworking-epicentre-palamos-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/coworking-epicentre-palamos-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/coworking-epicentre-palamos-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Coworking Epicentre Palamós, espacio de estudio, trabajo y networking, ubicado en Palamós, Girona, España."
         }
     },
@@ -220,14 +238,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/formula-e-runner-race-control-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/formula-e-runner-race-control-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/formula-e-runner-race-control-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/formula-e-runner-race-control-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "FIA Runner para el Santiago ePrix 2020 de la Formula E."
         }
     },
     {
         title: "Dirigiendo los contenidos de un evento gamer televisado a nivel nacional en Teletón",
-        description: "Estuve a cargo de los contenidos, la parrilla de escenario y las actividades para asistentes de <mark>Gamertón by FestiGame 2018</mark>, transmitido en cadena nacional dentro de la Teletón. El espacio superó los 48 puntos de rating, consolidándose como uno de los bloques más vistos de la jornada televisiva.",
+        description: "En trabajo en conjunto entre el área de contenidos de Teletón y FestiGame, estuve a cargo de los contenidos, la parrilla de escenario y las actividades para asistentes de <mark>Gamertón by FestiGame 2018</mark>, transmitido en cadena nacional dentro de la Teletón. El espacio superó los 48 puntos de rating, consolidándose como uno de los bloques más vistos de la jornada televisiva.",
         href: "#",
         newTab: false,
         date: "2018",
@@ -236,8 +254,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/gamerton-teleton-festigame-2018-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/gamerton-teleton-festigame-2018-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/gamerton-teleton-festigame-2018-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/gamerton-teleton-festigame-2018-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Gamertón by FestiGame 2018, bloque de entretenimiento para Teletón 2018, en vivo por televisión a nivel nacional."
         }
     },
@@ -252,8 +270,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/olimaclan-uc-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/olimaclan-uc-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/olimaclan-uc-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/olimaclan-uc-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Representación de Camilo 'Olimaclan' Lara, jugador profesional de EA FIFA."
         }
     },
@@ -268,14 +286,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/expo-diversidad-2018-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/expo-diversidad-2018-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/expo-diversidad-2018-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/expo-diversidad-2018-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Expo Diversidad 2018, evento realizado en Estación Mapocho, en Santiago de Chile."
         }
     },
     {
         title: "Apoyando las comunicaciones para ciclo de innovación social y música en Chile",
-        description: "Me desempeñé como apoyo en comunicaciones para el ciclo <mark>'fiiS emergente'</mark>, parte de la programación oficial de fiiS 2016 en Santiago de Chile. Coordiné la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
+        description: "Realicé labores para el ciclo <mark>'fiiS emergente'</mark>, parte de la programación oficial de <mark>fiiS 2016</mark> en Santiago de Chile. Fui parte del equipo de comunicaciones, apoyando en la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
         href: "#",
         newTab: false,
         date: "2016",
@@ -284,13 +302,13 @@ const projects = [
         layout: "half",
         media: {
             type: "image",
-            src: "https://leosalinas.com/img/portfolio/fiis-2016-charlas-leonardo-salinas.webp",
+            src: siteAsset("assets/img/portfolio/fiis-2016-charlas-leonardo-salinas.webp"),
             alt: "Charlas de fiiS 2016, ciclo fiiS emergente."
         }
     },
     {
         title: "Co-produciendo contenidos tecnológicos y educativos para feria escolar ministerial",
-        description: "Lideré la co-producción de contenidos de <mark>ExpoNauta 2014 & 2015</mark>, encuentro sobre robótica y nuevas tecnologías organizado por el departamento Enlaces del Ministerio de Educación de Chile (MINEDUC). Diseñé experiencias interactivas que convocaron a más de 1.000 estudiantes de enseñanza básica.",
+        description: "Fui parte del equipo de contenidos de <mark>ExpoNauta 2014 & 2015</mark>, encuentro sobre robótica y nuevas tecnologías organizado por el departamento Enlaces del Ministerio de Educación de Chile (MINEDUC). En conjunto, diseñamos experiencias que convocaron a más de 1.000 estudiantes de enseñanza básica.",
         href: "#",
         newTab: false,
         date: "2014-2015",
@@ -299,14 +317,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/exponauta-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/exponauta-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/exponauta-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/exponauta-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel ExpoNauta, evento para estudiantes, organizado por el Ministerio de Educación de Chile."
         }
     },
     {
         title: "Co-produciendo un encuentro de innovación tecnológica y robótica para docentes",
-        description: "Participé en la producción de <mark>ExpoEnlaces 2015</mark>, evento educativo impulsado por el departamento Enlaces del Ministerio de Educación de Chile (MINEDUC). La instancia acercó la robótica, la computación y nuevas herramientas digitales a profesores para transformar sus metodologías en el aula.",
+        description: "Participé en la producción y desarrollo de contenidos para <mark>ExpoEnlaces 2015</mark>, evento educativo impulsado por el departamento Enlaces del Ministerio de Educación de Chile (MINEDUC). La instancia acercó la robótica, la computación y nuevas herramientas digitales a profesores para transformar sus metodologías en el aula.",
         href: "#",
         newTab: false,
         date: "2015",
@@ -315,14 +333,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/expoenlaces-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/expoenlaces-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/expoenlaces-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/expoenlaces-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Reel ExpoEnlaces, evento para profesores y docentes, organizado por el Ministerio de Educación de Chile."
         }
     },
     {
         title: "Apoyo en producción y dirección de prensa de un desfile de moda en Viña del Mar",
-        description: "Participé en la producción y gestión de prensa para <mark>Pasarela Enjoy Viña del Mar</mark> by Grupo Pasarela, evento de moda celebrado en los jardines del Casino de Viña del Mar como antesala al reconocido festival de la ciudad. Coordiné la cobertura de medios y el despliegue mediático del desfile.",
+        description: "Junto al equipo de Grupo Pasarela, participé en la producción y gestión de prensa para <mark>Pasarela Enjoy Viña del Mar</mark>, evento de moda celebrado en los jardines del Casino de Viña del Mar como antesala al reconocido festival de la ciudad. Coordiné la cobertura de medios y el despliegue mediático del desfile.",
         href: "#",
         newTab: false,
         date: "2015-2017",
@@ -331,14 +349,14 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/grupo-pasarela-enjoy-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/grupo-pasarela-enjoy-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/grupo-pasarela-enjoy-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/grupo-pasarela-enjoy-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Pasarela Enjoy Viña del Mar, evento de moda anual realizados en los jardines del Casino de Viña del Mar."
         }
     },
     {
         title: "Co-fundador y director general de un medio digital de videojuegos en español",
-        description: "Co-fundé y asumí la dirección general de <mark>Glitch.cl</mark>, portal especializado en noticias y contenido de cultura gamer en español. Lideré la línea editorial, la cobertura de grandes eventos y entrevistas exclusivas con referentes y ejecutivos de la industria.",
+        description: "Co-fundé y asumí la dirección general de <mark>Glitch.cl</mark>, portal especializado en noticias y contenido de cultura gamer en español. Junto a un hermoso equipo de personas, lideramos juntos la línea editorial, la cobertura de grandes eventos y entrevistas exclusivas con referentes y ejecutivos de la industria.",
         href: "#",
         newTab: false,
         date: "2010-2012",
@@ -347,8 +365,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/glitch-reel-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/glitch-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/glitch-reel-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/glitch-reel-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Glitch.cl, portal de noticias y columnas de videojuegos en español."
         }
     },
@@ -363,8 +381,8 @@ const projects = [
         layout: "half",
         media: {
             type: "video",
-            src: "https://leosalinas.com/img/portfolio/proyectos-multimedia-leonardo-salinas.mp4",
-            poster: "https://leosalinas.com/img/portfolio/proyectos-multimedia-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80",
+            src: siteAsset("assets/img/portfolio/proyectos-multimedia-leonardo-salinas.mp4"),
+            poster: siteAsset("assets/img/portfolio/proyectos-multimedia-leonardo-salinas.webp?auto=format&fit=crop&w=1200&q=80"),
             alt: "Colección de proyectos multimedia realizados por Leo(nardo) Salinas"
         }
     }

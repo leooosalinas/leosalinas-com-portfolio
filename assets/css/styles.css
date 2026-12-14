@@ -508,6 +508,11 @@ a {
     letter-spacing: -.04em;
 }
 
+
+.site-title:hover {
+    color: var(--photo-frame-gray);
+}
+
 .desktop-nav a,
 .site-footer a,
 .mobile-nav a {
@@ -527,6 +532,13 @@ a {
     text-decoration-color: rgba(34, 34, 34, .35);
     text-decoration-thickness: 1px;
     text-underline-offset: .18em;
+}
+
+a[target="_blank"]::after {
+    content: " ↗";
+    font-size: 0.8em;
+    font-weight: 900;
+    text-decoration: none;
 }
 
 .btn-close {
@@ -1126,18 +1138,26 @@ a {
 }
 
 .about-page-actions {
-    flex-wrap: wrap;
-    gap: clamp(2rem, 5vw, 3.5rem);
-}
-
-.about-more-wrap {
-    display: flex;
     justify-content: center;
+    gap: 1rem;
     margin-top: clamp(3rem, 7vw, 6rem);
 }
 
-.about-more-wrap .text-link {
-    transform: scale(1.2);
+@media (max-width: 575.98px) {
+    .about-page-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .75rem;
+    }
+
+    .about-page-actions .intro-button--primary {
+        grid-column: 1 / -1;
+    }
+
+    .about-page-actions .intro-button--secondary {
+        padding: 0 .5rem;
+        font-size: .75rem;
+    }
 }
 
 @media (max-width: 767.98px) {
