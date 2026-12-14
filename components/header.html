@@ -1,30 +1,35 @@
 <header class="site-header container-xl py-4 py-lg-5" id="inicio">
-    <a class="site-brand" href="/" aria-label="Leo(nardo) Salinas, inicio">
+    <a class="site-brand" href="/" data-site-home aria-label="Leo(nardo) Salinas, inicio" data-i18n-aria-label="home">
         <span class="site-title">Leo(nardo)</span>
     </a>
-    <nav class="desktop-nav" aria-label="Navegación principal">
-        <a href="/portfolio/">Portfolio</a>
-        <a href="/photos/">Fotografías</a>
-        <a href="/about/">Sobre mí</a>
-        <a href="#contact">Contacto</a>
+    <nav class="desktop-nav" aria-label="Navegación principal" data-i18n-aria-label="mainNavigation">
+        <a href="/portfolio/" data-site-route="portfolio" data-i18n="portfolio">Portfolio</a>
+        <a href="/photos/" data-site-route="photos" data-i18n="photos">Fotografías</a>
+        <a href="/about/" data-site-route="about" data-i18n="about">Sobre mí</a>
+        <a href="#contact" data-site-contact data-i18n="contact">Contacto</a>
     </nav>
-    <button class="menu-toggle btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobile-navigation" aria-controls="mobile-navigation" aria-label="Abrir menú">
+    <nav class="language-switcher" aria-label="Language selection" data-i18n-aria-label="languageSelection">
+        <a href="/es/" data-language-switch="es" lang="es">ESP</a>
+        <a href="/en/" data-language-switch="en" lang="en">ENG</a>
+        <a href="/ca/" data-language-switch="ca" lang="ca">CAT</a>
+    </nav>
+    <button class="menu-toggle btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobile-navigation" aria-controls="mobile-navigation" aria-label="Abrir menú" data-i18n-aria-label="openMenu">
         <span></span><span></span><span></span>
     </button>
 </header>
 
 <div class="offcanvas offcanvas-end mobile-navigation" tabindex="-1" id="mobile-navigation" aria-labelledby="mobile-navigation-title">
     <div class="offcanvas-header border-bottom">
-        <h2 class="offcanvas-title" id="mobile-navigation-title">Menú</h2>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+        <h2 class="offcanvas-title" id="mobile-navigation-title" data-i18n="menu">Menú</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar" data-i18n-aria-label="close"></button>
     </div>
     <div class="offcanvas-body d-flex flex-column justify-content-between">
-        <nav class="mobile-nav" aria-label="Navegación móvil">
-            <a href="/portfolio/" data-bs-dismiss="offcanvas">Portfolio</a>
-            <a href="/photos/" data-bs-dismiss="offcanvas">Fotografías</a>
-            <a href="/about/" data-bs-dismiss="offcanvas">Sobre mí</a>
-            <a href="#contact" data-bs-dismiss="offcanvas">Contacto</a>
+        <nav class="mobile-nav" aria-label="Navegación móvil" data-i18n-aria-label="mobileNavigation">
+            <a href="/portfolio/" data-site-route="portfolio" data-bs-dismiss="offcanvas" data-i18n="portfolio">Portfolio</a>
+            <a href="/photos/" data-site-route="photos" data-bs-dismiss="offcanvas" data-i18n="photos">Fotografías</a>
+            <a href="/about/" data-site-route="about" data-bs-dismiss="offcanvas" data-i18n="about">Sobre mí</a>
+            <a href="#contact" data-site-contact data-bs-dismiss="offcanvas" data-i18n="contact">Contacto</a>
         </nav>
-        <p class="mobile-signature">Leo(nardo)<br><span>desde Barcelona con amor 🖤</span></p>
+        <p class="mobile-signature">Leo(nardo)<br><span data-i18n="fromBarcelona">desde Barcelona con amor 🖤</span></p>
     </div>
 </div>
