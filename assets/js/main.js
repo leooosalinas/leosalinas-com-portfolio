@@ -1,4 +1,4 @@
-import { initProjects } from "./projects.js?v=20261215-cleanup1";
+import { initProjects } from "./projects.js?v=20261215-visible-video3";
 import { initPhotos } from "./photos.js?v=20261215-cleanup1";
 import { initAboutCarousel } from "./about.js";
 

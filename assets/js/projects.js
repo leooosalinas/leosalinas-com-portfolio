@@ -528,7 +528,7 @@ function renderProjects() {
         }
     };
 
-    if (isDedicatedPortfolio && "IntersectionObserver" in window) {
+    if (isDedicatedPortfolio && typeof IntersectionObserver === "function") {
         loadObserver = new IntersectionObserver(entries => {
             if (entries.some(entry => entry.isIntersecting)) appendNextBatch();
         }, { rootMargin: "200px 0px" });
@@ -688,7 +688,6 @@ function toggleYouTubePlayback(container) {
 function bindProjectVideos(container) {
     const loadNativeVideo = video => {
         if (!video.src && video.dataset.lazySrc) {
-            video.autoplay = true;
             video.poster = video.dataset.lazyPoster;
             video.src = video.dataset.lazySrc;
             delete video.dataset.lazySrc;
@@ -698,27 +697,40 @@ function bindProjectVideos(container) {
     };
 
     const playVideo = video => {
+        if (video.dataset.inViewport !== "true") return;
+
         loadNativeVideo(video);
         if (video.paused) {
             video.play().catch(error => {
+                if (error.name === "AbortError") return;
                 console.error(`No se pudo reproducir el video "${video.getAttribute("aria-label")}".`, error);
             });
         }
     };
 
-    const videoObserver = "IntersectionObserver" in window
+    const updateNativeVideoVisibility = (video, isVisible) => {
+        video.dataset.inViewport = String(isVisible);
+        if (isVisible) {
+            loadNativeVideo(video);
+            playVideo(video);
+        } else {
+            video.pause();
+        }
+    };
+
+    const videoObserver = typeof IntersectionObserver === "function"
         ? new IntersectionObserver(entries => {
             entries.forEach(entry => {
-                if (!entry.isIntersecting) return;
-
                 if (entry.target.matches(".youtube-player")) {
+                    if (!entry.isIntersecting) return;
                     loadYouTubeVideo(entry.target);
-                } else {
-                    loadNativeVideo(entry.target);
+                    videoObserver.unobserve(entry.target);
+                    return;
                 }
-                videoObserver.unobserve(entry.target);
+
+                updateNativeVideoVisibility(entry.target, entry.isIntersecting);
             });
-        }, { rootMargin: "200px 0px" })
+        })
         : null;
 
     container.querySelectorAll(".project-video").forEach(video => {
@@ -727,7 +739,15 @@ function bindProjectVideos(container) {
         } else if (video.matches(".youtube-player")) {
             loadYouTubeVideo(video);
         } else {
-            loadNativeVideo(video);
+            const updateVisibility = () => {
+                const bounds = video.getBoundingClientRect();
+                updateNativeVideoVisibility(video,
+                    bounds.bottom > 0 && bounds.top < window.innerHeight
+                    && bounds.right > 0 && bounds.left < window.innerWidth);
+            };
+            window.addEventListener("scroll", updateVisibility, { passive: true });
+            window.addEventListener("resize", updateVisibility, { passive: true });
+            updateVisibility();
         }
 
         if (video.matches(".youtube-player")) {
