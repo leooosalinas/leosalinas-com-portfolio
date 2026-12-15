@@ -73,6 +73,10 @@ function getLanguage() {
     return Object.hasOwn(interfaceText, language) ? language : "en";
 }
 
+function sitePath(path) {
+    return `${window.siteBasePath || ""}/${path.replace(/^\/+/, "")}`;
+}
+
 async function loadComponents() {
     const includes = [...document.querySelectorAll("[data-include]")];
     await Promise.all(includes.map(async element => {
@@ -88,23 +92,34 @@ function normalizeInternalLinks() {
     const language = getLanguage();
 
     document.querySelectorAll("[data-site-asset]").forEach(element => {
-        element.setAttribute("src", `/${element.dataset.siteAsset}`);
+        element.setAttribute("src", sitePath(element.dataset.siteAsset));
         element.removeAttribute("data-site-asset");
     });
 
     document.querySelectorAll("[data-site-home]").forEach(link => {
-        link.href = `/${language}/`;
+        link.href = sitePath(`${language}/`);
     });
     document.querySelectorAll("[data-site-route]").forEach(link => {
-        link.href = `/${language}/${link.dataset.siteRoute}/`;
+        link.href = sitePath(`${language}/${link.dataset.siteRoute}/`);
     });
     document.querySelectorAll("[data-site-contact]").forEach(link => {
-        link.href = `/${language}/#contact`;
+        link.href = `${window.location.pathname}#contact`;
+        link.addEventListener("click", event => {
+            const contactSection = document.getElementById("contact");
+            if (!contactSection) return;
+
+            event.preventDefault();
+            window.history.pushState(null, "", link.href);
+            contactSection.scrollIntoView({
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+            });
+        });
     });
     document.querySelectorAll("[data-language-switch]").forEach(link => {
         const targetLanguage = link.dataset.languageSwitch;
-        const currentRoute = window.location.pathname.replace(/^\/(?:es|en|ca)(?=\/|$)/, "");
-        link.href = `/${targetLanguage}${currentRoute || "/"}`;
+        const currentPath = window.location.pathname.slice((window.siteBasePath || "").length);
+        const currentRoute = currentPath.replace(/^\/(?:es|en|ca)(?=\/|$)/, "");
+        link.href = sitePath(`${targetLanguage}${currentRoute || "/"}`);
         if (targetLanguage === language) {
             link.setAttribute("aria-current", "page");
         }
@@ -115,6 +130,10 @@ function normalizeInternalLinks() {
                 console.warn("Could not save the language preference.", error);
             }
         });
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.href = `${window.location.pathname}${link.getAttribute("href")}`;
     });
 
     const translations = interfaceText[language];

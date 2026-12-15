@@ -2,9 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
+    <base href="./">
+    <script>
+        const pathSegments = window.location.pathname.split("/").filter(Boolean);
+        const isGitHubProjectPage = window.location.hostname.endsWith(".github.io")
+            && pathSegments.length > 0
+            && !["es", "en", "ca"].includes(pathSegments[0]);
+        window.siteBasePath = isGitHubProjectPage ? `/${pathSegments[0]}` : "";
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
-    <meta http-equiv="refresh" content="0; url=/en/">
+    <meta http-equiv="refresh" content="0; url=en/">
     <link rel="canonical" href="https://leosalinas.com/">
     <link rel="alternate" hreflang="es" href="https://leosalinas.com/es/">
     <link rel="alternate" hreflang="en" href="https://leosalinas.com/en/">
@@ -35,7 +43,7 @@
                         : "en";
             }
 
-            window.location.replace(`/${preferred}/`);
+            window.location.replace(`${window.siteBasePath}/${preferred}/`);
         })();
     </script>
 </head>
@@ -44,15 +52,15 @@
         <h1>Choose your language / Elige tu idioma / Tria el teu idioma</h1>
         <p>If you are not redirected automatically, choose a language:</p>
         <nav aria-label="Language selection">
-            <a href="/es/">ES</a> |
-            <a href="/ca/">CA</a> |
-            <a href="/en/">EN</a>
+            <a href="es/">ES</a> |
+            <a href="ca/">CA</a> |
+            <a href="en/">EN</a>
         </nav>
         <noscript>
             <p>JavaScript is disabled. Choose a language to continue:</p>
-            <a href="/es/">Español</a> |
-            <a href="/ca/">Català</a> |
-            <a href="/en/">English</a>
+            <a href="es/">Español</a> |
+            <a href="ca/">Català</a> |
+            <a href="en/">English</a>
         </noscript>
     </main>
 </body>

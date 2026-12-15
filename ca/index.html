@@ -2,13 +2,21 @@
 <html lang="ca">
 <head>
     <meta charset="utf-8">
+    <base href="../">
+    <script>
+        const pathSegments = window.location.pathname.split("/").filter(Boolean);
+        const isGitHubProjectPage = window.location.hostname.endsWith(".github.io")
+            && pathSegments.length > 0
+            && !["es", "en", "ca"].includes(pathSegments[0]);
+        window.siteBasePath = isGitHubProjectPage ? `/${pathSegments[0]}` : "";
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Leo(nardo). Humà. Curiós. Comunicació. Contingut. Fotografia. Esdeveniments.</title>
     <meta name="description" content="Portfolio de Leo(nardo) Salinas: projectes de comunicació, esdeveniments i fotografia a Barcelona, Xile, Mèxic i l’Amèrica Llatina.">
     <meta name="author" content="Leo(nardo) Salinas">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#fffaf7">
-    <link rel="icon" type="image/png" href="/assets/img/favicon-leonardo-salinas.png">
+    <link rel="icon" type="image/png" href="assets/img/favicon-leonardo-salinas.png">
     <link rel="canonical" href="https://leosalinas.com/ca/">
     <link rel="alternate" hreflang="es" href="https://leosalinas.com/es/">
     <link rel="alternate" hreflang="en" href="https://leosalinas.com/en/">
@@ -20,28 +28,28 @@
     <meta property="og:title" content="Leo(nardo). Humà. Curiós. Comunicació. Contingut. Fotografia. Esdeveniments.">
     <meta property="og:description" content="Una selecció de projectes i fotografies de Leo(nardo) Salinas.">
     <meta property="og:url" content="https://leosalinas.com/ca/">
-    <meta property="og:image" content="/assets/img/leonardo-salinas-aguilera-barcelona-espana-comunicacion-fotografia.webp">
+    <meta property="og:image" content="assets/img/leonardo-salinas-aguilera-barcelona-espana-comunicacion-fotografia.webp">
     <meta property="og:image:alt" content="Leo(nardo) Salinas a Barcelona, Espanya">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Leo(nardo). Humà. Curiós. Comunicació. Contingut. Fotografia. Esdeveniments.">
     <meta name="twitter:description" content="Portfolio de Leo(nardo) Salinas: projectes de comunicació, esdeveniments i fotografia a Barcelona, Xile, Mèxic i l’Amèrica Llatina.">
-    <meta name="twitter:image" content="/assets/img/leonardo-salinas-aguilera-barcelona-espana-comunicacion-fotografia.webp">
+    <meta name="twitter:image" content="assets/img/leonardo-salinas-aguilera-barcelona-espana-comunicacion-fotografia.webp">
     <meta name="twitter:image:alt" content="Leo(nardo) Salinas a Barcelona, Espanya">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="/assets/css/styles.css?v=20261214-i18n2" rel="stylesheet">
+    <link href="assets/css/styles.css?v=20261214-i18n2" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-    <script type="module" src="/assets/js/main.js?v=20261214-i18n2"></script>
+    <script type="module" src="assets/js/main.js?v=20261215-contact3"></script>
 </head>
 <body>
-    <div data-include="/components/header.html"></div>
+    <div data-include="components/header.html"></div>
 
     <main>
         <section class="intro-section" aria-labelledby="intro-title">
             <div class="intro-layout">
-                <img class="intro-image" src="/assets/img/leonardo-salinas-aguilera-barcelona-espana-comunicacion-fotografia.webp" alt="Leonardo Salinas amb una càmera" loading="lazy" decoding="async">
+                <img class="intro-image" src="assets/img/leonardo-salinas-aguilera-barcelona-espana-comunicacion-fotografia.webp" alt="Leonardo Salinas amb una càmera" loading="lazy" decoding="async">
                 <div class="intro-content">
                     <h1 id="intro-title"><span>Hola, soc en Leo(nardo).</span><br> Soc un ésser humà curiós.<br><span>Comunicador de professió.<br> A vegades creatiu.</span><br>M’agrada fer coses.</h1>
                     <div class="intro-actions">
@@ -65,7 +73,7 @@
             </div>
             <div class="project-grid" id="project-grid"></div>
             <div class="more-projects-wrap">
-                <a class="text-link" href="/ca/portfolio/">VEURE EL PORTFOLIO COMPLET</a>
+                <a class="text-link" href="ca/portfolio/">VEURE EL PORTFOLIO COMPLET</a>
             </div>
         </section>
         <section class="page-section gallery-section" id="photos">
@@ -77,7 +85,7 @@
             </div>
             <div class="photo-grid" id="photo-grid-second" aria-label="Més fotografies"></div>
             <div class="more-projects-wrap">
-                <a class="text-link" href="/ca/photos/">VEURE LA GALERIA DE FOTOGRAFIES</a>
+                <a class="text-link" href="ca/photos/">VEURE LA GALERIA DE FOTOGRAFIES</a>
             </div>
         </section>
 
@@ -85,10 +93,10 @@
             <div class="about-content">
                 <header class="about-profile">
                     <div class="about-image about-image-carousel" role="group" aria-label="Fotografies de Leo(nardo) Salinas">
-                        <img class="about-image-slide is-active" src="/assets/img/leonardo-salinas-pulito-perfil.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async">
-                        <img class="about-image-slide" src="/assets/img/leonardo-salinas-pulito-perfil-02.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async" aria-hidden="true">
-                        <img class="about-image-slide" src="/assets/img/leonardo-salinas-pulito-perfil-03.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async" aria-hidden="true">
-                        <img class="about-image-slide" src="/assets/img/leonardo-salinas-pulito-perfil-04.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async" aria-hidden="true">
+                        <img class="about-image-slide is-active" src="assets/img/leonardo-salinas-pulito-perfil.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async">
+                        <img class="about-image-slide" src="assets/img/leonardo-salinas-pulito-perfil-02.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async" aria-hidden="true">
+                        <img class="about-image-slide" src="assets/img/leonardo-salinas-pulito-perfil-03.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async" aria-hidden="true">
+                        <img class="about-image-slide" src="assets/img/leonardo-salinas-pulito-perfil-04.webp" alt="Leo(nardo) i en Pulito" loading="lazy" decoding="async" aria-hidden="true">
                     </div>
                     <div class="about-profile-copy">
                         <h2 id="about-title">Leo(nardo) Salinas Aguilera</h2>
@@ -98,7 +106,7 @@
                 <div class="about-description">
                     <h3>Sobre mi</h3>
                     <p><b>Hola. Soc en Leo(nardo).</b> Vaig néixer a Xile i ara visc a <b>Barcelona, Espanya</b>. M’apassiona crear, connectar persones i donar forma a projectes de comunicació, contingut, fotografia i esdeveniments.</p>
-                    <p>Amb una ment inquieta i sempre a la recerca del repte següent, aquí et mostro <a class="about-inline-link" href="/ca/portfolio/">les coses que he fet per pagar el lloguer</a> mentre continuo aprenent i <a class="about-inline-link" href="/ca/photos/">col·leccionant històries per viure’n</a>.</p>
+                    <p>Amb una ment inquieta i sempre a la recerca del repte següent, aquí et mostro <a class="about-inline-link" href="ca/portfolio/">les coses que he fet per pagar el lloguer</a> mentre continuo aprenent i <a class="about-inline-link" href="ca/photos/">col·leccionant històries per viure’n</a>.</p>
                 </div>
                 <div class="about-highlights" aria-label="Interessos">
                     <h3>Sempre explorant idees i projectes al voltant de</h3>
@@ -115,13 +123,13 @@
                     </ul>
                 </div>
                 <div class="more-projects-wrap">
-                    <a class="text-link" href="/ca/about/">CONEIX-ME MILLOR</a>
+                    <a class="text-link" href="ca/about/">CONEIX-ME MILLOR</a>
                 </div>
             </div>
         </section>
     </main>
 
-    <div data-include="/components/footer.html"></div>
+    <div data-include="components/footer.html"></div>
 
     <div class="modal fade" id="photo-modal" tabindex="-1" aria-labelledby="modal-title" aria-hidden="true">
         <div class="modal-dialog modal-xl modal-dialog-centered">
