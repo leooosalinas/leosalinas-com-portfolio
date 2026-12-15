@@ -462,27 +462,6 @@ function renderPhotos() {
     secondGrid.innerHTML = renderGroup(photosToRender.slice(4));
 }
 
-function renderPhotoDescription(description) {
-    const fragment = document.createDocumentFragment();
-    const linkPattern = /\[([^\]]+)\]\((#[^)]*|https?:\/\/[^)\s]+|mailto:[^)\s]+)\)/g;
-    let lastIndex = 0;
-
-    for (const match of description.matchAll(linkPattern)) {
-        const [markup, label, href] = match;
-        const matchIndex = match.index;
-        fragment.append(document.createTextNode(description.slice(lastIndex, matchIndex)));
-
-        const link = document.createElement("a");
-        link.href = href;
-        link.textContent = label;
-        fragment.append(link);
-        lastIndex = matchIndex + markup.length;
-    }
-
-    fragment.append(document.createTextNode(description.slice(lastIndex)));
-    return fragment;
-}
-
 function bindPhotoModal() {
     const modalElement = document.querySelector("#photo-modal");
     const gallery = document.querySelector(".gallery-section, .photos-page");
@@ -519,7 +498,7 @@ function bindPhotoModal() {
         const language = document.documentElement.lang.slice(0, 2);
         document.querySelector("#modal-image").alt = photoText(photo.alt, language);
         document.querySelector("#modal-title").textContent = photoText(photo.title, language);
-        document.querySelector("#modal-description").replaceChildren(renderPhotoDescription(photoText(photo.description, language)));
+        document.querySelector("#modal-description").textContent = photoText(photo.description, language);
         document.querySelector("#modal-location").textContent = photoText(photo.location, language);
         document.querySelector("#modal-photo-metadata").textContent = [
             `${photoText(photo.date || "—", language)}`,
@@ -529,12 +508,6 @@ function bindPhotoModal() {
         photoModal.show();
     });
 
-    document.querySelector("#modal-description")?.addEventListener("click", event => {
-        const link = event.target.closest("a");
-        if (link?.getAttribute("href") === "#") {
-            event.preventDefault();
-        }
-    });
 }
 
 export function initPhotos() {

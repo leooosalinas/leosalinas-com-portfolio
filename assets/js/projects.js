@@ -1,4 +1,4 @@
-// Edita estos cuatro proyectos: media, metadatos, etiquetas, título y tamaño visual.
+// Edita los proyectos: media, metadatos, etiquetas, título y tamaño visual.
 // Usa layout: "wide" para una columna o layout: "half" para compartir la fila.
 import { siteAsset } from "./site-assets.js?v=20261214-i18n2";
 
@@ -6,8 +6,6 @@ const projects = [
     {
         title: "Co-fundador de una plataforma de noticias y contenido de esports en Latinoamérica",
         description: "Encabecé la dirección editorial y estratégica de <mark>Juegaesports.com</mark>, un medio digital especializado en esports, definiendo su línea de contenidos y cobertura competitiva. Coordiné al equipo creativo y gestioné el desarrollo web y SEO para optimizar su crecimiento orgánico.",
-        href: "#",
-        newTab: false,
         date: "2025",
         location: "Latinoamérica",
         tags: ["Esports", "Dirección", "Branding", "Contenidos"],
@@ -22,8 +20,6 @@ const projects = [
     {
         title: "Aportando al lanzamiento de un nuevo evento de boxeo entre celebridades en México",
         description: "Estuve a cargo del levantamiento de marca y el desarrollo narrativo durante la fase de prelanzamiento de <mark>Ring Royale</mark>, un nuevo evento de boxeo entre celebridades, realizado en Monterrey, México. Definí la estrategia de comunicación inicial y storytelling para conectar con audiencias digitales.",
-        href: "#",
-        newTab: false,
         date: "Oct-Dic 2025",
         location: "México",
         tags: ["Estrategia de marca", "Comunicación", "Eventos en vivo"],
@@ -38,8 +34,6 @@ const projects = [
     {
         title: "Liderando la comunicación, contenido y storytelling para una organización profesional de Artes Marciales Mixtas",
         description: "A través de la agencia Mashin, dirigí la estrategia de comunicación digital, narrativa y difusión de eventos en vivo para <mark>LUX Fight League</mark>, la organización de MMA más importante de Latinoamérica. Supervisé la producción audiovisual previa y durante sus eventos en vivo, alcanzando millones de visualizaciones en redes sociales.",
-        href: "#",
-        newTab: false,
         date: "2021-2023",
         location: "México",
         tags: ["MMA", "Comunicación", "Contenidos", "Eventos en Vivo"],
@@ -54,8 +48,6 @@ const projects = [
     {
         title: "Trayendo de regreso a la escena competitiva a un club de esports de Chile",
         description: "Lideré el relanzamiento estratégico y operativo de <mark>Kaos Latin Gamers (KLG)</mark>, un reconocido club de esports, estructurando su identidad visual y presencia digital. Fui parte de la apertura de divisiones (Valorant, EA SPORTS FC, Pokémon TCG) y la contratación de jugadores y staff.",
-        href: "#",
-        newTab: false,
         date: "2024-2025",
         location: "Chile (Remoto)",
         tags: ["Esports", "Gaming", "Dirección de Proyecto"],
@@ -70,8 +62,6 @@ const projects = [
     {
         title: "Desarrollando el branding y presencia corporativa para proyecto de casino en el metaverso a través de realidad virtual",
         description: "Desarrollé el branding, la estrategia de comunicación y la presencia corporativa del proyecto <mark>Land Vegas</mark>, un casino inmersivo en realidad virtual vinculado a la industria del gaming. Construí su narrativa digital para acercar una propuesta tecnológica innovadora al sector del entretenimiento y el iGaming.",
-        href: "#",
-        newTab: false,
         date: "2022-2023",
         location: "Chile (Remoto)",
         tags: ["iGaming", "VR", "Branding", "Comunicación Corporativa"],
@@ -86,8 +76,6 @@ const projects = [
     {
         title: "Dirigiendo actividades y contenidos para un evento masivo de videojuegos y cultura gaming en Chile y Colombia",
         description: "Lideré, durante años, la dirección de contenidos y programación integral de <mark>FestiGame</mark>, el mayor festival gamer de Sudamérica (+40.000 asistentes en Santiago de Chile y +25.000 asistentes en Bogotá, Colombia), coordinando actividades y equipos humanos detrás de ellos. Articulé activaciones inéditas con gigantes globales como PlayStation, Nintendo, Xbox, Twitch, EA, Ubisoft, 2K, Konami, Warner Bros y Epic Games, entre otros.",
-        href: "#",
-        newTab: false,
         date: "2013-2019",
         location: "Chile",
         tags: ["Gaming", "Eventos Masivos", "Dirección de Contenidos"],
@@ -102,8 +90,6 @@ const projects = [
     {
         title: "Realizando sesiones de fotografía comercial, deportiva y de retrato para marcas y profesionales",
         description: "Selección de proyectos fotográficos realizados para <mark>locales comerciales, competiciones deportivas y retratos para clientes particulares</mark>. Un recorrido visual enfocado en capturar la acción del deporte en vivo, la identidad de espacios gastronómicos y la naturalidad en sesiones de retrato profesional.",
-        href: "#",
-        newTab: false,
         date: "2023-Presente",
         location: "Freelance",
         tags: ["Fotografía Profesional", "Contenido Visual", "Retrato"],
@@ -118,8 +104,6 @@ const projects = [
     {
         title: "Produciendo reels y piezas audiovisuales para comercios locales y música en vivo en Barcelona",
         description: "Creación de contenido audiovisual en formato corto para potenciar la identidad digital de negocios de barrio en Barcelona, tales como <mark>Atòmïc Bar, Entre Latas, Llibreria Sonora y Broken Heart Tattoo</mark>, sumando registros audiovisuales de las visitas de <mark>Acid Coco y Jazztick</mark> a la escena local.",
-        href: "#",
-        newTab: false,
         date: "2023-Presente",
         location: "Freelance",
         tags: ["Producción Audiovisual", "Contenido Digital", "Comercio Local", "Música en Vivo"],
@@ -134,8 +118,6 @@ const projects = [
     {
         title: "Gestionando la comunicación corporativa y digital para una empresa de live casino",
         description: "Estuve a cargo de la comunicación corporativa y la estrategia de contenidos en redes sociales para <mark>Sprint Gaming</mark>, un proyecto de casino en vivo con estudios en San Lorenzo, Paraguay. Definí su narrativa digital para posicionar la marca dentro de la industria del entretenimiento y el iGaming.",
-        href: "#",
-        newTab: false,
         date: "2023",
         location: "Paraguay",
         tags: ["Live Casino", "iGaming", "Comunicación Corporativa", "Contenidos"],
@@ -150,8 +132,6 @@ const projects = [
     {
         title: "Renovando la imagen, web y contenido digital de una pastelería artesanal en Barcelona",
         description: "Desarrollé la renovación de imagen, estrategia de comunicación y presencia digital de <mark>Symi Pastisseria</mark>, una pastelería 100% artesanal ubicada en el barrio de Sants, Barcelona. Desarrollé su nuevo sitio web junto con la producción de fotografía, vídeo y contenido para redes sociales.",
-        href: "#",
-        newTab: false,
         date: "2024-2025",
         location: "Barcelona, España",
         tags: ["Pastisseria", "Redes Sociales", "Fotos", "Vídeos"],
@@ -166,8 +146,6 @@ const projects = [
     {
         title: "Desarrollando la identidad integral, diseño de local y web para un comercio gastronómico de Palamós",
         description: "Creé desde cero la identidad visual, la carta y el diseño completo de tienda (frontis e interiores) para <mark>Rostisseria Tony's</mark>, en Palamós, Girona. Además, desarrollé su sitio web con optimización SEO y el contenido inicial para el lanzamiento de sus redes sociales.",
-        href: "#",
-        newTab: false,
         date: "2020-2021",
         location: "Girona, España",
         tags: ["Rostisseria", "Branding", "Web", "Contenidos"],
@@ -182,8 +160,6 @@ const projects = [
     {
         title: "Creando contenido audiovisual y la carta digital multilingüe con QR para un bar en Gràcia",
         description: "Produje fotografías y reels para potenciar la presencia digital en redes sociales y el perfil de google de <mark>Atòmïc Bar</mark>, un bar íntimo ubicado en el barrio de Gràcia, Barcelona. Adicionalmente, desarrollé su carta online en tres idiomas con sistema de acceso mediante código QR.",
-        href: "#",
-        newTab: false,
         date: "2024",
         location: "Barcelona, España",
         tags: ["Bar", "Contenido Audiovisual", "Redes Sociales", "QR Menu", "Web"],
@@ -198,8 +174,6 @@ const projects = [
     {
         title: "Liderando el lanzamiento de marca y estrategia visual para un salón de belleza en El Prat",
         description: "Estuve a cargo del branding y lanzamiento de marca de <mark>Nailash Experience</mark> (ahora 'La Femme Beauty'), un centro de estética ubicado en El Prat de Llobregat, Barcelona. Produje sesiones de fotografía, vídeos y contenido estratégico para construir su comunidad y presencia en redes sociales.",
-        href: "#",
-        newTab: false,
         date: "2021",
         location: "Barcelona, España",
         tags: ["Salón de Belleza", "Branding", "Contenido", "Redes Sociales"],
@@ -214,8 +188,6 @@ const projects = [
     {
         title: "Potenciando la imagen y comunicación digital de un espacio de coworking en Girona",
         description: "Desarrollé el mejoramiento de imagen y una nueva línea de contenidos para redes sociales en <mark>Coworking Epicentre Palamós</mark>, un espacio de oficinas en Palamós, Girona. Realizamos vídeo tours de los espacios, fotografía de instalaciones, piezas informativas y creatividades para atraer profesionales y empresas.",
-        href: "#",
-        newTab: false,
         date: "2020",
         location: "Girona, España",
         tags: ["Coworking", "Contenido", "Redes Sociales"],
@@ -230,8 +202,6 @@ const projects = [
     {
         title: "Coordinando comunicaciones oficiales como FIA Runner en carrera internacional de Formula E",
         description: "Me desempeñé como FIA Runner, contratado por FADECH, durante el <mark>Formula E Santiago ePrix 2020</mark>, realizado en Santiago de Chile. Gestioné el flujo de información crítica y documentación oficial entre la dirección de carrera y los equipos competidores en un entorno deportivo de alta exigencia.",
-        href: "#",
-        newTab: false,
         date: "2020",
         location: "Santiago de Chile",
         tags: ["Racing", "FIA", "FADECH", "Comunicación"],
@@ -246,8 +216,6 @@ const projects = [
     {
         title: "Dirigiendo los contenidos de un evento gamer televisado a nivel nacional en Teletón",
         description: "En trabajo en conjunto entre el área de contenidos de Teletón y FestiGame, estuve a cargo de los contenidos, la parrilla de escenario y las actividades para asistentes de <mark>Gamertón by FestiGame 2018</mark>, transmitido en cadena nacional dentro de la Teletón. El espacio superó los 48 puntos de rating, consolidándose como uno de los bloques más vistos de la jornada televisiva.",
-        href: "#",
-        newTab: false,
         date: "2018",
         location: "Chile",
         tags: ["Gaming", "Cosplay", "Influencers", "Evento TV en vivo"],
@@ -262,8 +230,6 @@ const projects = [
     {
         title: "Representando y gestionando la carrera de un jugador profesional de esports",
         description: "Fui representante de <mark>Camilo 'Olimaclan' Lara</mark>, uno de los jugadores profesionales de EA FIFA más destacados de Chile y Latinoamérica. Estuve a cargo de su gestión comercial, posicionamiento de marca personal y desarrollo de oportunidades dentro de la escena competitiva.",
-        href: "#",
-        newTab: false,
         date: "2017-2018",
         location: "Chile",
         tags: ["Gaming", "EA FIFA", "Representación de talento"],
@@ -278,8 +244,6 @@ const projects = [
     {
         title: "Co-produciendo y liderando el rescate comunicacional de un festival por la diversidad",
         description: "Asumí la co-producción general y gestión de crisis comunicacional para <mark>Expo Diversidad 2018</mark>, evento realizado en Estación Mapocho, Santiago de Chile, enfocado en unir y visibilizar a la comunidad LGBTIQ+. Reestructuré su narrativa y apoyo para venta de entradas en tiempo récord para asegurar la convocatoria.",
-        href: "#",
-        newTab: false,
         date: "2018",
         location: "Santiago de Chile",
         tags: ["Comunidad LGBTIQ+", "Co-Producción", "Evento"],
@@ -294,8 +258,6 @@ const projects = [
     {
         title: "Apoyando las comunicaciones para ciclo de innovación social y música en Chile",
         description: "Realicé labores para el ciclo <mark>'fiiS emergente'</mark>, parte de la programación oficial de <mark>fiiS 2016</mark> en Santiago de Chile. Fui parte del equipo de comunicaciones, apoyando en la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
-        href: "#",
-        newTab: false,
         date: "2016",
         location: "Santiago de Chile",
         tags: ["Charlas", "Evento", "Comunicación"],
@@ -309,8 +271,6 @@ const projects = [
     {
         title: "Co-produciendo contenidos tecnológicos y educativos para feria escolar ministerial",
         description: "Fui parte del equipo de contenidos de <mark>ExpoNauta 2014 & 2015</mark>, encuentro sobre robótica y nuevas tecnologías organizado por el departamento Enlaces del Ministerio de Educación de Chile (MINEDUC). En conjunto, diseñamos experiencias que convocaron a más de 1.000 estudiantes de enseñanza básica.",
-        href: "#",
-        newTab: false,
         date: "2014-2015",
         location: "Santiago de Chile",
         tags: ["Evento educativo", "Co-Producción de Contenidos", "MINEDUC"],
@@ -325,8 +285,6 @@ const projects = [
     {
         title: "Co-produciendo un encuentro de innovación tecnológica y robótica para docentes",
         description: "Participé en la producción y desarrollo de contenidos para <mark>ExpoEnlaces 2015</mark>, evento educativo impulsado por el departamento Enlaces del Ministerio de Educación de Chile (MINEDUC). La instancia acercó la robótica, la computación y nuevas herramientas digitales a profesores para transformar sus metodologías en el aula.",
-        href: "#",
-        newTab: false,
         date: "2015",
         location: "Santiago de Chile",
         tags: ["Evento pedagógico", "Apoyo de Producción", "MINEDUC"],
@@ -341,8 +299,6 @@ const projects = [
     {
         title: "Apoyo en producción y dirección de prensa de un desfile de moda en Viña del Mar",
         description: "Junto al equipo de Grupo Pasarela, participé en la producción y gestión de prensa para <mark>Pasarela Enjoy Viña del Mar</mark>, evento de moda celebrado en los jardines del Casino de Viña del Mar como antesala al reconocido festival de la ciudad. Coordiné la cobertura de medios y el despliegue mediático del desfile.",
-        href: "#",
-        newTab: false,
         date: "2015-2017",
         location: "Viña del Mar, Chile",
         tags: ["Evento de moda", "Co-Producción", "Medios"],
@@ -357,8 +313,6 @@ const projects = [
     {
         title: "Co-fundador y director general de un medio digital de videojuegos en español",
         description: "Co-fundé y asumí la dirección general de <mark>Glitch.cl</mark>, portal especializado en noticias y contenido de cultura gamer en español. Junto a un hermoso equipo de personas, lideramos juntos la línea editorial, la cobertura de grandes eventos y entrevistas exclusivas con referentes y ejecutivos de la industria.",
-        href: "#",
-        newTab: false,
         date: "2010-2012",
         location: "Chile",
         tags: ["Gaming", "Medio de Comunicación", "Dirección"],
@@ -373,8 +327,6 @@ const projects = [
     {
         title: "Creando sitios web, identidad visual y piezas multimedia para diversas industrias",
         description: "Selección de encargos freelance y proyectos desarrollados junto a agencias para marcas reconocidas como <mark>Entel, LG (Proyecto Sonrisas), Inmobiliaria Imagina, Gimnasios Energy y FestiGame</mark>, entre otros. El alcance abarcó desde el diseño web y branding hasta presentaciones corporativas y activos digitales.",
-        href: "#",
-        newTab: false,
         date: "1998-2014",
         location: "Chile",
         tags: ["Desarrollo Web", "Branding", "Multimedia", "Soluciones Digitales"],

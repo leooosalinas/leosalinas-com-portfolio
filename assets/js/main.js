@@ -1,6 +1,12 @@
-import { initProjects } from "./projects.js?v=20261214-i18n2";
-import { initPhotos } from "./photos.js?v=20261214-i18n2";
+import { initProjects } from "./projects.js?v=20261215-cleanup1";
+import { initPhotos } from "./photos.js?v=20261215-cleanup1";
 import { initAboutCarousel } from "./about.js";
+
+const pathSegments = window.location.pathname.split("/").filter(Boolean);
+const isGitHubProjectPage = window.location.hostname.endsWith(".github.io")
+    && pathSegments.length > 0
+    && !["es", "en", "ca"].includes(pathSegments[0]);
+const siteBasePath = isGitHubProjectPage ? `/${pathSegments[0]}` : "";
 
 const interfaceText = {
     es: {
@@ -74,7 +80,7 @@ function getLanguage() {
 }
 
 function sitePath(path) {
-    return `${window.siteBasePath || ""}/${path.replace(/^\/+/, "")}`;
+    return `${siteBasePath}/${path.replace(/^\/+/, "")}`;
 }
 
 async function loadComponents() {
@@ -117,7 +123,7 @@ function normalizeInternalLinks() {
     });
     document.querySelectorAll("[data-language-switch]").forEach(link => {
         const targetLanguage = link.dataset.languageSwitch;
-        const currentPath = window.location.pathname.slice((window.siteBasePath || "").length);
+        const currentPath = window.location.pathname.slice(siteBasePath.length);
         const currentRoute = currentPath.replace(/^\/(?:es|en|ca)(?=\/|$)/, "");
         link.href = sitePath(`${targetLanguage}${currentRoute || "/"}`);
         if (targetLanguage === language) {
