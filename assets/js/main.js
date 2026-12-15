@@ -94,6 +94,19 @@ async function loadComponents() {
     }));
 }
 
+function closeMobileNavigation(onClosed) {
+    const navigation = document.querySelector("#mobile-navigation");
+    if (!navigation?.classList.contains("show")) {
+        onClosed();
+        return;
+    }
+
+    navigation.addEventListener("hidden.bs.offcanvas", () => {
+        window.setTimeout(onClosed, 0);
+    }, { once: true });
+    bootstrap.Offcanvas.getOrCreateInstance(navigation).hide();
+}
+
 function normalizeInternalLinks() {
     const language = getLanguage();
 
@@ -107,6 +120,12 @@ function normalizeInternalLinks() {
     });
     document.querySelectorAll("[data-site-route]").forEach(link => {
         link.href = sitePath(`${language}/${link.dataset.siteRoute}/`);
+        if (link.closest(".mobile-nav")) {
+            link.addEventListener("click", event => {
+                event.preventDefault();
+                closeMobileNavigation(() => window.location.assign(link.href));
+            });
+        }
     });
     document.querySelectorAll("[data-site-contact]").forEach(link => {
         link.href = `${window.location.pathname}#contact`;
@@ -115,10 +134,17 @@ function normalizeInternalLinks() {
             if (!contactSection) return;
 
             event.preventDefault();
-            window.history.pushState(null, "", link.href);
-            contactSection.scrollIntoView({
-                behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
-            });
+            const scrollToContact = () => {
+                window.history.pushState(null, "", link.href);
+                contactSection.scrollIntoView({
+                    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+                });
+            };
+            if (link.closest(".mobile-nav")) {
+                closeMobileNavigation(scrollToContact);
+            } else {
+                scrollToContact();
+            }
         });
     });
     document.querySelectorAll("[data-language-switch]").forEach(link => {
