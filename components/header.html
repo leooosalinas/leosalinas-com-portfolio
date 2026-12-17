@@ -4,7 +4,13 @@
     </a>
     <nav class="desktop-nav" aria-label="Navegación principal" data-i18n-aria-label="mainNavigation">
         <a href="/portfolio/" data-site-route="portfolio" data-i18n="portfolio">Portfolio</a>
-        <a href="/photos/" data-site-route="photos" data-i18n="photos">Fotografías</a>
+        <div class="nav-dropdown">
+            <a href="/photos/" data-site-route="photos" data-i18n="photos">Fotografías</a>
+            <div class="nav-submenu">
+                <a href="/photos/" data-site-route="photos" data-i18n="photoGallery">Galería</a>
+                <a href="/photos/sessions/" data-site-route="photos/sessions" data-i18n="photoSessions">Sesiones</a>
+            </div>
+        </div>
         <a href="/about/" data-site-route="about" data-i18n="about">Sobre mí</a>
         <a href="#contact" data-site-contact data-i18n="contact">Contacto</a>
     </nav>
@@ -26,7 +32,13 @@
     <div class="offcanvas-body d-flex flex-column justify-content-between">
         <nav class="mobile-nav" aria-label="Navegación móvil" data-i18n-aria-label="mobileNavigation">
             <a href="/portfolio/" data-site-route="portfolio" data-i18n="portfolio">Portfolio</a>
-            <a href="/photos/" data-site-route="photos" data-i18n="photos">Fotografías</a>
+            <div class="nav-dropdown">
+                <a href="/photos/" data-site-route="photos" data-i18n="photos">Fotografías</a>
+                <div class="nav-submenu">
+                    <a href="/photos/" data-site-route="photos" data-i18n="photoGallery">Galería</a>
+                    <a href="/photos/sessions/" data-site-route="photos/sessions" data-i18n="photoSessions">Sesiones</a>
+                </div>
+            </div>
             <a href="/about/" data-site-route="about" data-i18n="about">Sobre mí</a>
             <a href="#contact" data-site-contact data-i18n="contact">Contacto</a>
         </nav>

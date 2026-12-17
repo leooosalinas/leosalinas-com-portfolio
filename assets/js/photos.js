@@ -1,6 +1,7 @@
 import { siteAsset } from "./site-assets.js?v=20261214-i18n2";
 
 const photos = [
+    // --- Fotografía 01: Igna ---
     {
         title: "Igna",
         description: "Nos conocimos durante mi época trabajando en 'FestiGame' y desde entonces se forjó una amistad que ha perdurado por más de una década. \n\nCompartimos historias, compartimos miedos y a veces compartimos un porrito caminando por los pasajes ocultos de El Raval. \n\nTe quiero, amigo.",
@@ -13,6 +14,7 @@ const photos = [
         frame: "var(--photo-frame-charcoal)",
         frameSize: 1
     },
+    // --- Fotografía 02: Rafa ---
     {
         title: "Rafa",
         description: "Probablemente el hombre más fotografiado por mi cámara desde que recuperé la costumbre de fotografiarlo todo. \n\nRafa y su bar Atòmïc se transformó en un punto de encuentro para todos los vecinos del barrio de Gràcia. \n\nEse día capturé a Rafa observando el paso de la gente por la ventana de su bar durante la Festa Major de Gràcia. \n\nTe queremos, Rafa.",
@@ -25,6 +27,7 @@ const photos = [
         frame: "var(--photo-frame-oak)",
         frameSize: 3
     },
+    // --- Fotografía 03: Entre Latas (de Paola) ---
     {
         title: "Entre Latas (de Paola)",
         description: "Paola debe ser de las personas que más he visto sonreír en toda mi vida. Le puede estar cayendo la de dios encima y ella siempre te abrazará a lo lejos con una sonrisa donde sea que la encuentres en el barrio. \n\nElla siempre tuvo palabras de aliento para mi cuando estuve pasando un mal momento para conservar mi residencia. \n\nGracias por tu humanidad, Pao. No me sorprende que la gente te tenga tanto cariño. Te lo mereces.",
@@ -37,6 +40,7 @@ const photos = [
         frame: "var(--photo-frame-espresso)",
         frameSize: 5
     },
+    // --- Fotografía 04: Timón ---
     {
         title: "Timón",
         description: "A juzgar por los comentarios de la gente del barrio (y los míos también), Timón era el perro más adorable que te puedes encontrar. \n\nSu mirada te cautivaba, te transmite nobleza, ternura y te daban ganas de abrazarlo cada vez que te lo encuentras. \n\nTimoncito dejó su alma plasmada en el bar donde solíamos vernos. Ahora descansa en paz en el cielo de los perritos (espero que realmente exista, porque allá quiero ir). \n\nTe extraño, Timi.",
@@ -49,6 +53,7 @@ const photos = [
         frame: "var(--photo-frame-cool-gray)",
         frameSize: 2
     },
+    // --- Fotografía 05: Pablo & Pemy ---
     {
         title: "Pablo & Pemy",
         description: "Mi ex roommate y amigo, Pablo, capturado junto a Pemy, uno de sus grandes amores. \n\nFoto capturada en nuestro hogar por allá por el 2016.",
@@ -62,6 +67,7 @@ const photos = [
         frameSize: 4,
         ratio: "3 / 2"
     },
+    // --- Fotografía 06: Care' Hiena conoce Hornopirén ---
     {
         title: "Care' Hiena conoce Hornopirén",
         description: "Otro perrito que quedó grabado en mi corazón. El famoso 'Care' Hiena'. Junto a Benja, mi gran amigo de la adolescencia –y dueño del Care' Hiena, viajamos por tierra más de mil kms. desde Santiago de Chile hasta Hornopirén, su nuevo hogar. \n\nAquél día capturé al Care' Hiena muy relajado con el Volcán Hornopirén de fondo.",
@@ -74,6 +80,7 @@ const photos = [
         frame: "var(--photo-frame-ink)",
         frameSize: 1
     },
+    // --- Fotografía 07: Yelli ---
     {
         title: "Yelli",
         description: "Conocí a Yelli durante mi época trabajando con Symi Pastisseria, en el barrio de Sants, en Barcelona. \n\nLlegó solo, desde Mali, con 17 años, buscándose la vida.\n\nEste tipo es un duro, y de facha le sobra.",
@@ -86,6 +93,7 @@ const photos = [
         frame: "var(--photo-frame-mahogany)",
         frameSize: 3
     },
+    // --- Fotografía 08: Citroën aparcado ---
     {
         title: "Citroën aparcado",
         description: "Me encontré este hermoso Citroën aparcado a media calle de distancia de mi antiguo hogar en El Clot, en Barcelona.\n\nLe hice foto y seguí con mi día.",
@@ -98,6 +106,7 @@ const photos = [
         frame: "var(--photo-frame-walnut)",
         frameSize: 5
     },
+    // --- Fotografía 09: El Héctor ---
     {
         title: "El Héctor",
         description: "Mi padre biológico. Hector Leonardo. No crecí junto a él, pero a pesar del tiempo y la distancia que hubo entre nosotros hemos logrado reconciliar nuestro pasado para seguir construyendo un futuro. \n\nÉl es la razón por la cual siento que llevo conmigo un alma de artista.",
@@ -110,6 +119,7 @@ const photos = [
         frame: "var(--photo-frame-pale-gray)",
         frameSize: 3
     },
+    // --- Fotografía 10: Tardeo en el Atòmïc ---
     {
         title: "Tardeo en el Atòmïc",
         description: "Una tarde cualquiera en Atòmïc Bar. Rafa abriendo con el sol de mayo despidiéndose poco a poco, generando largas sombras en las personas al pasar. Son de esas tardes que se te hacen noche en el Atòmïc. Típico.",
@@ -122,6 +132,7 @@ const photos = [
         frame: "var(--photo-frame-graphite)",
         frameSize: 5
     },
+    // --- Fotografía 11: Visca la Festa Major de Gràcia! ---
     {
         title: "Visca la Festa Major de Gràcia!",
         description: "Mientras bailaba en el centro de la Plaça del Poble Gitano durante la Festa Major de Gràcia, nadie pudo evitar reconocer a este hombre que –pese a la advertencia y motivado por el alcohol– subió al escenario para lucir sus pasos de baile. Una estrella.",
@@ -134,6 +145,7 @@ const photos = [
         frame: "var(--photo-frame-honey)",
         frameSize: 2
     },
+    // --- Fotografía 12: Paola & Vicente ---
     {
         title: "Paola & Vicente",
         description: "Paola y Vicente, dos vecinos del barrio, de Italia y Canadá respectivamente. De mis personas favoritas de Gràcia y sus alrededores. \n\nTe los puedes encontrar en el Atòmïc, en LA VIVI, en Entre Latas o en cualquier otro sitio por el barrio.",
@@ -147,6 +159,7 @@ const photos = [
         frameSize: 4,
         ratio: "3 / 2"
     },
+    // --- Fotografía 13: Sixto ---
     {
         title: "Sixto",
         description: "Sixto es un rebelde. Un rebelde con ojos de nobleza. No nos conocemos mucho, pero hemos disfrutado más de una cerveza en el Atòmïc y alguna historia adicional en clubes por Barcelona. \n\nEsta es mi foto favorita de Sixto.",
@@ -159,6 +172,7 @@ const photos = [
         frame: "var(--photo-frame-chocolate)",
         frameSize: 1,
     },
+    // --- Fotografía 14: Ely ---
     {
         title: "Ely",
         description: "Elyneis. Elynecia. La Nenaza. Mi pareja y compañera de anécdotas, historias, mimos y conversaciones con la cabeza sobre la almohada. Me pidió un sacapuntas en una clase de catalán y desde entonces continuamos explorando la experiencia de compartir momentos juntos. \n\nTe quiero, nenaza.",
@@ -171,6 +185,7 @@ const photos = [
         frame: "var(--photo-frame-oxblood)",
         frameSize: 3
     },
+    // --- Fotografía 15: Linda ---
     {
         title: "Linda",
         description: "Linda Parenzan es la artista detrás de 'Symi Pastisseria' y la persona a quién le debo mi posibilidad de regularizarme en el país. Trabajamos juntos durante algunos meses. \n\nPor siempre agradecido de haber confiado en mi y en mi trabajo, Linda.\n\nGracias.",
@@ -183,6 +198,7 @@ const photos = [
         frame: "var(--photo-frame-cedar)",
         frameSize: 5
     },
+    // --- Fotografía 16: Matías ---
     {
         title: "Matías",
         description: "Matías es de mis personas favoritas para fotografiar. Me gusta su personalidad, como gesticula sus palabras y como captura tu atención cuando habla sobre sus temas favoritos. La mayoría de las fotos que conservo de Matías son arte para mis ojos. \n\nLo conocí a través de Joaquín, un aventurero amigo chileno que tenemos en común. \n\nGracias por permitirme retrarte, Matías.",
@@ -195,6 +211,7 @@ const photos = [
         frame: "var(--photo-frame-gray)",
         frameSize: 1
     },
+    // --- Fotografía 17: Alessandro ---
     {
         title: "Alessandro",
         description: "Este hermoso italiano, de nombre Alessandro, ha sido capturado en numerosas ocasiones por mi cámara. Esta es una de mis favoritas. \n\nNos conocimos a través de Ricc, a quién conocí a través de Federica, que a su vez conocí en clases de catalán (así de rápido puede crecer el círculo de italianos alrededor tuyo en Barcelona). \n\nCon Alessandro nunca te vas a quedar sin tema de conversación. Eso es algo que aprecio mucho de él.",
@@ -207,6 +224,7 @@ const photos = [
         frame: "var(--photo-frame-caramel)",
         frameSize: 5
     },
+    // --- Fotografía 18: Isabel ---
     {
         title: "Isabel",
         description: "Esposa de mi primo menor, Osvaldo. Capturé esta foto durante su visita a Barcelona para pasar el Año Nuevo 2023. \n\nMe hizo mucha ilusión ver a mi primo tan seguro y comprometido de sus sentimientos hacia ella. Isabel llegó para complementar a Osvaldo y él así lo siente. \n\nMucho amor para ti, Isabel.",
@@ -219,6 +237,7 @@ const photos = [
         frame: "var(--photo-frame-silver)",
         frameSize: 2
     },
+    // --- Fotografía 19: Reflejo ---
     {
         title: "Reflejo",
         description: "Foto capturada en la Confederación Española de Organizaciones Empresariales (CEOE), en Madrid, durante una intervención del Presidente de Chile, Gabriel Boric. \n\nEl hombre –cuyo nombre olvidé– es parte del staff de Producción de Presidencia.",
@@ -231,6 +250,7 @@ const photos = [
         frame: "var(--photo-frame-pale-gray)",
         frameSize: 4
     },
+    // --- Fotografía 20: Nat ---
     {
         title: "Nat",
         description: "Nat es de esas personas que me resulta imposible no querer abrazar cada vez que la veo por el barrio. No sé a que se debe. Ella me inspira una sensación de nobleza. \n\nGracias por las ocasionales charlas, Nat. Aún te debo esa visita al mercat.",
@@ -243,6 +263,7 @@ const photos = [
         frame: "var(--photo-frame-light-gray)",
         frameSize: 1
     },
+    // --- Fotografía 21: The Trio en La Barceloneta ---
     {
         title: "The Trio en La Barceloneta",
         description: "Matilde, Pablo y Claudia. En ese orden. Pablo es mi amigo de la infancia, del cole, desde los 14 años. Yo siempre admiré sus rápidos conocimientos en computación. Me enseñó a hacer sitios web y nunca más me separé de la creación digital.\n\nJunto a él, Claudia, su esposa, con su hija, Matilde. Los tres capturados compartiendo un atardecer en La Barceloneta durante su visita navideña en 2025.\n\nGracias por compartir su tiempo conmigo y por la hermosa visita. Amor por siempre para esta familia (que ahora es de cuatro).",
@@ -256,6 +277,7 @@ const photos = [
         frameSize: 3,
         ratio: "3 / 2"
     },
+    // --- Fotografía 22: Rocío ---
     {
         title: "Rocío",
         description: "Hermana de Benjamín, uno de mis amigos más antiguos y cercanos que tengo. \n\nRocío es una alma pura en el cuerpo de una mujer con carácter. Desde Hornopirén, al sur de Chile, viajó para visitar a su hermano menor, Joaquín, otro loco lindo que llegó a Barcelona sin planes ni papeles, sólo con mucha ilusión. \n\nAsí es la vida de Rocío, observando como todo cambia a su alrededor y también cambia ella. \n\nFoto capturada en el Barrio Gótico, donde tuve la misión de emborracharla de bar en bar.",
@@ -268,6 +290,7 @@ const photos = [
         frame: "var(--photo-frame-warm-gray)",
         frameSize: 5
     },
+    // --- Fotografía 23: Que pasada! ---
     {
         title: "Que pasada!",
         description: "Un niño capturado entre los asistentes a la exhibición de Fórmula 1 que se realizó en Passeig de Gràcia, en Barcelona, en 2024.",
@@ -280,6 +303,7 @@ const photos = [
         frame: "var(--photo-frame-espresso)",
         frameSize: 1
     },
+    // --- Fotografía 24: Niña de Carnaval ---
     {
         title: "Niña de Carnaval",
         description: "Una niña capturada durante el desfile del Carnaval de Palamós en 2022. \n\nHasta el día de hoy, no encuentro una foto que me guste más que esta de toda mi colección.",
@@ -292,6 +316,7 @@ const photos = [
         frame: "var(--photo-frame-sand)",
         frameSize: 3
     },
+    // --- Fotografía 25: La Rata Valentina ---
     {
         title: "La Rata Valentina",
         description: "Mi hermanita. Mi adorable hermanita. La ratita come queso. La insoportablemente adorable rata que tengo de mi hermana y que tanto añoraba conocer cuando decidí iniciar mi nueva vida en Barcelona. \n\nElla creció aquí, en Barcelona. Llegó cuando tenía 10 años y reconectamos cuando ella ya tenía 26. Ni el paso de dieciseis años sin vernos fueron suficientes para dejar en evidencia que tenemos una conexión más allá de nuestro apellido paterno. \n\nTe quiero, ratita. Gracias por la experiencia de poder conocerte.",
@@ -306,62 +331,360 @@ const photos = [
     }
     // Colores disponibles: "var(--photo-frame-charcoal)", "var(--photo-frame-espresso)", "var(--photo-frame-mahogany)", "var(--photo-frame-walnut)", "var(--photo-frame-caramel)", "var(--photo-frame-light-wood)", "var(--photo-frame-oxblood)", "var(--photo-frame-cedar)", "var(--photo-frame-oak)", "var(--photo-frame-honey)", "var(--photo-frame-sand)", "var(--photo-frame-chocolate)", "var(--photo-frame-ink)", "var(--photo-frame-graphite)", "var(--photo-frame-gray)", "var(--photo-frame-warm-gray)", "var(--photo-frame-silver)", "var(--photo-frame-cool-gray)", "var(--photo-frame-light-gray)", "var(--photo-frame-pale-gray)"
 ];
-
+// Keep each translation in the same order and paragraph structure as photos.
 const photoTranslations = {
-    en: [
-        { title: "Igna", description: "We met while I was working at FestiGame, and our friendship has lasted for over a decade. We have shared stories, fears and walks through the hidden passages of El Raval. Love you, my friend.", location: "El Raval, Barcelona", alt: "Igna walking through the streets of El Raval in Barcelona" },
-        { title: "Rafa", description: "Rafa is probably the person I’ve photographed most since I got back into photographing everything. His bar, Atòmïc, became a meeting point for the Gràcia neighbourhood. I captured him watching people pass his window during Festa Major de Gràcia. We love you, Rafa.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Rafael from Atòmïc Bar in Gràcia, Barcelona" },
-        { title: "Entre Latas (Paola)", description: "Paola may be one of the people I’ve seen smile most in my life. No matter what is going on, she greets you across the neighbourhood with a warm smile. She encouraged me when I was struggling to keep my residency. Thank you for your kindness, Pao—you deserve all the love you receive.", location: "Entre Latas - Gràcia, Barcelona", alt: "Paola from Entre Latas in Gràcia, Barcelona" },
-        { title: "Timón", description: "According to the neighbours—and me—Timón was the sweetest dog you could meet. His gaze was full of kindness and made you want to hug him. He left his soul at the bar where we used to meet. I miss you, Timi.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Timón at Atòmïc Bar in Gràcia, Barcelona" },
-        { title: "Pablo & Pemy", description: "My former roommate and friend Pablo, captured with Pemy, one of the great loves of his life. Taken in our home around 2016.", location: "Ñuñoa, Santiago, Chile", alt: "Pablo and Pemy" },
-        { title: "Care’ Hiena discovers Hornopirén", description: "Another dog who found a place in my heart: the legendary Care’ Hiena. My old friend Benja and I drove over a thousand kilometres from Santiago to Hornopirén, his new home. That day I photographed him relaxing with Hornopirén Volcano in the background.", location: "Hornopirén, Chile", alt: "Care’ Hiena with Hornopirén Volcano in the background, Chile" },
-        { title: "Yelli", description: "I met Yelli while working with Symi Pastisseria in Barcelona’s Sants neighbourhood. He arrived on his own from Mali at 17, making his way in life. He’s one tough guy, with plenty of style.", location: "Symi Pastisseria - Gràcia, Barcelona", alt: "Yelli and Symi Pastisseria" },
-        { title: "Parked Citroën", description: "I came across this beautiful Citroën parked half a block from my old home in El Clot, Barcelona. I took a photo and carried on with my day.", location: "El Clot, Barcelona", alt: "A Citroën parked in El Clot, Barcelona" },
-        { title: "Héctor", description: "My biological father, Hector Leonardo. We didn’t grow up together, but despite the time and distance, we’ve reconciled our past and are building a future. He’s the reason I feel I carry an artist’s soul.", location: "Rambla de Catalunya, Barcelona", alt: "Héctor Salinas at a bar in Barcelona" },
-        { title: "An afternoon at Atòmïc", description: "An ordinary afternoon at Atòmïc Bar. Rafa opened up as the May sun slowly set, casting long shadows over passers-by. Those are the afternoons that turn into evenings at Atòmïc. Typical.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "An afternoon at Atòmïc Bar in Gràcia" },
-        { title: "Long live Festa Major de Gràcia!", description: "While I was dancing in Plaça del Poble Gitano during Festa Major de Gràcia, this man—undeterred by the warnings and encouraged by a few drinks—stepped onto the stage to show off his moves. A star.", location: "Plaça del Poble Gitano - Gràcia, Barcelona", alt: "A man dancing onstage at Plaça del Poble Gitano during Festa Major de Gràcia" },
-        { title: "Paola & Vicente", description: "Paola and Vicente are two neighbours from Italy and Canada, respectively, and among my favourite people in and around Gràcia. You might find them at Atòmïc, LA VIVI, Entre Latas or anywhere else in the neighbourhood.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Paola and Vicente at Atòmïc Bar in Gràcia, Barcelona" },
-        { title: "Sixto", description: "Sixto is a rebel with kind eyes. We don’t know each other that well, but we’ve shared more than a beer at Atòmïc and a few stories in Barcelona clubs. This is my favourite photo of him.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Sixto outside Atòmïc Bar in Gràcia, Barcelona" },
-        { title: "Ely", description: "Elyneis. Elynecia. La Nenaza. My partner and companion in stories, affection and pillow-side conversations. She asked me for a pencil sharpener in Catalan class, and we’ve been sharing moments ever since. Love you, nenaza.", location: "Parc del Centre de Poblenou, Barcelona", alt: "Elyneis wearing a hoodie at Parc del Centre de Poblenou in Barcelona" },
-        { title: "Linda", description: "Linda Parenzan is the artist behind Symi Pastisseria and the person who helped me regularise my status in the country. We worked together for a few months. I’ll always be grateful that you trusted me and my work, Linda. Thank you.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Linda Parenzan from Symi Pastisseria at Atòmïc Bar in Gràcia, Barcelona" },
-        { title: "Matías", description: "Matías is one of my favourite people to photograph. I love his personality, his gestures and the way he captures your attention when he talks about what he loves. I met him through Joaquín, a fellow Chilean adventurer. Thanks for letting me photograph you, Matías.", location: "Bar Vinil - Gràcia, Barcelona", alt: "Matías at Bar Vinil in Gràcia, Barcelona" },
-        { title: "Alessandro", description: "My camera has captured this lovely Italian, Alessandro, many times. This is one of my favourites. We met through Ricc, whom I met through Federica in Catalan class—Barcelona’s Italian circle grows quickly. You’ll never run out of things to talk about with Alessandro, and I love that.", location: "Indoor Karting Barcelona - Sant Feliu de Llobregat", alt: "Alessandro’s hat-wearing silhouette at Indoor Karting Barcelona in Sant Feliu de Llobregat" },
-        { title: "Isabel", description: "My younger cousin Osvaldo’s wife. I took this photo during her visit to Barcelona for New Year 2023. It made me happy to see how sure Osvaldo was of his feelings for her. Isabel came into his life and made it more complete. Much love to you, Isabel.", location: "Eixample, Barcelona", alt: "Isabel at a café in Barcelona’s Eixample district" },
-        { title: "Reflection", description: "Photographed at the Spanish Confederation of Business Organisations (CEOE) in Madrid during an address by Chilean President Gabriel Boric. The man, whose name I’ve forgotten, was part of the Presidential Production team.", location: "CEOE - Madrid, Spain", alt: "A man using his phone reflected on a glass table at CEOE in Madrid, Spain" },
-        { title: "Nat", description: "Nat is one of those people I can’t help wanting to hug whenever I see her around the neighbourhood. I don’t know why; she simply radiates kindness. Thanks for our occasional chats, Nat. I still owe you that visit to the market.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Nat outside Atòmïc Bar in Gràcia, Barcelona" },
-        { title: "The Trio in La Barceloneta", description: "Matilde, Pablo and Claudia, in that order. Pablo has been my friend since we were 14. I always admired how quickly he learned about computers; he taught me to build websites and I never left digital creation behind. Claudia and their daughter Matilde joined him for a sunset in La Barceloneta during their Christmas visit in 2025. Thank you for the lovely visit—love always to this family of four.", location: "La Barceloneta, Barcelona", alt: "Matilde, Pablo and Claudia in La Barceloneta, Barcelona" },
-        { title: "Rocío", description: "The sister of Benjamín, one of my oldest and closest friends. Rocío has a pure soul and a strong character. She travelled from Hornopirén in southern Chile to visit her younger brother Joaquín, who arrived in Barcelona with no plans or papers, but plenty of hope. This photo caught her watching everything around her change—and changing with it. I took it in the Gothic Quarter, where I was tasked with taking her from bar to bar.", location: "Gothic Quarter, Barcelona", alt: "Rocío in Barcelona’s Gothic Quarter" },
-        { title: "How amazing!", description: "A boy captured among the crowd at the Formula 1 exhibition held on Passeig de Gràcia in Barcelona in 2024.", location: "Passeig de Gràcia, Barcelona", alt: "A surprised boy at a Formula 1 exhibition on Passeig de Gràcia in Barcelona" },
-        { title: "Carnival girl", description: "A girl photographed during the 2022 Palamós Carnival parade. To this day, I haven’t found another photo in my collection that I like more.", location: "Palamós, Girona", alt: "A girl at the Palamós Carnival" },
-        { title: "Valentina the little rat", description: "My little sister, my adorable little sister, the cheese-loving mouse. I’d longed to meet her ever since I began my new life in Barcelona. She grew up here, arriving at age ten; we reconnected when she was 26. Sixteen years apart couldn’t hide the bond we share beyond our father’s surname. Love you, little mouse. Thank you for letting me get to know you.", location: "Via Laietana, Barcelona", alt: "Valentina in a winter coat walking along Via Laietana in Barcelona" }
-    ],
     ca: [
-        { title: "Igna", description: "Ens vam conèixer quan treballava a FestiGame i, des d’aleshores, hem mantingut una amistat de més d’una dècada. Hem compartit històries, pors i passejades pels passatges amagats del Raval. T’estimo, amic.", location: "El Raval, Barcelona", alt: "Igna passejant pels carrers del Raval, a Barcelona" },
-        { title: "Rafa", description: "Probablement és la persona que més he fotografiat des que vaig recuperar el costum de fotografiar-ho tot. El seu bar, Atòmïc, es va convertir en un punt de trobada del barri de Gràcia. Aquell dia el vaig retratar mirant la gent passar per la finestra durant la Festa Major de Gràcia. T’estimem, Rafa.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "En Rafael d’Atòmïc Bar, a Gràcia, Barcelona" },
-        { title: "Entre Latas (la Paola)", description: "La Paola deu ser una de les persones que més he vist somriure. Per molt que li passi, sempre et saluda amb un somriure càlid pel barri. Em va animar quan passava un mal moment per conservar la residència. Gràcies per la teva humanitat, Pao; et mereixes tot l’afecte que reps.", location: "Entre Latas - Gràcia, Barcelona", alt: "La Paola d’Entre Latas, a Gràcia, Barcelona" },
-        { title: "Timón", description: "Segons la gent del barri —i jo també—, en Timón era el gos més adorable que et podies trobar. La seva mirada transmetia noblesa i tendresa i feia venir ganes d’abraçar-lo. Va deixar l’ànima al bar on ens trobàvem. Et trobo a faltar, Timi.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "En Timón a Atòmïc Bar, a Gràcia, Barcelona" },
-        { title: "Pablo i Pemy", description: "El meu antic company de pis i amic, en Pablo, amb en Pemy, un dels seus grans amors. La fotografia és de casa nostra, cap al 2016.", location: "Ñuñoa, Santiago de Xile", alt: "En Pablo i en Pemy" },
-        { title: "En Care’ Hiena descobreix Hornopirén", description: "Un altre gos que duc al cor: el famós Care’ Hiena. Amb en Benja, un gran amic de l’adolescència, vam recórrer més de mil quilòmetres des de Santiago fins a Hornopirén, la seva nova llar. Aquell dia el vaig fotografiar ben relaxat amb el volcà Hornopirén al fons.", location: "Hornopirén, Xile", alt: "En Care’ Hiena amb el volcà Hornopirén al fons, a Xile" },
-        { title: "Yelli", description: "Vaig conèixer en Yelli quan treballava amb Symi Pastisseria, al barri de Sants de Barcelona. Va arribar tot sol de Mali amb 17 anys, buscant-se la vida. És un tipus dur i amb molt d’estil.", location: "Symi Pastisseria - Gràcia, Barcelona", alt: "En Yelli i Symi Pastisseria" },
-        { title: "Citroën aparcat", description: "Em vaig trobar aquest Citroën preciós aparcat a mig carrer de casa meva d’abans, al Clot de Barcelona. Li vaig fer una foto i vaig continuar el dia.", location: "El Clot, Barcelona", alt: "Un Citroën aparcat al Clot, a Barcelona" },
-        { title: "L’Héctor", description: "El meu pare biològic, l’Héctor Leonardo. No vaig créixer amb ell, però malgrat el temps i la distància hem pogut reconciliar el passat i continuar construint un futur. És la raó per la qual sento que duc una ànima d’artista.", location: "Rambla de Catalunya, Barcelona", alt: "L’Héctor Salinas en un bar de Barcelona" },
-        { title: "Una tarda a l’Atòmïc", description: "Una tarda qualsevol a l’Atòmïc Bar. En Rafa obrint mentre el sol de maig s’amagava a poc a poc i allargava les ombres dels vianants. Són tardes que es fan de nit a l’Atòmïc. El de sempre.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "Una tarda a l’Atòmïc Bar, a Gràcia" },
-        { title: "Visca la Festa Major de Gràcia!", description: "Mentre ballava al mig de la plaça del Poble Gitano durant la Festa Major de Gràcia, tothom va reconèixer aquell home que, malgrat els advertiments i animat per l’alcohol, va pujar a l’escenari a lluir els seus passos de ball. Una estrella.", location: "Plaça del Poble Gitano - Gràcia, Barcelona", alt: "Un home ballant a l’escenari de la plaça del Poble Gitano durant la Festa Major de Gràcia" },
-        { title: "Paola i Vicente", description: "La Paola i en Vicente són dos veïns del barri, d’Itàlia i del Canadà, respectivament, i dues de les meves persones preferides de Gràcia i rodalia. Te’ls pots trobar a l’Atòmïc, a LA VIVI, a Entre Latas o a qualsevol altre racó del barri.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "La Paola i en Vicente a l’Atòmïc Bar, a Gràcia, Barcelona" },
-        { title: "Sixto", description: "En Sixto és un rebel amb ulls nobles. No ens coneixem gaire, però hem compartit més d’una cervesa a l’Atòmïc i alguna història més en clubs de Barcelona. Aquesta és la meva foto preferida d’en Sixto.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "En Sixto a fora de l’Atòmïc Bar, a Gràcia, Barcelona" },
-        { title: "Ely", description: "Elyneis. Elynecia. La Nenaza. La meva parella i companya d’anècdotes, històries, mimitos i converses amb el cap al coixí. Em va demanar una maquineta a classe de català i des d’aleshores compartim moments. T’estimo, nenaza.", location: "Parc del Centre de Poblenou, Barcelona", alt: "L’Elyneis amb una dessuadora al Parc del Centre de Poblenou, a Barcelona" },
-        { title: "Linda", description: "La Linda Parenzan és l’artista que hi ha darrere de Symi Pastisseria i qui em va ajudar a regularitzar la meva situació al país. Vam treballar plegats uns mesos. Sempre estaré agraït que confiessis en mi i en la meva feina, Linda. Gràcies.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "La Linda Parenzan, de Symi Pastisseria, a l’Atòmïc Bar de Gràcia" },
-        { title: "Matías", description: "En Matías és una de les meves persones preferides per fotografiar. M’agrada la seva personalitat, com gesticula i com capta l’atenció quan parla dels seus temes preferits. El vaig conèixer a través d’en Joaquín, un amic xilè aventurer. Gràcies per deixar-me retratar-te, Matías.", location: "Bar Vinil - Gràcia, Barcelona", alt: "En Matías al Bar Vinil, a Gràcia, Barcelona" },
-        { title: "Alessandro", description: "La meva càmera ha retratat moltes vegades aquest italià encantador que es diu Alessandro. Aquesta és una de les meves fotos preferides. Ens vam conèixer a través d’en Ricc i la Federica, a classe de català; a Barcelona, el cercle d’italians creix de pressa. Amb l’Alessandro mai no et quedes sense tema de conversa, i això m’agrada molt.", location: "Indoor Karting Barcelona - Sant Feliu de Llobregat", alt: "La silueta de l’Alessandro amb barret a la pista de bowling d’Indoor Karting Barcelona" },
-        { title: "Isabel", description: "La dona del meu cosí petit, l’Osvaldo. Vaig fer aquesta foto durant la seva visita a Barcelona per Cap d’Any del 2023. Em va fer il·lusió veure com n’estava, de segur, dels seus sentiments per ella. La Isabel va arribar per completar l’Osvaldo. Molt d’amor per a tu, Isabel.", location: "Eixample, Barcelona", alt: "La Isabel en una cafeteria de l’Eixample de Barcelona" },
-        { title: "Reflex", description: "Fotografia feta a la Confederació Espanyola d’Organitzacions Empresarials (CEOE), a Madrid, durant una intervenció del president de Xile, Gabriel Boric. L’home, de qui he oblidat el nom, formava part de l’equip de Producció de Presidència.", location: "CEOE - Madrid, Espanya", alt: "Un home amb el mòbil reflectit en una taula de vidre a la CEOE, Madrid" },
-        { title: "Nat", description: "La Nat és d’aquelles persones que sempre em ve de gust abraçar quan la veig pel barri. No sé ben bé per què: em transmet noblesa. Gràcies per les xerrades de tant en tant, Nat. Encara et dec aquella visita al mercat.", location: "Atòmïc Bar - Gràcia, Barcelona", alt: "La Nat a fora de l’Atòmïc Bar, a Gràcia, Barcelona" },
-        { title: "El trio a la Barceloneta", description: "La Matilde, en Pablo i la Claudia, per aquest ordre. En Pablo és amic meu des dels 14 anys. Sempre he admirat com aprèn informàtica; em va ensenyar a fer webs i ja no m’he separat de la creació digital. Amb ell hi havia la Claudia i la seva filla, la Matilde. Els vaig fotografiar veient la posta de sol a la Barceloneta durant la visita de Nadal del 2025. Gràcies per la visita preciosa; us estimo, família de quatre.", location: "La Barceloneta, Barcelona", alt: "La Matilde, en Pablo i la Claudia a la Barceloneta, Barcelona" },
-        { title: "Rocío", description: "La germana d’en Benjamín, un dels meus amics més antics i propers. La Rocío té una ànima pura i molt de caràcter. Va viatjar des d’Hornopirén, al sud de Xile, per visitar el seu germà petit, en Joaquín, que va arribar a Barcelona sense plans ni papers, però amb molta il·lusió. La vaig retratar al Barri Gòtic, on em tocava portar-la de bar en bar.", location: "Barri Gòtic, Barcelona", alt: "La Rocío al Barri Gòtic de Barcelona" },
-        { title: "Quina passada!", description: "Un nen fotografiat entre el públic de l’exhibició de Fórmula 1 que es va fer al passeig de Gràcia, a Barcelona, el 2024.", location: "Passeig de Gràcia, Barcelona", alt: "Un nen sorprès durant una exhibició de Fórmula 1 al passeig de Gràcia, Barcelona" },
-        { title: "Nena de Carnaval", description: "Una nena fotografiada durant la rua del Carnaval de Palamós del 2022. Encara no he trobat cap altra foto de la meva col·lecció que m’agradi més.", location: "Palamós, Girona", alt: "Una nena durant el Carnaval de Palamós" },
-        { title: "La Rata Valentina", description: "La meva germaneta adorable, la rateta que menja formatge, a qui tenia tantes ganes de conèixer quan vaig començar la meva nova vida a Barcelona. Va créixer aquí; va arribar amb deu anys i ens vam retrobar quan en tenia 26. Ni setze anys sense veure’ns van esborrar la connexió que tenim més enllà del cognom patern. T’estimo, rateta. Gràcies per deixar-me conèixer-te.", location: "Via Laietana, Barcelona", alt: "La Valentina amb abric d’hivern caminant per la Via Laietana de Barcelona" }
-    ]
+        // --- Fotografía 01: Igna ---
+        {
+            title: "Igna",
+            description: "Ens vam conèixer quan treballava a FestiGame i, des d’aleshores, hem mantingut una amistat de més d’una dècada.\n\nHem compartit històries, pors i passejades pels passatges amagats del Raval.\n\nT’estimo, amic.",
+            location: "El Raval, Barcelona",
+            alt: "Igna passejant pels carrers del Raval, a Barcelona"
+        },
+        // --- Fotografía 02: Rafa ---
+        {
+            title: "Rafa",
+            description: "Probablement és la persona que més he fotografiat des que vaig recuperar el costum de fotografiar-ho tot.\n\nEl seu bar, Atòmïc, es va convertir en un punt de trobada del barri de Gràcia.\n\nAquell dia el vaig retratar mirant la gent passar per la finestra durant la Festa Major de Gràcia.\n\nT’estimem, Rafa.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "En Rafael d’Atòmïc Bar, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 03: Entre Latas (de Paola) ---
+        {
+            title: "Entre Latas (la Paola)",
+            description: "La Paola deu ser una de les persones que més he vist somriure. Per molt que li passi, sempre et saluda amb un somriure càlid pel barri.\n\nEm va animar quan passava un mal moment per conservar la residència.\n\nGràcies per la teva humanitat, Pao; et mereixes tot l’afecte que reps.",
+            location: "Entre Latas - Gràcia, Barcelona",
+            alt: "La Paola d’Entre Latas, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 04: Timón ---
+        {
+            title: "Timón",
+            description: "Segons la gent del barri —i jo també—, en Timón era el gos més adorable que et podies trobar.\n\nLa seva mirada transmetia noblesa i tendresa i feia venir ganes d’abraçar-lo.\n\nVa deixar l’ànima al bar on ens trobàvem.\n\nEt trobo a faltar, Timi.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "En Timón a Atòmïc Bar, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 05: Pablo & Pemy ---
+        {
+            title: "Pablo i Pemy",
+            description: "El meu antic company de pis i amic, en Pablo, amb en Pemy, un dels seus grans amors.\n\nLa fotografia és de casa nostra, cap al 2016.",
+            location: "Ñuñoa, Santiago de Xile",
+            alt: "En Pablo i en Pemy"
+        },
+        // --- Fotografía 06: Care' Hiena conoce Hornopirén ---
+        {
+            title: "En Care’ Hiena descobreix Hornopirén",
+            description: "Un altre gos que duc al cor: el famós Care’ Hiena. Amb en Benja, un gran amic de l’adolescència, vam recórrer més de mil quilòmetres des de Santiago fins a Hornopirén, la seva nova llar.\n\nAquell dia el vaig fotografiar ben relaxat amb el volcà Hornopirén al fons.",
+            location: "Hornopirén, Xile",
+            alt: "En Care’ Hiena amb el volcà Hornopirén al fons, a Xile"
+        },
+        // --- Fotografía 07: Yelli ---
+        {
+            title: "Yelli",
+            description: "Vaig conèixer en Yelli quan treballava amb Symi Pastisseria, al barri de Sants de Barcelona.\n\nVa arribar tot sol de Mali amb 17 anys, buscant-se la vida.\n\nÉs un tipus dur i amb molt d’estil.",
+            location: "Symi Pastisseria - Gràcia, Barcelona",
+            alt: "En Yelli i Symi Pastisseria"
+        },
+        // --- Fotografía 08: Citroën aparcado ---
+        {
+            title: "Citroën aparcat",
+            description: "Em vaig trobar aquest Citroën preciós aparcat a mig carrer de casa meva d’abans, al Clot de Barcelona.\n\nLi vaig fer una foto i vaig continuar el dia.",
+            location: "El Clot, Barcelona",
+            alt: "Un Citroën aparcat al Clot, a Barcelona"
+        },
+        // --- Fotografía 09: El Héctor ---
+        {
+            title: "L’Héctor",
+            description: "El meu pare biològic, l’Héctor Leonardo. No vaig créixer amb ell, però malgrat el temps i la distància hem pogut reconciliar el passat i continuar construint un futur.\n\nÉs la raó per la qual sento que duc una ànima d’artista.",
+            location: "Rambla de Catalunya, Barcelona",
+            alt: "L’Héctor Salinas en un bar de Barcelona"
+        },
+        // --- Fotografía 10: Tardeo en el Atòmïc ---
+        {
+            title: "Una tarda a l’Atòmïc",
+            description: "Una tarda qualsevol a l’Atòmïc Bar. En Rafa obrint mentre el sol de maig s’amagava a poc a poc i allargava les ombres dels vianants. Són tardes que es fan de nit a l’Atòmïc. El de sempre.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Una tarda a l’Atòmïc Bar, a Gràcia"
+        },
+        // --- Fotografía 11: Visca la Festa Major de Gràcia! ---
+        {
+            title: "Visca la Festa Major de Gràcia!",
+            description: "Mentre ballava al mig de la plaça del Poble Gitano durant la Festa Major de Gràcia, tothom va reconèixer aquell home que, malgrat els advertiments i animat per l’alcohol, va pujar a l’escenari a lluir els seus passos de ball. Una estrella.",
+            location: "Plaça del Poble Gitano - Gràcia, Barcelona",
+            alt: "Un home ballant a l’escenari de la plaça del Poble Gitano durant la Festa Major de Gràcia"
+        },
+        // --- Fotografía 12: Paola & Vicente ---
+        {
+            title: "Paola i Vicente",
+            description: "La Paola i en Vicente són dos veïns del barri, d’Itàlia i del Canadà, respectivament, i dues de les meves persones preferides de Gràcia i rodalia.\n\nTe’ls pots trobar a l’Atòmïc, a LA VIVI, a Entre Latas o a qualsevol altre racó del barri.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "La Paola i en Vicente a l’Atòmïc Bar, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 13: Sixto ---
+        {
+            title: "Sixto",
+            description: "En Sixto és un rebel amb ulls nobles. No ens coneixem gaire, però hem compartit més d’una cervesa a l’Atòmïc i alguna història més en clubs de Barcelona.\n\nAquesta és la meva foto preferida d’en Sixto.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "En Sixto a fora de l’Atòmïc Bar, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 14: Ely ---
+        {
+            title: "Ely",
+            description: "Elyneis. Elynecia. La Nenaza. La meva parella i companya d’anècdotes, històries, mimitos i converses amb el cap al coixí. Em va demanar una maquineta a classe de català i des d’aleshores compartim moments.\n\nT’estimo, nenaza.",
+            location: "Parc del Centre de Poblenou, Barcelona",
+            alt: "L’Elyneis amb una dessuadora al Parc del Centre de Poblenou, a Barcelona"
+        },
+        // --- Fotografía 15: Linda ---
+        {
+            title: "Linda",
+            description: "La Linda Parenzan és l’artista que hi ha darrere de Symi Pastisseria i qui em va ajudar a regularitzar la meva situació al país. Vam treballar plegats uns mesos.\n\nSempre estaré agraït que confiessis en mi i en la meva feina, Linda.\n\nGràcies.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "La Linda Parenzan, de Symi Pastisseria, a l’Atòmïc Bar de Gràcia"
+        },
+        // --- Fotografía 16: Matías ---
+        {
+            title: "Matías",
+            description: "En Matías és una de les meves persones preferides per fotografiar. M’agrada la seva personalitat, com gesticula i com capta l’atenció quan parla dels seus temes preferits.\n\nEl vaig conèixer a través d’en Joaquín, un amic xilè aventurer.\n\nGràcies per deixar-me retratar-te, Matías.",
+            location: "Bar Vinil - Gràcia, Barcelona",
+            alt: "En Matías al Bar Vinil, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 17: Alessandro ---
+        {
+            title: "Alessandro",
+            description: "La meva càmera ha retratat moltes vegades aquest italià encantador que es diu Alessandro. Aquesta és una de les meves fotos preferides.\n\nEns vam conèixer a través d’en Ricc i la Federica, a classe de català; a Barcelona, el cercle d’italians creix de pressa.\n\nAmb l’Alessandro mai no et quedes sense tema de conversa, i això m’agrada molt.",
+            location: "Indoor Karting Barcelona - Sant Feliu de Llobregat",
+            alt: "La silueta de l’Alessandro amb barret a la pista de bowling d’Indoor Karting Barcelona"
+        },
+        // --- Fotografía 18: Isabel ---
+        {
+            title: "Isabel",
+            description: "La dona del meu cosí petit, l’Osvaldo. Vaig fer aquesta foto durant la seva visita a Barcelona per Cap d’Any del 2023.\n\nEm va fer il·lusió veure com n’estava, de segur, dels seus sentiments per ella. La Isabel va arribar per completar l’Osvaldo.\n\nMolt d’amor per a tu, Isabel.",
+            location: "Eixample, Barcelona",
+            alt: "La Isabel en una cafeteria de l’Eixample de Barcelona"
+        },
+        // --- Fotografía 19: Reflejo ---
+        {
+            title: "Reflex",
+            description: "Fotografia feta a la Confederació Espanyola d’Organitzacions Empresarials (CEOE), a Madrid, durant una intervenció del president de Xile, Gabriel Boric.\n\nL’home, de qui he oblidat el nom, formava part de l’equip de Producció de Presidència.",
+            location: "CEOE - Madrid, Espanya",
+            alt: "Un home amb el mòbil reflectit en una taula de vidre a la CEOE, Madrid"
+        },
+        // --- Fotografía 20: Nat ---
+        {
+            title: "Nat",
+            description: "La Nat és d’aquelles persones que sempre em ve de gust abraçar quan la veig pel barri. No sé ben bé per què: em transmet noblesa.\n\nGràcies per les xerrades de tant en tant, Nat. Encara et dec aquella visita al mercat.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "La Nat a fora de l’Atòmïc Bar, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 21: The Trio en La Barceloneta ---
+        {
+            title: "El trio a la Barceloneta",
+            description: "La Matilde, en Pablo i la Claudia, per aquest ordre. En Pablo és amic meu des dels 14 anys.\n\nSempre he admirat com aprèn informàtica; em va ensenyar a fer webs i ja no m’he separat de la creació digital. Amb ell hi havia la Claudia i la seva filla, la Matilde.\n\nEls vaig fotografiar veient la posta de sol a la Barceloneta durant la visita de Nadal del 2025. Gràcies per la visita preciosa; us estimo, família de quatre.",
+            location: "La Barceloneta, Barcelona",
+            alt: "La Matilde, en Pablo i la Claudia a la Barceloneta, Barcelona"
+        },
+        // --- Fotografía 22: Rocío ---
+        {
+            title: "Rocío",
+            description: "La germana d’en Benjamín, un dels meus amics més antics i propers.\n\nLa Rocío té una ànima pura i molt de caràcter.\n\nVa viatjar des d’Hornopirén, al sud de Xile, per visitar el seu germà petit, en Joaquín, que va arribar a Barcelona sense plans ni papers, però amb molta il·lusió.\n\nLa vaig retratar al Barri Gòtic, on em tocava portar-la de bar en bar.",
+            location: "Barri Gòtic, Barcelona",
+            alt: "La Rocío al Barri Gòtic de Barcelona"
+        },
+        // --- Fotografía 23: Que pasada! ---
+        {
+            title: "Quina passada!",
+            description: "Un nen fotografiat entre el públic de l’exhibició de Fórmula 1 que es va fer al passeig de Gràcia, a Barcelona, el 2024.",
+            location: "Passeig de Gràcia, Barcelona",
+            alt: "Un nen sorprès durant una exhibició de Fórmula 1 al passeig de Gràcia, Barcelona"
+        },
+        // --- Fotografía 24: Niña de Carnaval ---
+        {
+            title: "Nena de Carnaval",
+            description: "Una nena fotografiada durant la rua del Carnaval de Palamós del 2022.\n\nEncara no he trobat cap altra foto de la meva col·lecció que m’agradi més.",
+            location: "Palamós, Girona",
+            alt: "Una nena durant el Carnaval de Palamós"
+        },
+        // --- Fotografía 25: La Rata Valentina ---
+        {
+            title: "La Rata Valentina",
+            description: "La meva germaneta adorable, la rateta que menja formatge, a qui tenia tantes ganes de conèixer quan vaig començar la meva nova vida a Barcelona. Va créixer aquí; va arribar amb deu anys i ens vam retrobar quan en tenia 26.\n\nNi setze anys sense veure’ns van esborrar la connexió que tenim més enllà del cognom patern. T’estimo, rateta.\n\nGràcies per deixar-me conèixer-te.",
+            location: "Via Laietana, Barcelona",
+            alt: "La Valentina amb abric d’hivern caminant per la Via Laietana de Barcelona"
+        },    ],
+    en: [
+        // --- Fotografía 01: Igna ---
+        {
+            title: "Igna",
+            description: "We met while I was working at FestiGame, and our friendship has lasted for over a decade.\n\nWe have shared stories, fears and walks through the hidden passages of El Raval.\n\nLove you, my friend.",
+            location: "El Raval, Barcelona",
+            alt: "Igna walking through the streets of El Raval in Barcelona"
+        },
+        // --- Fotografía 02: Rafa ---
+        {
+            title: "Rafa",
+            description: "Rafa is probably the person I’ve photographed most since I got back into photographing everything.\n\nHis bar, Atòmïc, became a meeting point for the Gràcia neighbourhood.\n\nI captured him watching people pass his window during Festa Major de Gràcia.\n\nWe love you, Rafa.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Rafael from Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 03: Entre Latas (de Paola) ---
+        {
+            title: "Entre Latas (Paola)",
+            description: "Paola may be one of the people I’ve seen smile most in my life. No matter what is going on, she greets you across the neighbourhood with a warm smile.\n\nShe encouraged me when I was struggling to keep my residency.\n\nThank you for your kindness, Pao—you deserve all the love you receive.",
+            location: "Entre Latas - Gràcia, Barcelona",
+            alt: "Paola from Entre Latas in Gràcia, Barcelona"
+        },
+        // --- Fotografía 04: Timón ---
+        {
+            title: "Timón",
+            description: "According to the neighbours—and me—Timón was the sweetest dog you could meet.\n\nHis gaze was full of kindness and made you want to hug him.\n\nHe left his soul at the bar where we used to meet.\n\nI miss you, Timi.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Timón at Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 05: Pablo & Pemy ---
+        {
+            title: "Pablo & Pemy",
+            description: "My former roommate and friend Pablo, captured with Pemy, one of the great loves of his life.\n\nTaken in our home around 2016.",
+            location: "Ñuñoa, Santiago, Chile",
+            alt: "Pablo and Pemy"
+        },
+        // --- Fotografía 06: Care' Hiena conoce Hornopirén ---
+        {
+            title: "Care’ Hiena discovers Hornopirén",
+            description: "Another dog who found a place in my heart: the legendary Care’ Hiena. My old friend Benja and I drove over a thousand kilometres from Santiago to Hornopirén, his new home.\n\nThat day I photographed him relaxing with Hornopirén Volcano in the background.",
+            location: "Hornopirén, Chile",
+            alt: "Care’ Hiena with Hornopirén Volcano in the background, Chile"
+        },
+        // --- Fotografía 07: Yelli ---
+        {
+            title: "Yelli",
+            description: "I met Yelli while working with Symi Pastisseria in Barcelona’s Sants neighbourhood.\n\nHe arrived on his own from Mali at 17, making his way in life.\n\nHe’s one tough guy, with plenty of style.",
+            location: "Symi Pastisseria - Gràcia, Barcelona",
+            alt: "Yelli and Symi Pastisseria"
+        },
+        // --- Fotografía 08: Citroën aparcado ---
+        {
+            title: "Parked Citroën",
+            description: "I came across this beautiful Citroën parked half a block from my old home in El Clot, Barcelona.\n\nI took a photo and carried on with my day.",
+            location: "El Clot, Barcelona",
+            alt: "A Citroën parked in El Clot, Barcelona"
+        },
+        // --- Fotografía 09: El Héctor ---
+        {
+            title: "Héctor",
+            description: "My biological father, Hector Leonardo. We didn’t grow up together, but despite the time and distance, we’ve reconciled our past and are building a future.\n\nHe’s the reason I feel I carry an artist’s soul.",
+            location: "Rambla de Catalunya, Barcelona",
+            alt: "Héctor Salinas at a bar in Barcelona"
+        },
+        // --- Fotografía 10: Tardeo en el Atòmïc ---
+        {
+            title: "An afternoon at Atòmïc",
+            description: "An ordinary afternoon at Atòmïc Bar. Rafa opened up as the May sun slowly set, casting long shadows over passers-by. Those are the afternoons that turn into evenings at Atòmïc. Typical.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "An afternoon at Atòmïc Bar in Gràcia"
+        },
+        // --- Fotografía 11: Visca la Festa Major de Gràcia! ---
+        {
+            title: "Long live Festa Major de Gràcia!",
+            description: "While I was dancing in Plaça del Poble Gitano during Festa Major de Gràcia, this man—undeterred by the warnings and encouraged by a few drinks—stepped onto the stage to show off his moves. A star.",
+            location: "Plaça del Poble Gitano - Gràcia, Barcelona",
+            alt: "A man dancing onstage at Plaça del Poble Gitano during Festa Major de Gràcia"
+        },
+        // --- Fotografía 12: Paola & Vicente ---
+        {
+            title: "Paola & Vicente",
+            description: "Paola and Vicente are two neighbours from Italy and Canada, respectively, and among my favourite people in and around Gràcia.\n\nYou might find them at Atòmïc, LA VIVI, Entre Latas or anywhere else in the neighbourhood.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Paola and Vicente at Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 13: Sixto ---
+        {
+            title: "Sixto",
+            description: "Sixto is a rebel with kind eyes. We don’t know each other that well, but we’ve shared more than a beer at Atòmïc and a few stories in Barcelona clubs.\n\nThis is my favourite photo of him.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Sixto outside Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 14: Ely ---
+        {
+            title: "Ely",
+            description: "Elyneis. Elynecia. La Nenaza.\n\nMy partner and companion in stories, affection and pillow-side conversations. She asked me for a pencil sharpener in Catalan class, and we’ve been sharing moments ever since. Love you, nenaza.",
+            location: "Parc del Centre de Poblenou, Barcelona",
+            alt: "Elyneis wearing a hoodie at Parc del Centre de Poblenou in Barcelona"
+        },
+        // --- Fotografía 15: Linda ---
+        {
+            title: "Linda",
+            description: "Linda Parenzan is the artist behind Symi Pastisseria and the person who helped me regularise my status in the country. We worked together for a few months.\n\nI’ll always be grateful that you trusted me and my work, Linda.\n\nThank you.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Linda Parenzan from Symi Pastisseria at Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 16: Matías ---
+        {
+            title: "Matías",
+            description: "Matías is one of my favourite people to photograph. I love his personality, his gestures and the way he captures your attention when he talks about what he loves.\n\nI met him through Joaquín, a fellow Chilean adventurer.\n\nThanks for letting me photograph you, Matías.",
+            location: "Bar Vinil - Gràcia, Barcelona",
+            alt: "Matías at Bar Vinil in Gràcia, Barcelona"
+        },
+        // --- Fotografía 17: Alessandro ---
+        {
+            title: "Alessandro",
+            description: "My camera has captured this lovely Italian, Alessandro, many times. This is one of my favourites.\n\nWe met through Ricc, whom I met through Federica in Catalan class—Barcelona’s Italian circle grows quickly.\n\nYou’ll never run out of things to talk about with Alessandro, and I love that.",
+            location: "Indoor Karting Barcelona - Sant Feliu de Llobregat",
+            alt: "Alessandro’s hat-wearing silhouette at Indoor Karting Barcelona in Sant Feliu de Llobregat"
+        },
+        // --- Fotografía 18: Isabel ---
+        {
+            title: "Isabel",
+            description: "My younger cousin Osvaldo’s wife. I took this photo during her visit to Barcelona for New Year 2023.\n\nIt made me happy to see how sure Osvaldo was of his feelings for her. Isabel came into his life and made it more complete.\n\nMuch love to you, Isabel.",
+            location: "Eixample, Barcelona",
+            alt: "Isabel at a café in Barcelona’s Eixample district"
+        },
+        // --- Fotografía 19: Reflejo ---
+        {
+            title: "Reflection",
+            description: "Photographed at the Spanish Confederation of Business Organisations (CEOE) in Madrid during an address by Chilean President Gabriel Boric.\n\nThe man, whose name I’ve forgotten, was part of the Presidential Production team.",
+            location: "CEOE - Madrid, Spain",
+            alt: "A man using his phone reflected on a glass table at CEOE in Madrid, Spain"
+        },
+        // --- Fotografía 20: Nat ---
+        {
+            title: "Nat",
+            description: "Nat is one of those people I can’t help wanting to hug whenever I see her around the neighbourhood. I don’t know why; she simply radiates kindness.\n\nThanks for our occasional chats, Nat. I still owe you that visit to the market.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Nat outside Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 21: The Trio en La Barceloneta ---
+        {
+            title: "The Trio in La Barceloneta",
+            description: "Matilde, Pablo and Claudia, in that order. Pablo has been my friend since we were 14.\n\nI always admired how quickly he learned about computers; he taught me to build websites and I never left digital creation behind. Claudia and their daughter Matilde joined him for a sunset in La Barceloneta during their Christmas visit in 2025.\n\nThank you for the lovely visit—love always to this family of four.",
+            location: "La Barceloneta, Barcelona",
+            alt: "Matilde, Pablo and Claudia in La Barceloneta, Barcelona"
+        },
+        // --- Fotografía 22: Rocío ---
+        {
+            title: "Rocío",
+            description: "The sister of Benjamín, one of my oldest and closest friends. Rocío has a pure soul and a strong character.\n\nShe travelled from Hornopirén in southern Chile to visit her younger brother Joaquín, who arrived in Barcelona with no plans or papers, but plenty of hope.\n\nThis photo caught her watching everything around her change—and changing with it.\n\nI took it in the Gothic Quarter, where I was tasked with taking her from bar to bar.",
+            location: "Gothic Quarter, Barcelona",
+            alt: "Rocío in Barcelona’s Gothic Quarter"
+        },
+        // --- Fotografía 23: Que pasada! ---
+        {
+            title: "How amazing!",
+            description: "A boy captured among the crowd at the Formula 1 exhibition held on Passeig de Gràcia in Barcelona in 2024.",
+            location: "Passeig de Gràcia, Barcelona",
+            alt: "A surprised boy at a Formula 1 exhibition on Passeig de Gràcia in Barcelona"
+        },
+        // --- Fotografía 24: Niña de Carnaval ---
+        {
+            title: "Carnival girl",
+            description: "A girl photographed during the 2022 Palamós Carnival parade.\n\nTo this day, I haven’t found another photo in my collection that I like more.",
+            location: "Palamós, Girona",
+            alt: "A girl at the Palamós Carnival"
+        },
+        // --- Fotografía 25: La Rata Valentina ---
+        {
+            title: "Valentina the little rat",
+            description: "My little sister, my adorable little sister, the cheese-loving mouse. I’d longed to meet her ever since I began my new life in Barcelona.\n\nShe grew up here, arriving at age ten; we reconnected when she was 26. Sixteen years apart couldn’t hide the bond we share beyond our father’s surname.\n\nLove you, little mouse. Thank you for letting me get to know you.",
+            location: "Via Laietana, Barcelona",
+            alt: "Valentina in a winter coat walking along Via Laietana in Barcelona"
+        },    ]
 };
 
 function localizePhoto(photo, index) {

@@ -1,5 +1,6 @@
-import { initProjects } from "./projects.js?v=20261215-visible-video3";
+import { initProjects } from "./projects.js?v=20261216-project-link-hover1";
 import { initPhotos } from "./photos.js?v=20261215-cleanup1";
+import { initPhotoSessions } from "./photos-sessions.js?v=20261216-photo-sessions1";
 import { initAboutCarousel } from "./about.js";
 
 const pathSegments = window.location.pathname.split("/").filter(Boolean);
@@ -12,6 +13,8 @@ const interfaceText = {
     es: {
         portfolio: "Portfolio",
         photos: "Fotografías",
+        photoGallery: "Galería",
+        photoSessions: "Sesiones",
         about: "Sobre mí",
         contact: "Contacto",
         contactHeading: "¿Tienes un proyecto, una oferta de trabajo o sólo quieres saludar?",
@@ -33,6 +36,8 @@ const interfaceText = {
     en: {
         portfolio: "Portfolio",
         photos: "Photography",
+        photoGallery: "Gallery",
+        photoSessions: "Sessions",
         about: "About me",
         contact: "Contact",
         contactHeading: "Have a project, a job opportunity, or just want to say hello?",
@@ -54,6 +59,8 @@ const interfaceText = {
     ca: {
         portfolio: "Portfolio",
         photos: "Fotografies",
+        photoGallery: "Galeria",
+        photoSessions: "Sessions",
         about: "Sobre mi",
         contact: "Contacte",
         contactHeading: "Tens un projecte, una oferta de feina o simplement vols saludar?",
@@ -226,4 +233,5 @@ document.addEventListener("DOMContentLoaded", async () => {
     normalizeInternalLinks();
     initProjects();
     initPhotos();
+    initPhotoSessions();
 });
