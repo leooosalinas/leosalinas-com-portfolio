@@ -1,6 +1,6 @@
 import { initProjects } from "./projects.js?v=20261216-project-link-hover1";
 import { initPhotos } from "./photos.js?v=20261222-spanish-photo-preview1";
-import { initPhotoSessions } from "./photos-sessions.js?v=20261222-spanish-photo-preview1";
+import { initPhotoSessions } from "./photos-sessions.js?v=20261222-session-preview-layout1";
 import { initAboutCarousel } from "./about.js";
 
 const pathSegments = window.location.pathname.split("/").filter(Boolean);

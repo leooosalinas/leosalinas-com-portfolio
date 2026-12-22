@@ -205,14 +205,9 @@ export function initPhotoSessions() {
             title: localized(session.title, language),
             isSample: session.isSample
         })));
-        const landscapes = shuffleItems(images.filter(image => image.orientation === "landscape")).slice(0, 4);
-        const portraits = shuffleItems(images.filter(image => image.orientation === "portrait")).slice(0, 8);
-        const previewCount = Math.min(landscapes.length, Math.floor(portraits.length / 2));
-        const previewImages = Array.from({ length: previewCount * 3 }, (_, index) =>
-            index % 3 === 0
-                ? landscapes[Math.floor(index / 3)]
-                : portraits[Math.floor(index / 3) * 2 + (index % 3) - 1]
-        );
+        const landscapes = shuffleItems(images.filter(image => image.orientation === "landscape")).slice(0, 5);
+        const portraits = shuffleItems(images.filter(image => image.orientation === "portrait")).slice(0, 6);
+        const previewImages = shuffleItems([...landscapes, ...portraits]);
 
         previewContainer.innerHTML = previewImages.map(image => renderSessionImage(
             image.path,
