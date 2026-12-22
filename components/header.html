@@ -14,11 +14,22 @@
         <a href="/about/" data-site-route="about" data-i18n="about">Sobre mí</a>
         <a href="#contact" data-site-contact data-i18n="contact">Contacto</a>
     </nav>
-    <nav class="language-switcher" aria-label="Language selection" data-i18n-aria-label="languageSelection">
-        <a href="/es/" data-language-switch="es" lang="es">ESP</a>
-        <a href="/ca/" data-language-switch="ca" lang="ca">CAT</a>
-        <a href="/en/" data-language-switch="en" lang="en">ENG</a>
-    </nav>
+    <div class="header-preferences">
+        <nav class="language-switcher" aria-label="Language selection" data-i18n-aria-label="languageSelection">
+            <a href="/es/" data-language-switch="es" lang="es">ESP</a>
+            <a href="/ca/" data-language-switch="ca" lang="ca">CAT</a>
+            <a href="/en/" data-language-switch="en" lang="en">ENG</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Cambiar al modo oscuro">
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z" />
+            </svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+        </button>
+    </div>
     <button class="menu-toggle btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobile-navigation" aria-controls="mobile-navigation" aria-label="Abrir menú" data-i18n-aria-label="openMenu">
         <span></span><span></span><span></span>
     </button>

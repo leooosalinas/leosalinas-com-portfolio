@@ -115,6 +115,56 @@ body {
             letter-spacing: 0;
         }
 
+        .header-preferences {
+            display: flex;
+            flex: 0 0 auto;
+            align-items: center;
+            gap: .5rem;
+        }
+
+        .theme-toggle {
+            display: inline-flex;
+            width: 2.75rem;
+            height: 2.75rem;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            border: 0;
+            border-radius: 50%;
+            background: #e9e8e6;
+            color: #555;
+            cursor: pointer;
+        }
+
+        .theme-toggle:hover {
+            background: #171717;
+            color: #fff;
+        }
+
+        .theme-toggle:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        .theme-toggle svg {
+            width: 1.2rem;
+            height: 1.2rem;
+            fill: none;
+            stroke: currentColor;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-width: 1.6;
+        }
+
+        .theme-icon-sun,
+        [data-theme="dark"] .theme-icon-moon {
+            display: none;
+        }
+
+        [data-theme="dark"] .theme-icon-sun {
+            display: block;
+        }
+
         .language-switcher a {
             display: inline-flex;
             min-width: 2.5rem;
@@ -1543,5 +1593,124 @@ a[target="_blank"]::after {
 @media (min-width: 768px) {
     .photos-page .photo-grid {
         grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --page-bg: #1c1b1a;
+    --ink: #f2eeeb;
+    --muted: #bbb3ad;
+}
+
+[data-theme="dark"] .intro-section,
+[data-theme="dark"] .gallery-section,
+[data-theme="dark"] .contact-section,
+[data-theme="dark"] .site-footer {
+    background: var(--page-bg);
+}
+
+[data-theme="dark"] .portfolio-section,
+[data-theme="dark"] .portfolio-section.portfolio-page,
+[data-theme="dark"] .about-section,
+[data-theme="dark"] .about-page,
+[data-theme="dark"] .photos-page,
+[data-theme="dark"] .photo-sessions-page {
+    background: #252321;
+}
+
+[data-theme="dark"] .contact-copy h2,
+[data-theme="dark"] .about-description p,
+[data-theme="dark"] .desktop-nav a:hover,
+[data-theme="dark"] .site-footer a:hover,
+[data-theme="dark"] .mobile-nav a:hover,
+[data-theme="dark"] .photo-session-description a:hover {
+    color: var(--ink);
+}
+
+[data-theme="dark"] .project-meta,
+[data-theme="dark"] .photo-session-sample,
+[data-theme="dark"] .photo-session-tags {
+    color: var(--muted);
+}
+
+[data-theme="dark"] .site-header::after,
+[data-theme="dark"] .contact-section,
+[data-theme="dark"] .mobile-nav .nav-submenu,
+[data-theme="dark"] .mobile-signature,
+[data-theme="dark"] .photo-session {
+    border-color: #514c48;
+}
+
+[data-theme="dark"] .language-switcher,
+[data-theme="dark"] .theme-toggle {
+    background: #393633;
+    color: var(--ink);
+}
+
+[data-theme="dark"] .language-switcher a {
+    color: var(--ink);
+}
+
+[data-theme="dark"] .language-switcher a:hover,
+[data-theme="dark"] .language-switcher a[aria-current="page"],
+[data-theme="dark"] .theme-toggle:hover {
+    background: var(--ink);
+    color: #1c1b1a;
+}
+
+[data-theme="dark"] .mobile-navigation {
+    color: var(--ink);
+}
+
+[data-theme="dark"] .mobile-navigation .btn-close {
+    filter: invert(1);
+}
+
+[data-theme="dark"] .menu-toggle {
+    color: var(--ink);
+}
+
+[data-theme="dark"] .text-link:hover,
+[data-theme="dark"] .intro-button--secondary:hover {
+    color: #1c1b1a;
+}
+
+[data-theme="dark"] .back-to-top {
+    border-color: #514c48;
+    background: #302d2b;
+}
+
+[data-theme="dark"] .back-to-top:hover {
+    background: #45413d;
+}
+
+[data-theme="dark"] .contact-links a,
+[data-theme="dark"] .about-inline-link,
+[data-theme="dark"] .photo-session-description a {
+    text-decoration-color: rgba(242, 238, 235, .5);
+}
+
+[data-theme="dark"] .contact-illustration {
+    filter: invert(1);
+}
+
+@media (max-width: 380px) {
+    .site-header {
+        gap: .25rem;
+    }
+
+    .site-title {
+        font-size: 1.2rem;
+    }
+
+    .header-preferences {
+        gap: .25rem;
+    }
+
+    .language-switcher a {
+        min-width: 0;
+        padding: 0 .15rem;
+        font-size: .65rem;
     }
 }

@@ -231,6 +231,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     }
 
     normalizeInternalLinks();
+    window.siteTheme.init();
     initProjects();
     initPhotos();
     initPhotoSessions();
