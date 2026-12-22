@@ -1,4 +1,5 @@
 import { siteAsset } from "./site-assets.js?v=20261214-i18n2";
+import { shuffleItems } from "./array-utils.js";
 
 const photoSessions = [
     {
@@ -150,28 +151,35 @@ function localized(value, language) {
     return value[language] ?? value.es;
 }
 
+function renderSessionImage(path, orientation, alt) {
+    return `
+        <figure class="photo-session-image photo-session-image--${orientation}">
+            <img
+                src="${siteAsset(path)}"
+                alt="${alt}"
+                loading="lazy"
+                decoding="async"
+                width="${orientation === "landscape" ? 1200 : 800}"
+                height="${orientation === "landscape" ? 800 : 1200}">
+        </figure>
+    `;
+}
+
 export function initPhotoSessions() {
     const container = document.querySelector("[data-photo-sessions]");
-    if (!container) return;
+    const previewContainer = document.querySelector("[data-photo-session-preview]");
+    if (!container && !previewContainer) return;
 
     const language = document.documentElement.lang.slice(0, 2);
     const text = sessionText[language] ?? sessionText.en;
 
-    container.innerHTML = photoSessions.map(session => {
+    if (container) container.innerHTML = photoSessions.map(session => {
         const title = localized(session.title, language);
         const description = localized(session.description, language);
         const tags = localized(session.tags, language);
-        const images = session.images.map(([path, orientation]) => `
-            <figure class="photo-session-image photo-session-image--${orientation}">
-                <img
-                    src="${siteAsset(path)}"
-                    alt="${text.imageAlt(title, session.isSample)}"
-                    loading="lazy"
-                    decoding="async"
-                    width="${orientation === "landscape" ? 1200 : 800}"
-                    height="${orientation === "landscape" ? 800 : 1200}">
-            </figure>
-        `).join("");
+        const images = session.images.map(([path, orientation]) =>
+            renderSessionImage(path, orientation, text.imageAlt(title, session.isSample))
+        ).join("");
 
         return `
             <article class="photo-session">
@@ -189,4 +197,27 @@ export function initPhotoSessions() {
             </article>
         `;
     }).join("");
+
+    if (previewContainer) {
+        const images = photoSessions.flatMap(session => session.images.map(([path, orientation]) => ({
+            path,
+            orientation,
+            title: localized(session.title, language),
+            isSample: session.isSample
+        })));
+        const landscapes = shuffleItems(images.filter(image => image.orientation === "landscape")).slice(0, 4);
+        const portraits = shuffleItems(images.filter(image => image.orientation === "portrait")).slice(0, 8);
+        const previewCount = Math.min(landscapes.length, Math.floor(portraits.length / 2));
+        const previewImages = Array.from({ length: previewCount * 3 }, (_, index) =>
+            index % 3 === 0
+                ? landscapes[Math.floor(index / 3)]
+                : portraits[Math.floor(index / 3) * 2 + (index % 3) - 1]
+        );
+
+        previewContainer.innerHTML = previewImages.map(image => renderSessionImage(
+            image.path,
+            image.orientation,
+            text.imageAlt(image.title, image.isSample)
+        )).join("");
+    }
 }

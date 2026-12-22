@@ -1,4 +1,5 @@
 import { siteAsset } from "./site-assets.js?v=20261214-i18n2";
+import { shuffleItems } from "./array-utils.js";
 
 const photos = [
     // --- Fotografía 01: Igna ---
@@ -820,15 +821,6 @@ function photoText(value, language) {
     return typeof value === "string" ? value : value[language] ?? value.es;
 }
 
-function shuffleItems(items) {
-    const shuffled = [...items];
-    for (let index = shuffled.length - 1; index > 0; index--) {
-        const otherIndex = Math.floor(Math.random() * (index + 1));
-        [shuffled[index], shuffled[otherIndex]] = [shuffled[otherIndex], shuffled[index]];
-    }
-    return shuffled;
-}
-
 function renderPhotos() {
     const photoGrid = document.querySelector("#photo-grid");
     const isPhotosPage = Boolean(photoGrid);
@@ -860,10 +852,10 @@ function renderPhotos() {
 
     const firstGrid = document.querySelector("#photo-grid-first");
     const secondGrid = document.querySelector("#photo-grid-second");
-    if (!firstGrid || !secondGrid) return;
+    if (!firstGrid) return;
 
     firstGrid.innerHTML = renderGroup(photosToRender.slice(0, 4));
-    secondGrid.innerHTML = renderGroup(photosToRender.slice(4));
+    if (secondGrid) secondGrid.innerHTML = renderGroup(photosToRender.slice(4, 8));
 }
 
 function bindPhotoModal() {
