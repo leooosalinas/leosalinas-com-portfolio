@@ -70,7 +70,7 @@ const photos = [
     // --- Fotografía 06: Care' Hiena conoce Hornopirén ---
     {
         title: "Care' Hiena conoce Hornopirén",
-        description: "Otro perrito que quedó grabado en mi corazón. El famoso 'Care' Hiena'. Junto a Benja, mi gran amigo de la adolescencia –y dueño del Care' Hiena, viajamos por tierra más de mil kms. desde Santiago de Chile hasta Hornopirén, su nuevo hogar. \n\nAquél día capturé al Care' Hiena muy relajado con el Volcán Hornopirén de fondo.",
+        description: "Otro perrito que quedó grabado en mi corazón. El famoso 'Care' Hiena'. \n\nJunto a Benja, mi gran amigo de la adolescencia, viajamos por tierra más de mil kms. desde Santiago de Chile hasta Hornopirén, su nuevo hogar. \n\nAquél día capturé al Care' Hiena muy relajado con el Volcán Hornopirén de fondo.",
         location: "Hornopirén, Chile",
         image: siteAsset("assets/img/photos/care-hiena-volcan-hornopiren-leonardo-salinas.webp"),
         alt: "Care Hiena con el Volcán Hornopirén de fondo, en Chile",
@@ -188,7 +188,7 @@ const photos = [
     // --- Fotografía 15: Linda ---
     {
         title: "Linda",
-        description: "Linda Parenzan es la artista detrás de 'Symi Pastisseria' y la persona a quién le debo mi posibilidad de regularizarme en el país. Trabajamos juntos durante algunos meses. \n\nPor siempre agradecido de haber confiado en mi y en mi trabajo, Linda.\n\nGracias.",
+        description: "Linda Parenzan es la artista detrás de 'Symi Pastisseria' y la persona a quien le debo mi posibilidad de dar un nuevo paso administrativo en España. \n\nTrabajamos juntos durante algunos meses, lo cual me permitió conocer la enorme voluntad y cabeza fría que tiene ella para tomar decisiones. Es inevitable, es italiana y es tosuda. Consigue lo que quiere. Siempre lo admiré desde un punto de vista comercial. ¡Ole por ti, Linda, y por tu capacidad de levantar un negocio con tus propias manos! \n\nPor siempre agradecido de haber confiado en mí y en mi trabajo. Muchas gracias.",
         location: "Atòmïc Bar - Gràcia, Barcelona",
         image: siteAsset("assets/img/photos/linda-parenzan-symi-pastisseria-bar-atomic-gracia-leonardo-salinas.webp"),
         alt: "Linda Parenzan, de Symi Pastisseria, en el Atòmïc Bar, en Gràcia, Barcelona",
@@ -328,6 +328,45 @@ const photos = [
         settings: "ƒ/1.8 1/1250 50mm ISO100",
         frame: "var(--photo-frame-honey)",
         frameSize: 3
+    },
+    // --- Fotografía 26: Beach Tennis ---
+    {
+        title: "Beach Tennis",
+        description: "Un verano de 2022, fotografiando nuevas amistades que hice jugando beach tennis algunos fines de semana.",
+        location: "Platja Bogatell, Barcelona",
+        image: siteAsset("assets/img/photos/beach-tennis-tenis-playa-leonardo-salinas.webp"),
+        alt: "Beach Tennis en Platja Bogatell, Barcelona",
+        date: "Junio, 2022",
+        camera: "Nikon D3200",
+        settings: "ƒ/5.6 1/500 85mm ISO100",
+        frame: "var(--photo-frame-oxblood)",
+        frameSize: 1
+    },
+    // --- Fotografía 27: Jessica ---
+    {
+        title: "Jessi",
+        description: "Roommate, y una de las mejores amigas, de mi buen amigo Joaquín. \n\nYo soy otro chileno que a veces orbita alrededor de su vida.",
+        location: "Atòmïc Bar - Gràcia, Barcelona",
+        image: siteAsset("assets/img/photos/jessica-leonardo-salinas.webp"),
+        alt: "Jessica en Atòmïc Bar, en Gràcia, Barcelona",
+        date: "Agosto, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/40 50mm ISO800",
+        frame: "var(--photo-frame-mahogany)",
+        frameSize: 2
+    },
+    // --- Fotografía 28: Jessica ---
+    {
+        title: "Tatah",
+        description: "Stephany. Carita de anime y otros apodos que quizás le inventé. \n\nCon Steph nos conocimos un fin de semana durante 'FestiGame Colombia' en 2014, en Bogotá. Diez años después nos reencontramos en mi nuevo hogar, en Barcelona. \n\nEsa noche brindamos por los reencuentros.",
+        location: "Bar Marsella - El Raval, Barcelona",
+        image: siteAsset("assets/img/photos/tatah-leonardo-salinas.webp"),
+        alt: "Tatah en el Bar Marsella, en El Raval, Barcelona",
+        date: "Diciembre, 2024",
+        camera: "Nikon D3200",
+        settings: "ƒ/1.8 1/80 50mm ISO1600",
+        frame: "var(--photo-frame-caramel)",
+        frameSize: 5
     }
     // Colores disponibles: "var(--photo-frame-charcoal)", "var(--photo-frame-espresso)", "var(--photo-frame-mahogany)", "var(--photo-frame-walnut)", "var(--photo-frame-caramel)", "var(--photo-frame-light-wood)", "var(--photo-frame-oxblood)", "var(--photo-frame-cedar)", "var(--photo-frame-oak)", "var(--photo-frame-honey)", "var(--photo-frame-sand)", "var(--photo-frame-chocolate)", "var(--photo-frame-ink)", "var(--photo-frame-graphite)", "var(--photo-frame-gray)", "var(--photo-frame-warm-gray)", "var(--photo-frame-silver)", "var(--photo-frame-cool-gray)", "var(--photo-frame-light-gray)", "var(--photo-frame-pale-gray)"
 ];
@@ -372,7 +411,7 @@ const photoTranslations = {
         // --- Fotografía 06: Care' Hiena conoce Hornopirén ---
         {
             title: "En Care’ Hiena descobreix Hornopirén",
-            description: "Un altre gos que duc al cor: el famós Care’ Hiena. Amb en Benja, un gran amic de l’adolescència, vam recórrer més de mil quilòmetres des de Santiago fins a Hornopirén, la seva nova llar.\n\nAquell dia el vaig fotografiar ben relaxat amb el volcà Hornopirén al fons.",
+            description: "Un altre gos que duc al cor: el famós Care’ Hiena. \n\nAmb en Benja, un gran amic de l’adolescència, vam recórrer més de mil quilòmetres des de Santiago fins a Hornopirén, la seva nova llar.\n\nAquell dia el vaig fotografiar ben relaxat amb el volcà Hornopirén al fons.",
             location: "Hornopirén, Xile",
             alt: "En Care’ Hiena amb el volcà Hornopirén al fons, a Xile"
         },
@@ -435,7 +474,7 @@ const photoTranslations = {
         // --- Fotografía 15: Linda ---
         {
             title: "Linda",
-            description: "La Linda Parenzan és l’artista que hi ha darrere de Symi Pastisseria i qui em va ajudar a regularitzar la meva situació al país. Vam treballar plegats uns mesos.\n\nSempre estaré agraït que confiessis en mi i en la meva feina, Linda.\n\nGràcies.",
+            description: "La Linda Parenzan és l’artista que hi ha darrere de ‘Symi Pastisseria’ i la persona a qui dec la possibilitat de fer un nou pas administratiu al país.\n\nVam treballar plegats durant uns mesos, cosa que em va permetre conèixer l’enorme voluntat i el cap fred que té per prendre decisions. És inevitable: és italiana i és tossuda. Consegueix el que vol. Sempre l’he admirada des d’un punt de vista comercial. Ole per tu, Linda i per la teva capacitat de aixecar un negoci amb les teves pròpies mans! \n\nPer sempre agraït que confiessis en mi i en la meva feina. Moltes gràcies.",
             location: "Atòmïc Bar - Gràcia, Barcelona",
             alt: "La Linda Parenzan, de Symi Pastisseria, a l’Atòmïc Bar de Gràcia"
         },
@@ -508,7 +547,28 @@ const photoTranslations = {
             description: "La meva germaneta adorable, la rateta que menja formatge, a qui tenia tantes ganes de conèixer quan vaig començar la meva nova vida a Barcelona. Va créixer aquí; va arribar amb deu anys i ens vam retrobar quan en tenia 26.\n\nNi setze anys sense veure’ns van esborrar la connexió que tenim més enllà del cognom patern. T’estimo, rateta.\n\nGràcies per deixar-me conèixer-te.",
             location: "Via Laietana, Barcelona",
             alt: "La Valentina amb abric d’hivern caminant per la Via Laietana de Barcelona"
-        },    ],
+        },
+        // --- Fotografía 26: Beach Tennis ---
+        {
+            title: "Beach Tennis",
+            description: "Un estiu del 2022, fotografiant les noves amistats que vaig fer jugant a beach tennis alguns caps de setmana.",
+            location: "Platja Bogatell, Barcelona",
+            alt: "Beach Tennis a la platja del Bogatell, Barcelona"
+        },
+        // --- Fotografía 27: Jessica ---
+        {
+            title: "Jessi",
+            description: "La companya de pis i una de les millors amigues del meu bon amic Joaquín.\n\nJo sóc un altre xilè que de tant en tant orbita al voltant de la seva vida.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "La Jessica a l’Atòmïc Bar, a Gràcia, Barcelona"
+        },
+        // --- Fotografía 28: Jessica ---
+        {
+            title: "Tatah",
+            description: "Stephany. Cara d’anime i altres sobrenoms que potser li vaig inventar.\n\nAmb la Steph ens vam conèixer un cap de setmana durant el FestiGame Colòmbia del 2014, a Bogotà. Deu anys després ens vam retrobar a la meva nova llar, a Barcelona.\n\nAquella nit vam brindar pels retrobaments.",
+            location: "Bar Marsella - El Raval, Barcelona",
+            alt: "La Tatah al Bar Marsella, al Raval, Barcelona"
+        }    ],
     en: [
         // --- Fotografía 01: Igna ---
         {
@@ -548,7 +608,7 @@ const photoTranslations = {
         // --- Fotografía 06: Care' Hiena conoce Hornopirén ---
         {
             title: "Care’ Hiena discovers Hornopirén",
-            description: "Another dog who found a place in my heart: the legendary Care’ Hiena. My old friend Benja and I drove over a thousand kilometres from Santiago to Hornopirén, his new home.\n\nThat day I photographed him relaxing with Hornopirén Volcano in the background.",
+            description: "Another dog who found a place in my heart: the legendary Care’ Hiena. \n\nMy old friend Benja and I drove over a thousand kilometres from Santiago to Hornopirén, his new home.\n\nThat day I photographed him relaxing with Hornopirén Volcano in the background.",
             location: "Hornopirén, Chile",
             alt: "Care’ Hiena with Hornopirén Volcano in the background, Chile"
         },
@@ -611,7 +671,7 @@ const photoTranslations = {
         // --- Fotografía 15: Linda ---
         {
             title: "Linda",
-            description: "Linda Parenzan is the artist behind Symi Pastisseria and the person who helped me regularise my status in the country. We worked together for a few months.\n\nI’ll always be grateful that you trusted me and my work, Linda.\n\nThank you.",
+            description: "Linda Parenzan is the artist behind ‘Symi Pastisseria’ and the person I owe the opportunity to take a new administrative step in the country.\n\nWe worked together for a few months, which allowed me to get to know the enormous determination and clear-headedness she has when making decisions. It’s inevitable—she’s Italian and stubborn. She gets what she wants. I have always admired her from a business perspective. Kudos to you, Linda and for your ability to built a business with your own hands! \n\nForever grateful that you trusted me and my work. Thank you so much.",
             location: "Atòmïc Bar - Gràcia, Barcelona",
             alt: "Linda Parenzan from Symi Pastisseria at Atòmïc Bar in Gràcia, Barcelona"
         },
@@ -684,7 +744,28 @@ const photoTranslations = {
             description: "My little sister, my adorable little sister, the cheese-loving mouse. I’d longed to meet her ever since I began my new life in Barcelona.\n\nShe grew up here, arriving at age ten; we reconnected when she was 26. Sixteen years apart couldn’t hide the bond we share beyond our father’s surname.\n\nLove you, little mouse. Thank you for letting me get to know you.",
             location: "Via Laietana, Barcelona",
             alt: "Valentina in a winter coat walking along Via Laietana in Barcelona"
-        },    ]
+        },
+        // --- Fotografía 26: Beach Tennis ---
+        {
+            title: "Beach Tennis",
+            description: "In the summer of 2022, photographing the new friendships I made while playing beach tennis on some weekends.",
+            location: "Platja Bogatell, Barcelona",
+            alt: "Beach Tennis at Platja Bogatell, Barcelona"
+        },
+        // --- Fotografía 27: Jessica ---
+        {
+            title: "Jessi",
+            description: "She is my friend Joaquín’s roommate and one of his closest friends.\n\nI’m another Chilean who sometimes orbits around her life.",
+            location: "Atòmïc Bar - Gràcia, Barcelona",
+            alt: "Jessica at Atòmïc Bar in Gràcia, Barcelona"
+        },
+        // --- Fotografía 28: Jessica ---
+        {
+            title: "Tatah",
+            description: "Stephany. Anime face and other nicknames I may have made up for her.\n\nSteph and I met on a weekend during FestiGame Colombia in Bogotá in 2014. Ten years later, we reunited in my new home in Barcelona.\n\nThat night we toasted to reunions.",
+            location: "Bar Marsella - El Raval, Barcelona",
+            alt: "Tatah at Bar Marsella in El Raval, Barcelona"
+        }    ]
 };
 
 function localizePhoto(photo, index) {
