@@ -492,6 +492,7 @@ body {
             justify-content: center;
             margin-top: clamp(3rem, 7vw, 6rem);
         }
+        
 
         .text-link {
             display: inline-flex;

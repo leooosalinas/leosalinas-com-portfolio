@@ -1,0 +1,26 @@
+name: Deploy a DreamHost
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Subir archivos por SFTP
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Sincronizar con DreamHost (SFTP)
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        with:
+          username: ${{ secrets.FTP_USERNAME }}
+          server: ${{ secrets.FTP_SERVER }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: 22
+          local_path: './*'
+          remote_path: '/home/dh_mv2f23/leosalinas.com/'
+          args: '--exclude=.git --exclude=.github --exclude=.DS_Store'
