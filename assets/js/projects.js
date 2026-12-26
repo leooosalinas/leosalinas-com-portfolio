@@ -284,7 +284,7 @@ const projects = [
     // --- Proyecto 19: fiiS 2016 ---
     {
         title: "Apoyando las comunicaciones para ciclo de innovación social y música en Chile",
-        description: "Realicé labores para el ciclo <mark>'fiiS emergente'/mark>, parte de la programación oficial de <mark>fiiS 2016</mark> en Santiago de Chile. Fui parte del equipo de comunicaciones, apoyando en la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
+        description: "Realicé labores para el ciclo <mark>'fiiS emergente'</mark>, parte de la programación oficial de <mark>fiiS 2016</mark> en Santiago de Chile. Fui parte del equipo de comunicaciones, apoyando en la difusión y visibilidad de artistas y proyectos emergentes dentro de este encuentro de innovación social.",
         date: "2016",
         location: "Santiago de Chile",
         tags: ["Charlas", "Evento", "Comunicación"],
@@ -630,6 +630,10 @@ function renderProjects() {
         } else {
             loadObserver?.disconnect();
             window.removeEventListener("scroll", loadOnScroll);
+            if (isDedicatedPortfolio) {
+                const endMessage = grid.parentElement.querySelector(".portfolio-end");
+                if (endMessage) endMessage.hidden = false;
+            }
         }
     };
 

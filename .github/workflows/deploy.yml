@@ -23,4 +23,4 @@ jobs:
           port: 22
           local_path: './*'
           remote_path: '/home/dh_mv2f23/leosalinas.com/'
-          args: '--exclude=.git --exclude=.github --exclude=.DS_Store'
+          args: '--exclude=.git --exclude=.github --exclude=.DS_Store --exclude=robots.txt'
