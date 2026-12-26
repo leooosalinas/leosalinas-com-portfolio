@@ -364,6 +364,30 @@ body {
             gap: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 3vw, 2.5rem);
         }
 
+        .portfolio-end {
+            max-width: 42rem;
+            margin: clamp(4rem, 8vw, 7rem) auto 0;
+            padding-top: clamp(2rem, 4vw, 3rem);
+            border-top: 1px solid var(--muted);
+            color: var(--muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            text-align: center;
+        }
+
+        .portfolio-end p {
+            margin: 0;
+        }
+
+        .portfolio-end a:hover {
+            color: var(--ink);
+        }
+
+        .portfolio-end a {
+            text-decoration: underline;
+            text-underline-offset: .18em;
+        }
+
         .project-card--wide {
             grid-column: 1 / -1;
         }
